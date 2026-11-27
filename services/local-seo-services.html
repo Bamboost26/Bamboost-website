@@ -125,18 +125,48 @@ src="https://www.facebook.com/tr?id=3891606284476113&ev=PageView&noscript=1"
 <link href="../assets/css/bootstrapv5.3.3.min.css" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 <link rel="stylesheet" href="../assets/css/style.min.css">
-<link rel="stylesheet" href="../assets/css/local-seo.min.css">
 
+<style>
+/* Extends the shared .seo-page design (style.min.css) */
+.svc-subhead{font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin:0 0 .6rem}
+.svc-subhead.mt{margin-top:1.4rem}
+.svc-stat{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.4rem 1rem;text-align:center;height:100%}
+.svc-stat .stat-num-dark{font-size:2rem}
+.svc-stat .stat-label{display:block;margin-top:.3rem}
+.svc-quote{font-family:var(--serif);font-size:1.05rem;font-style:italic;color:var(--g1);line-height:1.6;margin:0}
+.lsp-steps{margin:.4rem 0 0;padding-left:1.2rem;color:var(--text2);font-size:.9rem;line-height:1.7}
+.lsp-steps strong{color:var(--g1)}
+.lsp-pack{padding:2rem}
+.lsp-pack-label{font-size:.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--g3);margin:0 0 1.2rem}
+.lsp-pack-row{display:flex;align-items:center;gap:.8rem;padding:1rem;border:1px solid var(--border);border-radius:14px;margin-bottom:.8rem;opacity:.6}
+.lsp-pack-row.is-you{opacity:1;border-color:rgba(21,130,62,.35);background:var(--g6)}
+.lsp-pack-num{width:32px;height:32px;border-radius:50%;background:var(--cream2);color:var(--g1);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem;flex-shrink:0}
+.lsp-pack-row.is-you .lsp-pack-num{background:var(--g3);color:#fff}
+.lsp-pack-name{display:block;font-size:.9rem;font-weight:600;color:var(--g1)}
+.lsp-pack-meta{display:block;font-size:.78rem;color:var(--text3)}
+.lsp-pack-meta i{color:#f5a623}
+.lsp-pack-note{font-size:.82rem;color:var(--g3);text-align:center;font-weight:600;margin:1rem 0 0}
+.lsp-chips{list-style:none;padding:0;margin:.6rem 0 0;display:flex;flex-wrap:wrap;gap:.6rem}
+.lsp-chips li{background:#fff;border:1px solid var(--border);border-radius:50px;padding:.45rem .95rem;font-size:.85rem;color:var(--text2)}
+.lsp-chips i{color:var(--g3);margin-right:.3rem}
+.lsp-list{list-style:none;padding:0;margin:.4rem 0 0;position:relative;z-index:2}
+.lsp-list li{display:flex;gap:.6rem;padding:.55rem 0;border-top:1px solid var(--border);font-size:.9rem;color:var(--text2)}
+.lsp-list li:first-child{border-top:0}
+.lsp-list i{flex-shrink:0;color:var(--g3);margin-top:.12rem}
+.lsp-list.muted i{color:var(--g5)}
+@media(min-width:992px){.seo-sticky-cta{display:none!important}}
+</style>
 </head>
-<body>
+
+<body class="seo-page">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T7ZBWLQ5"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
- 
+<!-- NAVIGATION -->
 <nav class="navbar navbar-expand-lg fixed-top bam-nav">
   <div class="container">
-    <a class="navbar-brand bam-logo" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></a>
+    <a class="navbar-brand bam-logo" href="/"><picture><source srcset="../assets/images/bamboost-logo-bg-rm.webp" type="image/webp"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></picture></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -145,14 +175,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="../services.html" role="button" data-bs-toggle="dropdown">Services</a>
+          <a class="nav-link dropdown-toggle active" href="../services.html" role="button" data-bs-toggle="dropdown">Services</a>
           <ul class="dropdown-menu bam-dropdown">
-            <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO) </a></li>
-                        <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="../services/seo-for-educational-institutes.html">Education SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-hotels.html">Hotel SEO</a></li>
-            <li><a class="dropdown-item" href="../services/ecommerce-seo-services.html">Ecommerce SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-real-estate.html">Real Estate SEO</a></li>
+            <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO)</a></li>
+            <li><a class="dropdown-item" href="technical-seo-services.html">Technical SEO</a></li>
+            <li><a class="dropdown-item" href="on-page-seo-services.html">On-Page SEO</a></li>
+            <li><a class="dropdown-item" href="off-page-seo-services.html">Off-Page SEO</a></li>
+            <li><a class="dropdown-item active" href="local-seo-services.html">Local SEO</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="seo-for-educational-institutes.html">Education SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-hotels.html">Hotel SEO</a></li>
+            <li><a class="dropdown-item" href="ecommerce-seo-services.html">Ecommerce SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-real-estate.html">Real Estate SEO</a></li>
             <li><hr class="dropdown-divider"></li>
             <li><a class="dropdown-item" href="../best-web-development-company-in-kerala.html">Web Development</a></li>
             <li><a class="dropdown-item" href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
@@ -169,444 +203,459 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </nav>
 
-<!-- ① HERO -->
-<section class="bam-hero bam-hero-v2">
+<main>
+
+<!-- SECTION 1 — HERO -->
+<section class="bam-hero bam-hero-v2 seo-hero" id="top">
   <div class="container position-relative">
-    <div class="bam-hero-content">
-      <div class="hero-v2-breadcrumb"><a href="../">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>Local SEO Services Kerala</span></div>
-      <span class="hero-v2-badge"><span class="hero-v2-badge-dot"></span>Rank Locally. Win Customers Daily.</span>
-      <h1><em>Local SEO Services</em> - Put Your Business on Top of Google Maps &amp; Local Search</h1>
-      <p class="lead">When someone nearby searches for what you offer, your business needs to appear first on Google Maps, in the local 3-pack, and in "near me" searches.</p>
-      <div class="hero-v2-cta-row">
-        <a href="../contact.html" class="btn bam-btn-green px-5 py-3">Get Free Local SEO Audit <i class="bi bi-arrow-right"></i></a>
-        <a href="../contact.html" class="btn bam-btn-outline px-5 py-3">Book Free Strategy Call</a>
+    <div class="seo-hero-grid">
+      <div class="seo-hero-content">
+        <div class="hero-v2-breadcrumb"><a href="https://bamboost.in/">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>Local SEO Services Kerala</span></div>
+        <h1>Local SEO Services That Put Your Business on Top of Google Maps &amp; Local Search</h1>
+        <p class="lead">When someone nearby searches for what you offer, your business needs to appear first on Google Maps, in the local 3-pack and in "near me" searches.</p>
+        <div class="seo-hero-ctas" id="heroCtas">
+          <a href="../contact.html" class="btn bam-btn-primary seo-hero-btn">Get Free Local SEO Audit <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20local%20SEO%20audit" class="seo-hero-link" target="_blank" rel="noopener" data-link-location="local_hero"><span class="seo-hero-link-icon" aria-hidden="true"><i class="bi bi-whatsapp"></i></span>WhatsApp us</a>
+        </div>
       </div>
-      <div class="hero-v2-chip-row">
-        <span class="hero-v2-chip"><i class="bi bi-geo-alt"></i>Google Maps Ranking</span>
-        <span class="hero-v2-chip"><i class="bi bi-search"></i>Local Search Optimization</span>
-        <span class="hero-v2-chip"><i class="bi bi-building"></i>Google Business Profile</span>
-        <span class="hero-v2-chip"><i class="bi bi-star"></i>Review Management</span>
+      <div class="seo-hero-media">
+        <img src="../assets/images/blog-images/how-to-rank-higher-on-google-maps.jpeg" alt="How to rank higher on Google Maps with a local business listing, map pins and star reviews" width="1500" height="844" fetchpriority="high" decoding="async">
+      </div>
+      <ul class="seo-hero-benefits" aria-label="What local SEO does for your business">
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-geo-alt"></i></span><span class="seo-hero-benefit-label">Google Maps Ranking</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-building"></i></span><span class="seo-hero-benefit-label">Google Business Profile</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-star"></i></span><span class="seo-hero-benefit-label">Review Management</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2 — PROBLEMS -->
+<section class="bam-section seo-problems" aria-labelledby="local-problems-title">
+  <div class="container position-relative">
+    <div class="text-center seo-problems-head reveal">
+      <h2 class="section-title seo-problems-title" id="local-problems-title">Is Your Business Invisible to Local Customers?</h2>
+      <p class="txt-body mx-auto seo-problems-intro">If your business doesn't appear when someone nearby searches for your service, you're losing customers to competitors every day, even if you're better than them.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-geo-alt"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Not appearing on Google Maps.</h3>
+            <p class="seo-pcard-text">You're not in the Maps 3-pack when local customers search for your service nearby.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-people"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Competitors ranking above you.</h3>
+            <p class="seo-pcard-text">Rivals, often less experienced, capture your potential customers because they rank higher.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-telephone-x"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">No calls or walk-ins.</h3>
+            <p class="seo-pcard-text">Your phone stays quiet because customers find competitors first and never see you.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-building"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">A weak Google Business Profile.</h3>
+            <p class="seo-pcard-text">An incomplete profile tells Google you're not a credible local business.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-search"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Missing "near me" searches.</h3>
+            <p class="seo-pcard-text">Most local searches include "near me" or a city name. Without local SEO, you don't show up.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-star-half"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Few reviews.</h3>
+            <p class="seo-pcard-text">Businesses with few reviews rank lower. Customers trust stars before they trust your website.</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ② STATS STRIP -->
-<div class="stat-strip">
-  <div class="container">
-    <div class="row g-4 text-center">
-      <div class="col-6 col-md-3 reveal"><div class="stat-block"><span class="stat-num-big">50+</span><span class="stat-lbl">Local Businesses Ranked</span></div></div>
-      <div class="col-6 col-md-3 reveal"><div class="stat-block"><span class="stat-num-big">3×</span><span class="stat-lbl">Average Lead Growth</span></div></div>
-      <div class="col-6 col-md-3 reveal"><div class="stat-block"><span class="stat-num-big">90%</span><span class="stat-lbl">Clients in Top 3 Maps</span></div></div>
-      <div class="col-6 col-md-3 reveal"><div class="stat-block"><span class="stat-num-big">4 Wks</span><span class="stat-lbl">To First Visible Results</span></div></div>
-    </div>
-  </div>
-</div>
-
-<!-- ③ PAIN POINTS -->
-<section class="bam-section pain-section">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">The Problem</span>
-      <h2 class="section-title">Is Your Business <em>Invisible</em> to Local Customers?</h2>
-      <div class="section-divider center"></div>
-      <p class="txt-body" style="max-width:560px;margin:0 auto;">If your business doesn't appear when someone nearby searches for your service, you're losing customers to competitors every single day even if you're better than them.</p>
-    </div>
-    <div class="row g-3">
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="pain-card">
-          <h4>Not Appearing on Google Maps</h4>
-          <p>Your business isn't showing in the Maps 3-pack when local customers search for your service nearby.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="pain-card">
-          <h4>Competitors Ranking Above You</h4>
-          <p>Rival businesses - often less experienced - are capturing all your potential customers because they rank higher.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="pain-card">
-          <h4>No Calls or Walk-In Enquiries</h4>
-          <p>Your phone stays quiet. Footfall is low. Because customers find competitors first and never see you.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="pain-card">
-          <h4>Poor Google Business Profile</h4>
-          <p>An unoptimized or incomplete GBP profile signals to Google you're not a credible local business.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="pain-card">
-          <h4>Missing 'Near Me' Searches</h4>
-          <p>Most local searches include "near me" or a city name. Without local SEO, you simply don't show up for these.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="pain-card">
-          <h4>Low Reviews & Poor Reputation</h4>
-          <p>Businesses with few or no reviews are ranked lower. Customers trust stars before they trust your website.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ④ WHAT IS LOCAL SEO -->
-<section class="bam-section bg-dark-green">
+<!-- SECTION 3 — WHAT IS LOCAL SEO -->
+<section class="bam-section bg-cream2">
   <div class="container">
     <div class="row g-5 align-items-center">
       <div class="col-lg-6 reveal">
-        <span class="section-label">What It Is</span>
-        <h2 class="section-title light">What Are <em>Local SEO Services</em> and Why Does Your Business Need Them?</h2>
+        <h2 class="section-title">What Are Local SEO Services and Why Does Your Business Need Them?</h2>
         <div class="section-divider"></div>
-        <p style="color:rgba(255,255,255,0.72);font-size:0.97rem;line-height:1.8;margin-bottom:1rem;">Local SEO (Local Search Engine Optimization) is the process of optimizing your online presence so your business appears prominently when people nearby search for your products or services on Google.</p>
-        <p style="color:rgba(255,255,255,0.72);font-size:0.97rem;line-height:1.8;margin-bottom:1.5rem;">Unlike traditional SEO that targets the entire web, <strong style="color:var(--g5);">local SEO services</strong> focus specifically on getting your business visible in Google Maps, the local 3-pack, and city-based searches right at the moment a nearby customer is ready to buy.</p>
-        <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(21,130,62,0.2);border-radius:14px;padding:1.2rem;">
-          <p style="font-size:0.83rem;color:rgba(255,255,255,0.6);margin:0 0 0.6rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;">How Google Decides Who Shows Up Locally</p>
-          <div class="maps-step"><div class="maps-step-num">1</div><span><strong style="color:var(--g5);">Relevance</strong> - Does your business match what they searched?</span></div>
-          <div class="maps-step"><div class="maps-step-num">2</div><span><strong style="color:var(--g5);">Proximity</strong> - How close is your business to the searcher?</span></div>
-          <div class="maps-step"><div class="maps-step-num">3</div><span><strong style="color:var(--g5);">Prominence</strong> - How trusted and well-known is your business online?</span></div>
+        <p class="txt-body">Local SEO (Local Search Engine Optimization) is optimizing your online presence so your business appears prominently when people nearby search for your products or services on Google.</p>
+        <p class="txt-body">Unlike traditional SEO that targets the whole web, <strong>local SEO services</strong> focus on Google Maps, the local 3-pack and city-based searches, right when a nearby customer is ready to buy.</p>
+        <div class="box-green-soft seo-ai-item mt-4">
+          <p class="seo-card-title">How Google decides who shows up locally</p>
+          <ol class="lsp-steps">
+            <li><strong>Relevance:</strong> does your business match what they searched?</li>
+            <li><strong>Proximity:</strong> how close is your business to the searcher?</li>
+            <li><strong>Prominence:</strong> how trusted and well-known is your business online?</li>
+          </ol>
         </div>
       </div>
       <div class="col-lg-6 reveal">
-        <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(21,130,62,0.15);border-radius:24px;padding:2rem;">
-          <p style="font-size:0.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--g4);margin-bottom:1.2rem;">What Local Search Looks Like</p>
-          <!-- Visual: mock Maps 3-pack -->
-          <div style="background:rgba(255,255,255,0.08);border-radius:14px;padding:1rem;margin-bottom:0.8rem;display:flex;align-items:center;gap:0.8rem;">
-            <div style="width:32px;height:32px;border-radius:50%;background:var(--g4);color:var(--g1);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.85rem;flex-shrink:0;">1</div>
-            <div><div style="font-size:0.88rem;font-weight:600;color:var(--cream);">Your Business Name</div><div style="font-size:0.75rem;color:var(--g5);"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> 4.9 · Open Now · 0.3 km</div></div>
+        <div class="bam-card lsp-pack">
+          <p class="lsp-pack-label">What local search looks like</p>
+          <div class="lsp-pack-row is-you">
+            <span class="lsp-pack-num">1</span>
+            <div><span class="lsp-pack-name">Your Business Name</span><span class="lsp-pack-meta"><i class="bi bi-star-fill" aria-hidden="true"></i> 4.9 · Open Now · 0.3 km</span></div>
           </div>
-          <div style="background:rgba(255,255,255,0.04);border-radius:14px;padding:1rem;margin-bottom:0.8rem;display:flex;align-items:center;gap:0.8rem;opacity:0.6;">
-            <div style="width:32px;height:32px;border-radius:50%;background:rgba(21,130,62,0.2);color:var(--g5);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.85rem;flex-shrink:0;">2</div>
-            <div><div style="font-size:0.88rem;font-weight:600;color:rgba(255,255,255,0.6);">Competitor A</div><div style="font-size:0.75rem;color:rgba(149,213,178,0.5);"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> 4.1 · 0.8 km</div></div>
+          <div class="lsp-pack-row">
+            <span class="lsp-pack-num">2</span>
+            <div><span class="lsp-pack-name">Competitor A</span><span class="lsp-pack-meta"><i class="bi bi-star-fill" aria-hidden="true"></i> 4.1 · 0.8 km</span></div>
           </div>
-          <div style="background:rgba(255,255,255,0.04);border-radius:14px;padding:1rem;margin-bottom:1.5rem;display:flex;align-items:center;gap:0.8rem;opacity:0.4;">
-            <div style="width:32px;height:32px;border-radius:50%;background:rgba(21,130,62,0.1);color:var(--g5);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.85rem;flex-shrink:0;">3</div>
-            <div><div style="font-size:0.88rem;font-weight:600;color:rgba(255,255,255,0.4);">Competitor B</div><div style="font-size:0.75rem;color:rgba(149,213,178,0.3);"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> 3.8 · 1.2 km</div></div>
+          <div class="lsp-pack-row">
+            <span class="lsp-pack-num">3</span>
+            <div><span class="lsp-pack-name">Competitor B</span><span class="lsp-pack-meta"><i class="bi bi-star-fill" aria-hidden="true"></i> 3.8 · 1.2 km</span></div>
           </div>
-          <p style="font-size:0.8rem;color:var(--g4);text-align:center;font-weight:600;margin:0;">↑ This is the Google Maps 3-Pack - the #1 goal of local SEO</p>
+          <p class="lsp-pack-note">↑ This is the Google Maps 3-Pack, the #1 goal of local SEO</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ⑤ SOLUTION -->
+<!-- SECTION 4 — SOLUTION -->
 <section class="bam-section bg-white-custom">
   <div class="container">
-    <div class="row g-5 align-items-center">
-      <div class="col-lg-6 reveal">
-        <span class="solution-badge">✓ The Bamboost Way</span>
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-5 reveal">
         <h2 class="section-title">How We Solve Your Local Visibility Problem</h2>
         <div class="section-divider"></div>
-        <p class="txt-body mb-4">Bamboost is not just a local SEO company - we're an SEO and website optimization partner delivering <a href="../best-seo-company-in-kerala.html">complete SEO services in Kozhikode</a>. We combine Google Business Profile expertise with on-page website strategy to drive real, measurable results: more calls, more visits, more leads.</p>
-        <div class="solution-item">
-          <div class="sol-icon"><i class="bi bi-geo-alt"></i></div>
-          <div><h5>Google Business Profile Optimization</h5><p>We fully optimize your GBP so Google understands exactly who you are, where you are, and what you do.</p></div>
-        </div>
-        <div class="solution-item">
-          <div class="sol-icon"><i class="bi bi-key"></i></div>
-          <div><h5>Local Keyword Targeting</h5><p>We research and target city-specific and 'near me' keywords that bring purchase-ready customers to you.</p></div>
-        </div>
-        <div class="solution-item">
-          <div class="sol-icon"><i class="bi bi-globe2"></i></div>
-          <div><h5>Website + Local SEO Combined</h5><p>Your website is optimized with local landing pages, schema markup, and geo-targeted content for maximum authority.</p></div>
-        </div>
-        <div class="solution-item">
-          <div class="sol-icon"><i class="bi bi-star"></i></div>
-          <div><h5>Review & Reputation Building</h5><p>We help you generate genuine positive reviews - the single biggest factor in local ranking and customer trust.</p></div>
+        <p class="txt-body">Bamboost is not just a local SEO company. We're an SEO and website optimization partner delivering <a href="../best-seo-company-in-kerala.html" class="seo-inline-link">complete SEO services in Kozhikode</a>, combining Google Business Profile expertise with on-page website strategy for more calls, visits and leads.</p>
+        <div class="box-green-soft seo-ai-item mt-4">
+          <p class="svc-quote">"We don't just rank your business. We build the digital roots that sustain long-term local growth."</p>
         </div>
       </div>
-      <div class="col-lg-6 reveal">
-        <div style="background:var(--g2);border-radius:24px;padding:2.5rem;">
-          <blockquote style="font-family:var(--serif);font-size:1.25rem;font-style:italic;color:var(--g5);border-left:3px solid var(--gold);padding-left:1.2rem;line-height:1.6;margin-bottom:1.5rem;">"We don't just rank your business - we build the digital roots that sustain long-term local growth."</blockquote>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.7rem;">
-            <div style="background:rgba(21,130,62,0.1);border:1px solid rgba(21,130,62,0.2);border-radius:12px;padding:0.9rem;text-align:center;"><span style="font-family:var(--serif);font-size:1.6rem;font-weight:700;color:var(--g4);display:block;">4×</span><span style="font-size:0.72rem;color:rgba(255,255,255,0.5);">More Calls on Average</span></div>
-            <div style="background:rgba(21,130,62,0.1);border:1px solid rgba(21,130,62,0.2);border-radius:12px;padding:0.9rem;text-align:center;"><span style="font-family:var(--serif);font-size:1.6rem;font-weight:700;color:var(--g4);display:block;">Top 3</span><span style="font-size:0.72rem;color:rgba(255,255,255,0.5);">Maps Position Achieved</span></div>
-            <div style="background:rgba(21,130,62,0.1);border:1px solid rgba(21,130,62,0.2);border-radius:12px;padding:0.9rem;text-align:center;"><span style="font-family:var(--serif);font-size:1.6rem;font-weight:700;color:var(--g4);display:block;">4 Wks</span><span style="font-size:0.72rem;color:rgba(255,255,255,0.5);">First Results Visible</span></div>
-            <div style="background:rgba(21,130,62,0.1);border:1px solid rgba(21,130,62,0.2);border-radius:12px;padding:0.9rem;text-align:center;"><span style="font-family:var(--serif);font-size:1.6rem;font-weight:700;color:var(--g4);display:block;">50+</span><span style="font-size:0.72rem;color:rgba(255,255,255,0.5);">Businesses Ranked Locally</span></div>
+      <div class="col-lg-7">
+        <div class="row g-3">
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Google Business Profile optimization</p>
+              <p>A fully optimized profile so Google understands who you are, where you are and what you do.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-key-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Local keyword targeting</p>
+              <p>City-specific and "near me" keywords that bring purchase-ready customers to you.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-globe2" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Website + local SEO combined</p>
+              <p>Local landing pages, schema markup and geo-targeted content for maximum authority.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-star-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Review and reputation building</p>
+              <p>Genuine positive reviews, the biggest factor in local ranking and customer trust.</p>
+            </div>
           </div>
         </div>
       </div>
     </div>
+    <div class="row g-3 mt-4">
+      <div class="col-6 col-md-3 reveal"><div class="svc-stat"><span class="stat-num-dark">50+</span><span class="stat-label">Local businesses ranked</span></div></div>
+      <div class="col-6 col-md-3 reveal"><div class="svc-stat"><span class="stat-num-dark">3×</span><span class="stat-label">Average lead growth</span></div></div>
+      <div class="col-6 col-md-3 reveal"><div class="svc-stat"><span class="stat-num-dark">90%</span><span class="stat-label">Clients in top 3 Maps</span></div></div>
+      <div class="col-6 col-md-3 reveal"><div class="svc-stat"><span class="stat-num-dark">4 Wks</span><span class="stat-label">To first visible results</span></div></div>
+    </div>
   </div>
 </section>
 
-<!-- ⑥ KEY BENEFITS -->
+<!-- SECTION 5 — KEY BENEFITS -->
 <section class="bam-section bg-cream2">
   <div class="container">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Business Outcomes</span>
-      <h2 class="section-title">What You <em>Actually Gain</em> from Local SEO Services</h2>
+      <h2 class="section-title">What You Actually Gain from Local SEO Services</h2>
       <div class="section-divider center"></div>
     </div>
-    <div class="row g-4">
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-telephone-fill"></i></span><h3>More Calls & Direct Inquiries</h3><p>When your business appears at the top of local results, customers call you directly - no middlemen, no ads spend required.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-map-fill"></i></span><h3>Higher Google Maps Visibility</h3><p>Appear in the coveted Maps 3-pack for your city and service keywords - the most valuable real estate in local search.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-person-walking"></i></span><h3>Increased Foot Traffic</h3><p>75% of people who search locally visit a business within 24 hours. Local SEO puts you in front of these ready-to-visit customers.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-trophy-fill"></i></span><h3>Beat Local Competitors</h3><p>Most small businesses don't optimize their local presence properly. A smart strategy puts you ahead of all of them quickly.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-bullseye"></i></span><h3>Qualified, High-Intent Leads</h3><p>Local searchers aren't just browsing - they need something now. Local SEO brings customers at the peak of purchase intent.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-shield-check"></i></span><h3>Long-Term Brand Authority</h3><p>Unlike paid ads that stop when you stop paying, local SEO builds a reputation and ranking that compounds month after month.</p></div></div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-telephone-fill" aria-hidden="true"></i></span><h3>More calls and direct enquiries</h3><p>When you appear at the top of local results, customers call you directly, with no middlemen and no ad spend.</p></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-map-fill" aria-hidden="true"></i></span><h3>Higher Google Maps visibility</h3><p>Appear in the Maps 3-pack for your city and service keywords, the most valuable spot in local search.</p></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-person-walking" aria-hidden="true"></i></span><h3>More foot traffic</h3><p>75% of people who search locally visit a business within 24 hours. Local SEO puts you in front of them.</p></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-trophy-fill" aria-hidden="true"></i></span><h3>Beat local competitors</h3><p>Most small businesses don't optimize their local presence properly. A smart strategy puts you ahead quickly.</p></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-bullseye" aria-hidden="true"></i></span><h3>High-intent leads</h3><p>Local searchers need something now. Local SEO reaches customers at the peak of purchase intent.</p></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-shield-check" aria-hidden="true"></i></span><h3>Long-term brand authority</h3><p>Unlike ads that stop when you stop paying, local SEO builds rankings and reputation that compound.</p></div></div>
     </div>
   </div>
 </section>
 
-<!-- ⑦ OUR LOCAL SEO SERVICES -->
-<section class="bam-section bg-dark-green">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">Our Services</span>
-      <h2 class="section-title light">Complete <em>Local SEO Optimization</em> - Everything Your Business Needs</h2>
-    </div>
-    <div class="row g-4">
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card-dark"><span class="card-icon"><i class="bi bi-geo-alt-fill"></i></span><h3>Google Business Profile Optimization</h3><p>We optimize every element of your GBP - categories, service descriptions, photos, Q&A, posts, and keywords - so Google ranks you confidently in Maps results.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card-dark"><span class="card-icon"><i class="bi bi-key-fill"></i></span><h3>Local Keyword Research & Strategy</h3><p>We identify the exact terms your local customers type - city names, 'near me' queries, service + location combos - and build your entire strategy around them.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card-dark"><span class="card-icon"><i class="bi bi-clipboard-check"></i></span><h3>Citation Building & NAP Consistency</h3><p>We list your business accurately across 50+ local directories and ensure your Name, Address, Phone are identical everywhere - a critical Maps ranking signal.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card-dark"><span class="card-icon"><i class="bi bi-globe"></i></span><h3>On-Page Local SEO</h3><p>City-specific landing pages, local schema markup, geo-targeted meta tags and content - your website becomes a powerful local ranking machine.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card-dark"><span class="card-icon"><i class="bi bi-link-45deg"></i></span><h3>Local Link Building</h3><p>We earn backlinks from locally relevant websites, Kerala-based directories, industry platforms, and community sites that strengthen your domain authority.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card-dark"><span class="card-icon"><i class="bi bi-star-fill"></i></span><h3>Review Management & Strategy</h3><p>We create a system for generating authentic 5-star reviews, responding professionally to feedback, and using reviews to signal trust to both Google and customers.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ⑧ GOOGLE MAPS RANKING STRATEGY -->
+<!-- SECTION 6 — SERVICES -->
 <section class="bam-section bg-white-custom">
   <div class="container">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Maps Strategy</span>
-      <h2 class="section-title">How We Get You Ranked on <em>Google Maps</em></h2>
+      <h2 class="section-title">Complete Local SEO Optimization: Everything Your Business Needs</h2>
       <div class="section-divider center"></div>
-      <p class="txt-body" style="max-width:540px;margin:0 auto;">Google Maps ranking isn't luck - it's a science. We master all three factors Google uses to decide which businesses appear in the local 3-pack.</p>
     </div>
-    <div class="row g-4 mb-5">
-      <div class="col-md-4 reveal">
-        <div style="background:var(--g1);border-radius:20px;padding:2rem;height:100%;text-align:center;">
-          <span style="font-size:2.2rem;display:block;margin-bottom:0.7rem;color:var(--g4);"><i class="bi bi-bullseye"></i></span>
-          <h4 style="font-family:var(--serif);font-size:1.3rem;color:var(--g4);margin-bottom:0.5rem;">Relevance</h4>
-          <p style="font-size:0.83rem;color:rgba(255,255,255,0.65);line-height:1.7;margin:0;">We align your GBP categories, services, descriptions and website content with exactly what your local customers are searching for.</p>
-        </div>
-      </div>
-      <div class="col-md-4 reveal">
-        <div style="background:var(--g2);border-radius:20px;padding:2rem;height:100%;text-align:center;border:1px solid rgba(21,130,62,0.2);">
-          <span style="font-size:2.2rem;display:block;margin-bottom:0.7rem;color:var(--g4);"><i class="bi bi-geo-alt"></i></span>
-          <h4 style="font-family:var(--serif);font-size:1.3rem;color:var(--g4);margin-bottom:0.5rem;">Proximity</h4>
-          <p style="font-size:0.83rem;color:rgba(255,255,255,0.65);line-height:1.7;margin:0;">We optimize your service area, location signals, and geo-tagged content to ensure maximum coverage across your target locations.</p>
-        </div>
-      </div>
-      <div class="col-md-4 reveal">
-        <div style="background:var(--g1);border-radius:20px;padding:2rem;height:100%;text-align:center;">
-          <span style="font-size:2.2rem;display:block;margin-bottom:0.7rem;color:var(--g4);"><i class="bi bi-award"></i></span>
-          <h4 style="font-family:var(--serif);font-size:1.3rem;color:var(--g4);margin-bottom:0.5rem;">Prominence</h4>
-          <p style="font-size:0.83rem;color:rgba(255,255,255,0.65);line-height:1.7;margin:0;">We build your online authority through citations, backlinks, reviews, and consistent brand signals that tell Google you're a trusted business.</p>
-        </div>
-      </div>
-    </div>
-    <div style="background:var(--g2);border-radius:20px;padding:2rem;" class="reveal">
-      <div class="row g-3 text-center">
-        <div class="col-6 col-md-3"><p style="font-size:0.72rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--g4);margin-bottom:0.3rem;">What We Optimize</p></div>
-        <div class="col-6 col-md-3" style="background:rgba(21,130,62,0.08);border-radius:10px;padding:0.7rem;"><span style="font-size:0.83rem;color:rgba(255,255,255,0.8);"><i class="bi bi-pencil-square"></i> GBP Posts & Updates</span></div>
-        <div class="col-6 col-md-3" style="background:rgba(21,130,62,0.08);border-radius:10px;padding:0.7rem;"><span style="font-size:0.83rem;color:rgba(255,255,255,0.8);"><i class="bi bi-images"></i> Photos & Videos</span></div>
-        <div class="col-6 col-md-3" style="background:rgba(21,130,62,0.08);border-radius:10px;padding:0.7rem;"><span style="font-size:0.83rem;color:rgba(255,255,255,0.8);"><i class="bi bi-geo-alt"></i> Service Area Setup</span></div>
-        <div class="col-6 col-md-3"></div>
-        <div class="col-6 col-md-3" style="background:rgba(21,130,62,0.08);border-radius:10px;padding:0.7rem;"><span style="font-size:0.83rem;color:rgba(255,255,255,0.8);"><i class="bi bi-question-circle"></i> Q&A Optimization</span></div>
-        <div class="col-6 col-md-3" style="background:rgba(21,130,62,0.08);border-radius:10px;padding:0.7rem;"><span style="font-size:0.83rem;color:rgba(255,255,255,0.8);"><i class="bi bi-star"></i> Review Strategy</span></div>
-        <div class="col-6 col-md-3" style="background:rgba(21,130,62,0.08);border-radius:10px;padding:0.7rem;"><span style="font-size:0.83rem;color:rgba(255,255,255,0.8);"><i class="bi bi-bar-chart-line"></i> Insights Tracking</span></div>
-      </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span><h3>Google Business Profile optimization</h3><p>Categories, service descriptions, photos, Q&amp;A, posts and keywords, so Google ranks you confidently in Maps.</p><a href="../blogs/rank-higher-on-google-maps.html" class="card-link">Google Maps ranking tips →</a></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-key-fill" aria-hidden="true"></i></span><h3>Local keyword research</h3><p>City names, "near me" queries and service + location combinations your local customers type.</p></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-clipboard-check" aria-hidden="true"></i></span><h3>Citations and NAP consistency</h3><p>Accurate listings across 50+ local directories with identical Name, Address and Phone, a key Maps signal.</p></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-globe" aria-hidden="true"></i></span><h3>On-page local SEO</h3><p>City-specific landing pages, local schema, geo-targeted meta tags and content.</p><a href="on-page-seo-services.html" class="card-link">on-page SEO services →</a></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-link-45deg" aria-hidden="true"></i></span><h3>Local link building</h3><p>Links from local websites, Kerala directories, industry platforms and community sites.</p><a href="off-page-seo-services.html" class="card-link">off-page SEO services →</a></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-star-fill" aria-hidden="true"></i></span><h3>Review management</h3><p>A system for authentic reviews and professional responses that signal trust to Google and customers.</p></div></div>
     </div>
   </div>
 </section>
 
-<!-- ⑨ SEO + WEB DEVELOPMENT USP -->
-<section class="bam-section bg-darkest">
-  <div class="container">
-    <div class="row g-5 align-items-center">
-      <div class="col-lg-6 reveal">
-        <span class="section-label">Our Edge</span>
-        <h2 class="section-title light">Why SEO + Web Development Together <em>Changes Everything</em></h2>
-        <div class="section-divider"></div>
-        <p style="color:rgba(255,255,255,0.72);font-size:0.97rem;line-height:1.8;margin-bottom:1.5rem;">Most local SEO companies only optimize your Google Business Profile and stop there. Bamboost goes further - we combine <strong style="color:var(--g5);">local search optimization</strong> with a conversion-ready website that turns visitors into paying customers.</p>
-        <div class="usp-row">
-          <div class="usp-icon"><i class="bi bi-signpost-split"></i></div>
-          <div><h5>Location-Specific Landing Pages</h5><p>Dedicated pages for each city or area you serve - built to rank and built to convert.</p></div>
-        </div>
-        <div class="usp-row">
-          <div class="usp-icon"><i class="bi bi-phone"></i></div>
-          <div><h5>Mobile-First Optimization</h5><p>80% of local searches happen on mobile. Your site is built and optimized to perform perfectly on every device.</p></div>
-        </div>
-        <div class="usp-row">
-          <div class="usp-icon"><i class="bi bi-lightning-charge"></i></div>
-          <div><h5>Fast, SEO-Friendly Website Structure</h5><p>Technical SEO foundations - speed, schema, internal linking - that make Google rank you faster and higher.</p></div>
-        </div>
-        <div class="usp-row">
-          <div class="usp-icon"><i class="bi bi-bullseye"></i></div>
-          <div><h5>Conversion-Focused Design</h5><p>Every page is designed not just to rank but to convert visitors into calls, form fills, and walk-ins.</p></div>
-        </div>
-      </div>
-      <div class="col-lg-6 reveal">
-        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(21,130,62,0.15);border-radius:24px;padding:2rem;">
-          <p style="font-size:0.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--g4);margin-bottom:1.4rem;">The Bamboost Advantage vs Standard Local SEO</p>
-          <div style="margin-bottom:1rem;">
-            <div style="display:flex;justify-content:space-between;font-size:0.75rem;color:rgba(255,255,255,0.5);margin-bottom:0.4rem;"><span>Typical Agency</span><span>Bamboost</span></div>
-            <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.7rem;"><div style="flex:1;background:rgba(255,255,255,0.06);border-radius:6px;padding:0.5rem 0.8rem;font-size:0.81rem;color:rgba(255,255,255,0.5);">GBP Only</div><span style="color:var(--g4);font-size:0.8rem;">vs</span><div style="flex:1;background:rgba(21,130,62,0.12);border:1px solid rgba(21,130,62,0.2);border-radius:6px;padding:0.5rem 0.8rem;font-size:0.81rem;color:var(--g5);font-weight:600;">GBP + Website</div></div>
-            <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.7rem;"><div style="flex:1;background:rgba(255,255,255,0.06);border-radius:6px;padding:0.5rem 0.8rem;font-size:0.81rem;color:rgba(255,255,255,0.5);">1 City Target</div><span style="color:var(--g4);font-size:0.8rem;">vs</span><div style="flex:1;background:rgba(21,130,62,0.12);border:1px solid rgba(21,130,62,0.2);border-radius:6px;padding:0.5rem 0.8rem;font-size:0.81rem;color:var(--g5);font-weight:600;">Multi-Location Pages</div></div>
-            <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.7rem;"><div style="flex:1;background:rgba(255,255,255,0.06);border-radius:6px;padding:0.5rem 0.8rem;font-size:0.81rem;color:rgba(255,255,255,0.5);">Rank Only</div><span style="color:var(--g4);font-size:0.8rem;">vs</span><div style="flex:1;background:rgba(21,130,62,0.12);border:1px solid rgba(21,130,62,0.2);border-radius:6px;padding:0.5rem 0.8rem;font-size:0.81rem;color:var(--g5);font-weight:600;">Rank + Convert</div></div>
-            <div style="display:flex;align-items:center;gap:0.6rem;"><div style="flex:1;background:rgba(255,255,255,0.06);border-radius:6px;padding:0.5rem 0.8rem;font-size:0.81rem;color:rgba(255,255,255,0.5);">Monthly Reports</div><span style="color:var(--g4);font-size:0.8rem;">vs</span><div style="flex:1;background:rgba(21,130,62,0.12);border:1px solid rgba(21,130,62,0.2);border-radius:6px;padding:0.5rem 0.8rem;font-size:0.81rem;color:var(--g5);font-weight:600;">Live Dashboard Access</div></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ⑩ OUR PROCESS -->
-<section class="bam-section bg-white-custom">
-  <div class="container">
-    <div class="row g-5">
-      <div class="col-lg-5 reveal">
-        <span class="section-label">Our Process</span>
-        <h2 class="section-title">How We Grow Your <em>Local Presence</em> - Step by Step</h2>
-        <div class="section-divider"></div>
-        <p class="txt-body">Every local SEO campaign we run follows a proven, transparent process. No guesswork - just strategic, data-driven execution that delivers results.</p>
-        <a href="../contact.html" class="btn bam-btn-outline px-5 py-3 mt-3">Start Your Journey →</a>
-      </div>
-      <div class="col-lg-7 reveal">
-        <div class="process-step">
-          <div class="step-num-box">01</div>
-          <div><h5>Local SEO Audit</h5><p>We analyse your current Google Business Profile, website, citations, competitor landscape, and keyword opportunities to build a complete picture of where you stand.</p></div>
-        </div>
-        <div class="process-step">
-          <div class="step-num-box">02</div>
-          <div><h5>Keyword & Location Research</h5><p>We map out every high-intent local search term your potential customers use - by service, by city, by neighbourhood - and prioritize for maximum impact.</p></div>
-        </div>
-        <div class="process-step">
-          <div class="step-num-box">03</div>
-          <div><h5>Google Business Profile Optimization</h5><p>Full GBP setup and optimization - categories, descriptions, photos, services, Q&A, posts, and review strategy - all aligned with target keywords.</p></div>
-        </div>
-        <div class="process-step">
-          <div class="step-num-box">04</div>
-          <div><h5>Website & On-Page Optimization</h5><p>Location landing pages, local schema, city-targeted meta tags, internal linking structure - your website becomes a local ranking powerhouse.</p></div>
-        </div>
-        <div class="process-step">
-          <div class="step-num-box">05</div>
-          <div><h5>Citations, Links & Authority Building</h5><p>We build consistent citations across 50+ directories and earn local backlinks that strengthen your domain's authority in your area.</p></div>
-        </div>
-        <div class="process-step">
-          <div class="step-num-box">06</div>
-          <div><h5>Monitoring, Reporting & Growth</h5><p>Monthly performance reports with Maps rankings, calls, traffic, and enquiry data - plus continuous optimization as rankings grow.</p></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ⑪ RESULTS -->
+<!-- SECTION 7 — GOOGLE MAPS STRATEGY -->
 <section class="bam-section bg-cream2">
   <div class="container">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Case Studies</span>
-      <h2 class="section-title">See What Our <em>Local SEO Services</em> Deliver</h2>
+      <h2 class="section-title">How We Get You Ranked on Google Maps</h2>
       <div class="section-divider center"></div>
-      <p class="text-muted mx-auto" style="max-width:560px;font-size:0.95rem;">Every local SEO engagement is tracked against Maps rankings, calls, and enquiries, and reported to you monthly. Browse our case studies to see this in action.</p>
+      <p class="txt-body mx-auto seo-intro">Google Maps ranking isn't luck. We work on all three factors Google uses to decide which businesses appear in the local 3-pack.</p>
     </div>
-    <div class="text-center mt-2 reveal">
-      <a href="../case-studies.html" class="btn bam-btn-outline px-5 py-3">View Case Studies →</a>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-bullseye" aria-hidden="true"></i></span><h3>Relevance</h3><p>GBP categories, services, descriptions and website content aligned with what local customers search for.</p></div></div>
+      <div class="col-md-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span><h3>Proximity</h3><p>Service area, location signals and geo-tagged content for coverage across your target locations.</p></div></div>
+      <div class="col-md-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-award-fill" aria-hidden="true"></i></span><h3>Prominence</h3><p>Citations, backlinks, reviews and consistent brand signals that tell Google you're a trusted business.</p></div></div>
+    </div>
+    <div class="box-green-soft seo-ai-item mt-4 reveal">
+      <p class="seo-card-title">What we optimize</p>
+      <ul class="lsp-chips">
+        <li><i class="bi bi-pencil-square" aria-hidden="true"></i> GBP posts and updates</li>
+        <li><i class="bi bi-images" aria-hidden="true"></i> Photos and videos</li>
+        <li><i class="bi bi-geo-alt" aria-hidden="true"></i> Service area setup</li>
+        <li><i class="bi bi-question-circle" aria-hidden="true"></i> Q&amp;A optimization</li>
+        <li><i class="bi bi-star" aria-hidden="true"></i> Review strategy</li>
+        <li><i class="bi bi-bar-chart-line" aria-hidden="true"></i> Insights tracking</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- ⑫ WHY CHOOSE BAMBOOST -->
-<section class="bam-section bg-dark-green">
+<!-- SECTION 8 — SEO + WEB DEVELOPMENT -->
+<section class="bam-section bg-white-custom">
   <div class="container">
-    <div class="row g-5 align-items-center">
-      <div class="col-lg-5 reveal">
-        <span class="section-label">Why Bamboost</span>
-        <h2 class="section-title light">Why We're Kerala's Most Trusted <em>Local SEO Company</em></h2>
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-6 reveal">
+        <h2 class="section-title">Why SEO + Web Development Together Changes Everything</h2>
         <div class="section-divider"></div>
-        <p style="color:rgba(255,255,255,0.72);font-size:0.97rem;line-height:1.8;">We're not a generic digital agency. Bamboost was built specifically to help local Kerala businesses get found, get called, and grow - using a combination of local SEO expertise and website optimization that most agencies simply can't offer.</p>
+        <p class="txt-body">Most local SEO companies optimize your Google Business Profile and stop there. Bamboost combines <strong>local search optimization</strong> with a conversion-ready website that turns visitors into paying customers.</p>
+        <div class="row g-3 mt-2">
+          <div class="col-sm-6"><div class="box-green-soft seo-ai-item"><p class="seo-card-title">Location landing pages</p><p>A page for each city or area you serve, built to rank and convert.</p></div></div>
+          <div class="col-sm-6"><div class="box-green-soft seo-ai-item"><p class="seo-card-title">Mobile-first</p><p>80% of local searches happen on mobile. Your site performs on every device.</p></div></div>
+          <div class="col-sm-6"><div class="box-green-soft seo-ai-item"><p class="seo-card-title">Fast, SEO-friendly structure</p><p>Speed, schema and internal linking that help Google rank you faster.</p></div></div>
+          <div class="col-sm-6"><div class="box-green-soft seo-ai-item"><p class="seo-card-title">Conversion-focused design</p><p>Pages built to turn visitors into calls, form fills and walk-ins.</p></div></div>
+        </div>
       </div>
-      <div class="col-lg-7 reveal">
-        <div style="background:#fff;border-radius:20px;padding:2rem;">
-          <div class="choose-item">
-            <div class="choose-icon"><i class="bi bi-geo-alt"></i></div>
-            <div><h5>Kerala-Specific Local SEO Expertise</h5><p>We understand Kerala's local market, languages, consumer behaviour, and search patterns better than any national agency.</p></div>
+      <div class="col-lg-6 reveal">
+        <p class="seo-card-title">The Bamboost advantage vs standard local SEO</p>
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <div class="bam-card">
+              <span class="card-icon" style="background:var(--g6);box-shadow:none;"><i class="bi bi-shop" aria-hidden="true" style="color:var(--g1);"></i></span>
+              <h3>Typical agency</h3>
+              <ul class="lsp-list muted">
+                <li><i class="bi bi-dash-circle" aria-hidden="true"></i>GBP only</li>
+                <li><i class="bi bi-dash-circle" aria-hidden="true"></i>1 city target</li>
+                <li><i class="bi bi-dash-circle" aria-hidden="true"></i>Rank only</li>
+                <li><i class="bi bi-dash-circle" aria-hidden="true"></i>Monthly reports</li>
+              </ul>
+            </div>
           </div>
-          <div class="choose-item">
-            <div class="choose-icon"><i class="bi bi-tools"></i></div>
-            <div><h5>SEO + Web Development Under One Roof</h5><p>Unlike most local SEO agencies, we also build and optimize websites - giving your local SEO campaign a massive technical advantage.</p></div>
+          <div class="col-sm-6">
+            <div class="bam-card" style="border-color:rgba(21,130,62,.35);">
+              <span class="card-icon"><i class="bi bi-check2-circle" aria-hidden="true"></i></span>
+              <h3>Bamboost</h3>
+              <ul class="lsp-list">
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>GBP + website</li>
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Multi-location pages</li>
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Rank + convert</li>
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Live dashboard access</li>
+              </ul>
+            </div>
           </div>
-          <div class="choose-item">
-            <div class="choose-icon"><i class="bi bi-bar-chart-line"></i></div>
-            <div><h5>Transparent Reporting, No Fluff</h5><p>You get clear monthly reports on Maps rankings, calls, website traffic, and lead growth - not vague metrics that mean nothing.</p></div>
-          </div>
-          <div class="choose-item">
-            <div class="choose-icon"><i class="bi bi-trophy"></i></div>
-            <div><h5>Proven Local SEO Track Record</h5><p>50+ businesses across Kerala ranked in local search - clinics, restaurants, real estate, retail, and more.</p></div>
-          </div>
-          <div class="choose-item">
-            <div class="choose-icon"><i class="bi bi-chat-dots"></i></div>
-            <div><h5>Dedicated Support & Communication</h5><p>Direct access to your SEO team - no ticket queues, no offshore delays. Just fast, clear, personalized support.</p></div>
-          </div>
+        </div>
+        <a href="../best-web-development-company-in-kerala.html" class="btn bam-btn-primary px-4 py-2 mt-4">Explore Web Development &#8594;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 9 — PROCESS -->
+<section class="bam-section bg-cream2 process-section" id="how-we-work">
+  <div class="container">
+    <div class="process-layout">
+      <div class="process-intro reveal">
+        <span class="section-label process-eyebrow">Our process</span>
+        <h2 class="section-title">How We Grow Your Local Presence, Step by Step</h2>
+        <div class="section-divider"></div>
+        <p class="txt-body process-lead">Every local SEO campaign follows a proven, transparent process. No guesswork, just data-driven execution.</p>
+        <a href="../contact.html" class="btn bam-btn-primary process-cta">Start with a free audit</a>
+      </div>
+      <div class="process-main">
+        <ol class="process-grid">
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+              <span class="process-num" aria-hidden="true">01</span>
+            </div>
+            <p class="process-card-title">Local SEO audit.</p>
+            <p class="process-card-text">Your Google Business Profile, website, citations, competitors and keyword opportunities.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+              <span class="process-num" aria-hidden="true">02</span>
+            </div>
+            <p class="process-card-title">Keyword and location research.</p>
+            <p class="process-card-text">Every high-intent local search by service, city and neighbourhood, prioritized for impact.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+              <span class="process-num" aria-hidden="true">03</span>
+            </div>
+            <p class="process-card-title">Google Business Profile.</p>
+            <p class="process-card-text">Categories, descriptions, photos, services, Q&amp;A, posts and review strategy aligned with target keywords.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg></span>
+              <span class="process-num" aria-hidden="true">04</span>
+            </div>
+            <p class="process-card-title">Website and on-page SEO.</p>
+            <p class="process-card-text">Location pages, local schema, city-targeted meta tags and internal linking.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span>
+              <span class="process-num" aria-hidden="true">05</span>
+            </div>
+            <p class="process-card-title">Citations, links and authority.</p>
+            <p class="process-card-text">Consistent citations across 50+ directories and local backlinks that build authority.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5"/><path d="M12 16V7"/><path d="M17 16v-8"/></svg></span>
+              <span class="process-num" aria-hidden="true">06</span>
+            </div>
+            <p class="process-card-title">Monitoring and reporting.</p>
+            <p class="process-card-text">Monthly Maps rankings, calls, traffic and enquiries, with continuous optimization.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 10 — WHY BAMBOOST -->
+<section class="bam-section bg-white-custom">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-5 reveal">
+        <h2 class="section-title">Why We're Kerala's Most Trusted Local SEO Company</h2>
+        <div class="section-divider"></div>
+        <p class="txt-body">We're not a generic digital agency. Bamboost was built to help local Kerala businesses get found, get called and grow, combining local SEO expertise with website optimization most agencies can't offer.</p>
+        <a href="../case-studies.html" class="btn bam-btn-outline px-4 py-2 mt-2">See our case studies →</a>
+      </div>
+      <div class="col-lg-7">
+        <div class="row g-3 justify-content-center">
+          <div class="col-sm-6 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span><p class="seo-card-title">Kerala-specific expertise.</p><p>We know Kerala's local market, languages, customer behaviour and search patterns.</p></div></div>
+          <div class="col-sm-6 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-tools" aria-hidden="true"></i></span><p class="seo-card-title">SEO + web development.</p><p>We also build and optimize websites, giving your local SEO a technical advantage.</p></div></div>
+          <div class="col-sm-6 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-bar-chart-line-fill" aria-hidden="true"></i></span><p class="seo-card-title">Transparent reporting.</p><p>Clear monthly reports on Maps rankings, calls, traffic and lead growth.</p></div></div>
+          <div class="col-sm-6 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-trophy-fill" aria-hidden="true"></i></span><p class="seo-card-title">Proven track record.</p><p>50+ Kerala businesses ranked locally: clinics, restaurants, real estate, retail and more.</p></div></div>
+          <div class="col-sm-6 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-chat-dots-fill" aria-hidden="true"></i></span><p class="seo-card-title">Direct support.</p><p>Direct access to your SEO team. No ticket queues, no offshore delays.</p></div></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ⑬ FAQ -->
-<section class="bam-section bg-white-custom">
-  <div class="container" style="max-width:780px;">
+<!-- SECTION 11 — FAQ -->
+<section class="bam-section bg-cream2" id="faq">
+  <div class="container gads-faq-wrap">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">FAQ</span>
-      <h2 class="section-title">Common Questions About <em>Local SEO Services</em></h2>
+      <h2 class="section-title">Common Questions About Local SEO Services</h2>
       <div class="section-divider center"></div>
     </div>
+
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What are local SEO services exactly?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Local SEO services are a set of strategies and optimizations designed to help your business appear prominently in Google Maps, the local 3-pack, and 'near me' searches. This includes Google Business Profile optimization, local keyword targeting, citation building, review management, and local on-page SEO - all aimed at driving more calls, visits, and leads from nearby customers.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">What are local SEO services exactly?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1">Local SEO services are a set of strategies and optimizations designed to help your business appear prominently in Google Maps, the local 3-pack, and 'near me' searches. This includes Google Business Profile optimization, local keyword targeting, citation building, review management, and local on-page SEO - all aimed at driving more calls, visits, and leads from nearby customers.</div>
     </div>
     <div class="bam-faq-item">
-      <button class="bam-faq-q">How long does local SEO take to show results?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Most businesses see initial improvements in 4–6 weeks - increased GBP impressions, more profile views, and early ranking movement. Stronger, stable local rankings typically establish in 2–3 months. Long-term authority builds over 6–12 months and compounds with time, unlike paid ads that stop when you stop paying.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">How long does local SEO take to show results?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">Most businesses see initial improvements in 4–6 weeks - increased GBP impressions, more profile views, and early ranking movement. Stronger, stable local rankings typically establish in 2–3 months. Long-term authority builds over 6–12 months and compounds with time, unlike paid ads that stop when you stop paying.</div>
     </div>
     <div class="bam-faq-item">
-      <button class="bam-faq-q">How do you rank a business on Google Maps?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Google Maps ranking is determined by three core factors: Relevance (does your business match the search query?), Proximity (how close is your business to the searcher?), and Prominence (how trusted and well-known is your business online?). We optimize all three - through GBP, website content, citations, reviews, and local backlinks.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">How do you rank a business on Google Maps?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">Google Maps ranking is determined by three core factors: Relevance (does your business match the search query?), Proximity (how close is your business to the searcher?), and Prominence (how trusted and well-known is your business online?). We optimize all three - through GBP, website content, citations, reviews, and local backlinks.</div>
     </div>
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Do reviews really affect local SEO ranking?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Absolutely. Reviews are one of Google's most important local ranking signals. Businesses with more positive reviews, higher average ratings, and consistent review responses consistently outrank competitors. We help you build a sustainable review generation strategy that improves both your ranking and customer trust.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">Do reviews really affect local SEO ranking?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">Absolutely. Reviews are one of Google's most important local ranking signals. Businesses with more positive reviews, higher average ratings, and consistent review responses consistently outrank competitors. We help you build a sustainable review generation strategy that improves both your ranking and customer trust.</div>
     </div>
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Do I need a website for local SEO to work?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">A well-optimized website significantly strengthens your local ranking authority. While we can optimize your GBP profile alone, businesses with <a href="../best-web-development-company-in-kerala.html">SEO-optimized websites</a> with location landing pages consistently outrank those without. As an SEO + web development company, we can build you a website and optimize it simultaneously for maximum results.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">Do I need a website for local SEO to work?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5">A well-optimized website significantly strengthens your local ranking authority. While we can optimize your GBP profile alone, businesses with <a href="../best-web-development-company-in-kerala.html">SEO-optimized websites</a> with location landing pages consistently outrank those without. As an SEO + web development company, we can build you a website and optimize it simultaneously for maximum results.</div>
     </div>
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Which businesses benefit most from local SEO services in Kerala?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Any business that serves local customers benefits from local SEO. This includes clinics and hospitals, restaurants and cafes, hotels, retail shops, coaching centres, real estate agencies, salons and spas, repair services, legal and financial firms, and more. If you want to attract customers from a specific city or region, local SEO is essential.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">Which businesses benefit most from local SEO services in Kerala?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">Any business that serves local customers benefits from local SEO. This includes clinics and hospitals, restaurants and cafes, hotels, retail shops, coaching centres, real estate agencies, salons and spas, repair services, legal and financial firms, and more. If you want to attract customers from a specific city or region, local SEO is essential.</div>
     </div>
   </div>
 </section>
 
-<!-- ⑭ FINAL CTA -->
-<section class="bam-cta bam-cta-v2 text-center">
+<!-- SECTION 12 — FINAL CTA -->
+<section class="bam-cta bam-cta-v2 text-center" id="final-cta">
   <div class="container">
     <div class="cta-card">
       <h2>Ready to Rank Locally and <em style="color:var(--g5);font-style:italic;">Get More Customers</em>?</h2>
-      <p>We'll audit your local presence, identify your biggest opportunities, and build a local SEO strategy that brings in real calls, real leads, and real growth.</p>
+      <p>We'll audit your local presence, find your biggest opportunities and build a local SEO strategy that brings real calls, real leads and real growth.</p>
       <div class="d-flex justify-content-center flex-wrap gap-3">
-        <a href="../contact.html" class="btn bam-btn-ghost px-5 py-3">Book a Consultation</a>
+        <a href="../contact.html" class="btn bam-btn-ghost px-5 py-3">Get my free local SEO audit</a>
+        <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20local%20SEO%20audit" class="btn bam-btn-outline px-5 py-3" target="_blank" rel="noopener" data-link-location="local_final_cta"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp us</a>
       </div>
     </div>
   </div>
 </section>
 
+</main>
+
+<!-- MOBILE STICKY CTA -->
+<div class="gads-sticky-cta seo-sticky-cta" id="seoStickyCta">
+  <a href="tel:+919090209054" class="btn bam-btn-outline" data-link-location="sticky_mobile"><i class="bi bi-telephone" aria-hidden="true"></i> Call</a>
+  <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20local%20SEO%20audit" class="btn bam-btn-outline" target="_blank" rel="noopener" data-link-location="sticky_mobile"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+  <a href="../contact.html" class="btn bam-btn-green">Free audit</a>
+</div>
+
+<!-- FOOTER -->
 <footer class="bam-footer pt-5 pb-3">
   <div class="container">
     <div class="row g-4 mb-4">
       <div class="col-lg-4 col-md-6">
-        <a class="bam-logo footer-logo d-inline-block mb-3" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784"></a>
+        <a class="bam-logo footer-logo d-inline-block mb-3" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784" loading="lazy"></a>
         <p class="footer-desc">Bamboost LLP: SEO first, with web development and Google Ads, from Kozhikode. We build deep digital roots that drive steady, lasting growth, just like bamboo.</p>
         <div class="d-flex gap-2 mt-3">
          <a href="https://www.facebook.com/profile.php?id=61574353935492" class="social-btn" aria-label="Facebook">f</a>
@@ -618,10 +667,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h6 class="footer-heading">Services</h6>
         <ul class="footer-links">
           <li><a href="../best-seo-company-in-kerala.html">SEO</a></li>
-          <li><a href="../services/local-seo-services.html">Local SEO</a></li>
-          <li><a href="../services/on-page-seo-services.html">On-Page SEO</a></li>
-          <li><a href="../services/off-page-seo-services.html">Off-Page SEO</a></li>
-          <li><a href="../services/technical-seo-services.html">Technical SEO</a></li>
+          <li><a href="local-seo-services.html">Local SEO</a></li>
+          <li><a href="on-page-seo-services.html">On-Page SEO</a></li>
+          <li><a href="off-page-seo-services.html">Off-Page SEO</a></li>
+          <li><a href="technical-seo-services.html">Technical SEO</a></li>
           <li><a href="../best-web-development-company-in-kerala.html">Web Development</a></li>
           <li><a href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
         </ul>
@@ -629,16 +678,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Industries</h6>
         <ul class="footer-links">
-          <li><a href="../services/seo-for-educational-institutes.html">Education</a></li>
-          <li><a href="../services/ecommerce-seo-services.html">Ecommerce</a></li>
-          <li><a href="../services/seo-for-real-estate.html">Real Estate</a></li>
-          <li><a href="../services/seo-for-hotels.html">Hotel</a></li>
+          <li><a href="seo-for-educational-institutes.html">Education</a></li>
+          <li><a href="seo-for-hotels.html">Hotel</a></li>
+          <li><a href="ecommerce-seo-services.html">Ecommerce</a></li>
+          <li><a href="seo-for-real-estate.html">Real Estate</a></li>
         </ul>
       </div>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Company</h6>
         <ul class="footer-links">
-           <li><a href="../about.html">About Us</a></li>
+          <li><a href="../about.html">About Us</a></li>
           <li><a href="../case-studies.html">Case Studies</a></li>
           <li><a href="../blog.html">Blog</a></li>
           <li><a href="../frequently-asked-questions.html">FAQ's</a></li>
@@ -661,7 +710,47 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 </footer>
+
 <script src="../assets/js/bootstrap.bundle.min.js"></script>
 <script src="../assets/js/main.js"></script>
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+
+  // Conversion-intent tracking (GTM Custom Event triggers)
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('a');
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var location = el.getAttribute('data-link-location') || '';
+    if (href.indexOf('tel:') === 0) {
+      window.dataLayer.push({ event: 'click_call', link_location: location });
+    } else if (href.indexOf('https://wa.me/') === 0) {
+      window.dataLayer.push({ event: 'click_whatsapp', link_location: location });
+    }
+  });
+
+  // Keep aria-expanded in sync with the shared FAQ accordion in main.js
+  document.querySelectorAll('.bam-faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      document.querySelectorAll('.bam-faq-item').forEach(function (item) {
+        var btn = item.querySelector('.bam-faq-q');
+        if (btn) btn.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+      });
+    });
+  });
+
+  // Mobile sticky CTA: show after the hero, hide while the final CTA is on screen
+  var sticky = document.getElementById('seoStickyCta');
+  var heroCtas = document.getElementById('heroCtas');
+  var finalCta = document.getElementById('final-cta');
+  if (sticky && heroCtas && finalCta && 'IntersectionObserver' in window) {
+    var heroVisible = true, ctaVisible = false;
+    var update = function () { sticky.classList.toggle('show', !heroVisible && !ctaVisible); };
+    new IntersectionObserver(function (en) { heroVisible = en[0].isIntersecting; update(); }).observe(heroCtas);
+    new IntersectionObserver(function (en) { ctaVisible = en[0].isIntersecting; update(); }).observe(finalCta);
+  }
+})();
+</script>
 </body>
 </html>

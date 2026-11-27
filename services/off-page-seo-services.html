@@ -127,16 +127,27 @@ src="https://www.facebook.com/tr?id=3891606284476113&ev=PageView&noscript=1"
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 <link rel="stylesheet" href="../assets/css/style.min.css">
 
+<style>
+/* Extends the shared .seo-page design (style.min.css) */
+.svc-subhead{font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin:0 0 .6rem}
+.svc-subhead.mt{margin-top:1.4rem}
+.svc-stat{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.4rem 1rem;text-align:center;height:100%}
+.svc-stat .stat-num-dark{font-size:2rem}
+.svc-stat .stat-label{display:block;margin-top:.3rem}
+.svc-quote{font-family:var(--serif);font-size:1.05rem;font-style:italic;color:var(--g1);line-height:1.6;margin:0}
+@media(min-width:992px){.seo-sticky-cta{display:none!important}}
+</style>
 </head>
-<body>
+
+<body class="seo-page">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T7ZBWLQ5"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-
+<!-- NAVIGATION -->
 <nav class="navbar navbar-expand-lg fixed-top bam-nav">
   <div class="container">
-    <a class="navbar-brand bam-logo" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></a>
+    <a class="navbar-brand bam-logo" href="/"><picture><source srcset="../assets/images/bamboost-logo-bg-rm.webp" type="image/webp"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></picture></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -145,24 +156,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="../services.html" role="button" data-bs-toggle="dropdown">Services</a>
+          <a class="nav-link dropdown-toggle active" href="../services.html" role="button" data-bs-toggle="dropdown">Services</a>
           <ul class="dropdown-menu bam-dropdown">
-            <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO) </a></li>
-            <li><a class="dropdown-item" href="../services/local-seo-services.html">Local SEO</a></li>
-            <li><a class="dropdown-item" href="../services/on-page-seo-services.html">On-Page SEO</a></li>
-            <li><a class="dropdown-item" href="../services/off-page-seo-services.html">Off-Page SEO</a></li>
-            <li><a class="dropdown-item" href="../services/technical-seo-services.html">Technical SEO</a></li>
+            <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO)</a></li>
+            <li><a class="dropdown-item" href="technical-seo-services.html">Technical SEO</a></li>
+            <li><a class="dropdown-item" href="on-page-seo-services.html">On-Page SEO</a></li>
+            <li><a class="dropdown-item active" href="off-page-seo-services.html">Off-Page SEO</a></li>
+            <li><a class="dropdown-item" href="local-seo-services.html">Local SEO</a></li>
             <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="../services/seo-for-educational-institutes.html">Education SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-hotels.html">Hotel SEO</a></li>
-            <li><a class="dropdown-item" href="../services/ecommerce-seo-services.html">Ecommerce SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-real-estate.html">Real Estate SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-educational-institutes.html">Education SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-hotels.html">Hotel SEO</a></li>
+            <li><a class="dropdown-item" href="ecommerce-seo-services.html">Ecommerce SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-real-estate.html">Real Estate SEO</a></li>
             <li><hr class="dropdown-divider"></li>
             <li><a class="dropdown-item" href="../best-web-development-company-in-kerala.html">Web Development</a></li>
             <li><a class="dropdown-item" href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
           </ul>
-
-          
         </li>
         <li class="nav-item"><a class="nav-link" href="../case-studies.html">Case Studies</a></li>
         <li class="nav-item"><a class="nav-link" href="../blog.html">Blog</a></li>
@@ -175,83 +184,92 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </nav>
 
-<!-- SECTION 1-HERO  -->
-<section class="bam-hero bam-hero-v2">
+<main>
+
+<!-- HERO -->
+<section class="bam-hero bam-hero-v2 seo-hero" id="top">
   <div class="container position-relative">
-    <div class="bam-hero-content">
-      <div class="hero-v2-breadcrumb"><a href="../">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>Off-Page SEO Services</span></div>
-      <span class="hero-v2-badge"><span class="hero-v2-badge-dot"></span>Authority &amp; Link Building Specialists - Kerala</span>
-      <h1>Expert <em>Off-Page SEO Services</em> - Build Domain Authority, Rankings &amp; Long-Term Organic Growth</h1>
-      <p class="lead">We build the external trust signals, high-quality backlinks, and brand authority that tell Google your website deserves to rank above your competitors.</p>
-      <div class="hero-v2-cta-row">
-        <a href="../contact.html" class="btn bam-btn-green px-5 py-3">Get Free Backlink Audit <i class="bi bi-arrow-right"></i></a>
-        <a href="../contact.html" class="btn bam-btn-outline px-5 py-3">Book Free Strategy Call</a>
+    <div class="seo-hero-grid">
+      <div class="seo-hero-content">
+        <div class="hero-v2-breadcrumb"><a href="https://bamboost.in/">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>Off-Page SEO Services</span></div>
+        <h1>Expert Off-Page SEO Services to Build Domain Authority, Rankings &amp; Long-Term Organic Growth</h1>
+        <p class="lead">We build the external trust signals, high-quality backlinks, and brand authority that tell Google your website deserves to rank above your competitors.</p>
+        <div class="seo-hero-ctas" id="heroCtas">
+          <a href="../contact.html" class="btn bam-btn-primary seo-hero-btn">Get Free Backlink Audit <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20SEO%20audit" class="seo-hero-link" target="_blank" rel="noopener" data-link-location="offpage_hero"><span class="seo-hero-link-icon" aria-hidden="true"><i class="bi bi-whatsapp"></i></span>WhatsApp us</a>
+        </div>
       </div>
-      <div class="hero-v2-chip-row">
-        <span class="hero-v2-chip"><i class="bi bi-link-45deg"></i>Link Building</span>
-        <span class="hero-v2-chip"><i class="bi bi-graph-up"></i>Domain Authority</span>
-        <span class="hero-v2-chip"><i class="bi bi-chat-quote"></i>Brand Mentions</span>
-        <span class="hero-v2-chip"><i class="bi bi-shield-check"></i>White-Hat Only</span>
+      <div class="seo-hero-media">
+        <img src="../assets/images/blog-images/what-are-backlinks-and-why-they-matter.jpeg" alt="What are backlinks and why they matter for SEO in 2026, shown as websites linking to one another" width="1500" height="844" fetchpriority="high" decoding="async">
       </div>
+      <ul class="seo-hero-benefits" aria-label="What this service does for your business">
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-link-45deg"></i></span><span class="seo-hero-benefit-label">Link Building</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-graph-up"></i></span><span class="seo-hero-benefit-label">Domain Authority</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-chat-quote"></i></span><span class="seo-hero-benefit-label">Brand Mentions</span></li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- SECTION 2-PROBLEM / PAIN POINTS  -->
-<section class="bam-section bg-white-custom">
-  <div class="container">
-    <div class="row g-5 align-items-start">
-      <div class="col-lg-4 reveal">
-        <span class="section-label">The Problem</span>
-        <h2 class="section-title">Why Your Website Isn't Ranking - Even When Your Content Is Good</h2>
-        <div class="section-divider"></div>
-        <p class="txt-body">Many businesses in Kerala invest in website design and content only to find their site buried on page three or four of Google Search. The reason is almost always the same: excellent on-page content without the external authority signals that Google requires to trust a domain enough to rank it prominently. That's why off-page authority building sits at the core of our <a href="../best-seo-company-in-kerala.html">SEO services in Kozhikode</a>.</p>
-        <p class="txt-body mt-3">These are the most common authority and backlink problems we diagnose when auditing new clients' link profiles:</p>
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2 mt-4">Get a Free Backlink Audit &#8594;</a>
+<!-- PROBLEMS -->
+<section class="bam-section seo-problems" aria-labelledby="problems-title">
+  <div class="container position-relative">
+    <div class="text-center seo-problems-head reveal">
+      <h2 class="section-title seo-problems-title" id="problems-title">Why Your Website Isn't Ranking - Even When Your Content Is Good</h2>
+      <p class="txt-body mx-auto seo-problems-intro">Many businesses in Kerala invest in website design and content only to find their site buried on page three or four of Google Search. The reason is almost always the same: excellent on-page content without the external authority signals that Google requires to trust a domain enough to rank it prominently. That's why off-page authority building sits at the core of our <a href="../best-seo-company-in-kerala.html">SEO services in Kozhikode</a>. These are the most common authority and backlink problems we diagnose when auditing new clients' link profiles:</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-graph-up"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Low or Zero Domain Authority</h3>
+            <p class="seo-pcard-text">A website with little to no backlink history has low domain authority - meaning Google doesn't yet have enough external evidence to trust and rank it, regardless of how good the on-page content is. Building domain authority takes time and a systematic link acquisition strategy.</p>
+          </div>
+        </div>
       </div>
-      <div class="col-lg-8">
-        <div class="row g-3">
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-graph-up"></i> Problem 1</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Low or Zero Domain Authority</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">A website with little to no backlink history has low domain authority - meaning Google doesn't yet have enough external evidence to trust and rank it, regardless of how good the on-page content is. Building domain authority takes time and a systematic link acquisition strategy.</p>
-            </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-link-45deg"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">No Quality Backlinks</h3>
+            <p class="seo-pcard-text">Ranking without quality backlinks in competitive markets is nearly impossible. If your competitors have earned links from authoritative, relevant websites and you haven't, they will consistently outrank you regardless of how well your individual pages are optimized.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-link-45deg"></i> Problem 2</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">No Quality Backlinks</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Ranking without quality backlinks in competitive markets is nearly impossible. If your competitors have earned links from authoritative, relevant websites and you haven't, they will consistently outrank you regardless of how well your individual pages are optimized.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-slash-circle"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Toxic or Spammy Link Profile</h3>
+            <p class="seo-pcard-text">Previous vendors may have built cheap, spammy backlinks that now actively harm your rankings. Google's Penguin algorithm identifies unnatural link patterns and penalizes websites with manipulative link profiles - sometimes erasing years of ranking progress.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-slash-circle"></i> Problem 3</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Toxic or Spammy Link Profile</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Previous vendors may have built cheap, spammy backlinks that now actively harm your rankings. Google's Penguin algorithm identifies unnatural link patterns and penalizes websites with manipulative link profiles - sometimes erasing years of ranking progress.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-eye"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Poor Brand Visibility Online</h3>
+            <p class="seo-pcard-text">Google increasingly uses brand signals - mentions, citations, and brand searches - as authority indicators. Businesses with low brand visibility online struggle to build the trust signals needed to rank for competitive keywords, even with a technically sound website.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-eye"></i> Problem 4</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Poor Brand Visibility Online</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Google increasingly uses brand signals - mentions, citations, and brand searches - as authority indicators. Businesses with low brand visibility online struggle to build the trust signals needed to rank for competitive keywords, even with a technically sound website.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-search"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Competitors Outranking You With Stronger Authority</h3>
+            <p class="seo-pcard-text">Your competitors are actively building backlinks every month. Without a structured <strong>off-page SEO company</strong> working on your link profile simultaneously, the authority gap widens every month - making it progressively harder and more expensive to catch up.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-search"></i> Problem 5</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Competitors Outranking You With Stronger Authority</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Your competitors are actively building backlinks every month. Without a structured <strong>off-page SEO company</strong> working on your link profile simultaneously, the authority gap widens every month - making it progressively harder and more expensive to catch up.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-geo-alt"></i> Problem 6</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Invisible in Local Business Searches</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Missing or inconsistent business citations across Google, Bing, directories, and local platforms hurt your local SEO performance significantly. Citation accuracy is one of the key off-page signals Google uses to validate and rank local business searches.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-geo-alt"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Invisible in Local Business Searches</h3>
+            <p class="seo-pcard-text">Missing or inconsistent business citations across Google, Bing, directories, and local platforms hurt your local SEO performance significantly. Citation accuracy is one of the key off-page signals Google uses to validate and rank local business searches.</p>
           </div>
         </div>
       </div>
@@ -259,48 +277,47 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 3-SOLUTION  -->
-<section class="bam-section bg-dark-green">
+<section class="bam-section bg-cream2">
   <div class="container">
     <div class="row g-5 align-items-center">
       <div class="col-lg-5 reveal">
-        <span class="section-label">Our Solution</span>
-        <h2 class="section-title light">How Bamboost Builds the Authority That Moves Your Website Up Google Search</h2>
+        
+        <h2 class="section-title">How Bamboost Builds the Authority That Moves Your Website Up Google Search</h2>
         <div class="section-divider"></div>
-        <p class="txt-muted-hero">Bamboost is not a link-building factory. We are an <strong>off-page SEO company</strong> specialising in Search Engine Optimization authority building, focused on genuine, sustainable domain authority growth through quality over quantity - acquiring backlinks that Google respects, building brand signals that Google recognizes, and developing the external trust profile that makes consistent page-one rankings achievable and maintainable.</p>
-        <p class="txt-muted-hero mt-3">Every backlink we build is from a real, relevant, authoritative website-because search engine optimization authority is earned, not manufactured. Every guest post we place adds topical authority to your domain. Every citation we build is accurate and consistent. And every brand mention we earn through outreach marketing adds to the credibility signals that Google evaluates when deciding where your website belongs in search results.</p>
+        <p class="txt-body">Bamboost is not a link-building factory. We are an <strong>off-page SEO company</strong> specialising in Search Engine Optimization authority building, focused on genuine, sustainable domain authority growth through quality over quantity - acquiring backlinks that Google respects, building brand signals that Google recognizes, and developing the external trust profile that makes consistent page-one rankings achievable and maintainable.</p>
+        <p class="txt-body mt-3">Every backlink we build is from a real, relevant, authoritative website-because search engine optimization authority is earned, not manufactured. Every guest post we place adds topical authority to your domain. Every citation we build is accurate and consistent. And every brand mention we earn through outreach marketing adds to the credibility signals that Google evaluates when deciding where your website belongs in search results.</p>
         <div class="d-flex flex-wrap gap-3 mt-4">
-          <a href="../contact.html" class="btn bam-btn-green px-4 py-2">Build My Authority &#8594;</a>
-          <a href="../best-seo-company-in-kerala.html" class="btn bam-btn-ghost px-4 py-2">Full SEO Services</a>
+          <a href="../contact.html" class="btn bam-btn-primary px-4 py-2">Build My Authority &#8594;</a>
+          <a href="../best-seo-company-in-kerala.html" class="btn bam-btn-outline px-4 py-2">Full SEO Services</a>
         </div>
       </div>
       <div class="col-lg-7 reveal">
-        <div class="row g-3">
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-link-45deg"></i></span>
-              <h5>Strategic Link Building</h5>
+        <div class="row g-3 justify-content-center">
+          <div class="col-sm-6">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-link-45deg"></i></span>
+              <p class="seo-card-title">Strategic Link Building</p>
               <p>We identify and acquire backlinks from high-authority, topically relevant websites that add genuine ranking power to your domain - not just link count.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-pencil-square"></i></span>
-              <h5>Guest Posting &amp; Content Outreach</h5>
+          <div class="col-sm-6">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-pencil-square"></i></span>
+              <p class="seo-card-title">Guest Posting &amp; Content Outreach</p>
               <p>Published content on authoritative industry publications builds topical expertise signals that Google uses to evaluate how much your domain deserves to rank in your niche.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-stars"></i></span>
-              <h5>Brand Authority Building</h5>
+          <div class="col-sm-6">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-stars"></i></span>
+              <p class="seo-card-title">Brand Authority Building</p>
               <p>Brand mentions, press features, and digital PR campaigns build the brand signal strength that Google increasingly values as an authority indicator alongside traditional backlinks.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-geo-alt-fill"></i></span>
-              <h5>Citation &amp; Local Authority</h5>
+          <div class="col-sm-6">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-geo-alt-fill"></i></span>
+              <p class="seo-card-title">Citation &amp; Local Authority</p>
               <p>Consistent, accurate business citations across authoritative directories build the local authority signals that improve both Google Maps rankings and local search visibility.</p>
             </div>
           </div>
@@ -310,42 +327,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- MICRO CTA 1 -->
-<div class="micro-cta">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <span class="mc-icon"><i class="bi bi-link-45deg"></i></span>
-        <div>
-          <p class="mc-headline">Find Out Why Your Website Isn't Ranking - Get a Free Backlink &amp; Authority Audit</p>
-          <p class="mc-sub">We'll analyse your current backlink profile, identify toxic links, and show you exactly what authority building your website needs to outrank your competitors.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-green px-4 py-2">Get Free Audit &#8594;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 4-WHAT IS OFF-PAGE SEO  -->
-<section class="bam-section bg-cream2">
+<section class="bam-section bg-white-custom">
   <div class="container">
     <div class="row g-5 align-items-start">
       <div class="col-lg-6 reveal">
-        <span class="section-label">Understanding Off-Page SEO</span>
-        <h2 class="section-title">What Are <em>Off-Page SEO Services</em> and Why Does Google Care About Them?</h2>
+        
+        <h2 class="section-title">What Are Off-Page SEO Services and Why Does Google Care About Them?</h2>
         <div class="section-divider"></div>
-        <h3 style="font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin-bottom:0.6rem;">What Off-Page SEO Actually Is</h3>
+        <h3 class="svc-subhead">What Off-Page SEO Actually Is</h3>
         <p class="txt-body"><strong>Off-page SEO services</strong> cover everything that happens outside your own website that influences where Google ranks you in search results. While on-page SEO optimizes what is on your pages, off-page SEO builds the external signals that tell Google your website is trustworthy, authoritative, and deserving of prominent rankings. The most important of these signals are backlinks - links from other websites to yours that act as endorsements in Google's ranking algorithm.</p>
         <p class="txt-body mt-3">Think of backlinks as votes in an election. Every reputable website that links to yours is casting a vote of confidence that your content is valuable and your domain is trustworthy. The more high-quality votes you accumulate from authoritative, relevant sources, the higher your domain authority rises - and the easier it becomes to rank for competitive keywords across your entire website, not just individual pages.</p>
-        <h3 style="font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin:1.4rem 0 0.6rem;">How Google Evaluates Authority</h3>
+        <h3 class="svc-subhead mt">How Google Evaluates Authority</h3>
         <p class="txt-body">Google evaluates backlinks across multiple dimensions: the authority of the linking domain, the topical relevance of the linking page to your content, the anchor text used in the link, the placement of the link on the referring page, and the overall diversity and naturalness of your complete link profile. Our <strong>off-page SEO techniques</strong> are designed to build exactly the type of backlink profile that Google rewards - diverse, relevant, high-quality, and entirely white-hat.</p>
       </div>
       <div class="col-lg-6 reveal">
-        <div class="what-box mb-3">
-          <blockquote>"A strong backlink from one authoritative, relevant website can move your rankings more than a hundred links from low-quality directories. We build the links that move needles."</blockquote>
-        </div>
+        <div class="box-green-soft seo-ai-item mb-3"><p class="svc-quote">"A strong backlink from one authoritative, relevant website can move your rankings more than a hundred links from low-quality directories. We build the links that move needles."</p></div>
         <!-- Authority signals visual -->
         <div style="background:var(--cream2);border:1px solid rgba(45,106,79,0.1);border-radius:18px;padding:1.6rem;">
           <h5 style="font-family:var(--serif);font-size:1rem;color:var(--g2);font-weight:700;margin-bottom:1rem;">&#128269; What Google Evaluates Off Your Pages</h5>
@@ -363,15 +359,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 5-KEY BENEFITS  -->
-<section class="bam-section bg-white-custom">
+<section class="bam-section bg-cream2">
   <div class="container">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Business Outcomes</span>
-      <h2 class="section-title">What Expert <em>Off-Page SEO Services</em> Deliver for Your Business</h2>
-      <p class="text-muted mx-auto" style="max-width:580px;font-size:0.95rem;">Our <strong>off-page SEO company</strong> measures success in the business outcomes that matter - higher Google Search rankings, growing organic traffic, and more qualified leads from your website.</p>
+      
+      <h2 class="section-title">What Expert Off-Page SEO Services Deliver for Your Business</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Our <strong>off-page SEO company</strong> measures success in the business outcomes that matter - higher Google Search rankings, growing organic traffic, and more qualified leads from your website.</p>
     </div>
-    <div class="row g-4">
+    <div class="row g-4 justify-content-center">
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
           <span class="card-icon"><i class="bi bi-trophy-fill"></i></span>
@@ -418,15 +414,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 6-OFF-PAGE SEO SERVICES (CORE) -->
-<section class="bam-section bg-cream2">
+<section class="bam-section bg-white-custom">
   <div class="container">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Our Off-Page SEO Services</span>
-      <h2 class="section-title">Complete <em>Off-Page SEO Services</em> - Every Strategy That Builds Rankings Authority</h2>
-      <p class="text-muted mx-auto" style="max-width:640px;font-size:0.95rem;">Our <strong>off-page SEO techniques</strong> cover every external signal that Google evaluates when determining your domain's authority and where your pages deserve to rank in search results.</p>
+      
+      <h2 class="section-title">Complete Off-Page SEO Services - Every Strategy That Builds Rankings Authority</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Our <strong>off-page SEO techniques</strong> cover every external signal that Google evaluates when determining your domain's authority and where your pages deserve to rank in search results.</p>
     </div>
-    <div class="row g-4">
+    <div class="row g-4 justify-content-center">
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
           <span class="card-icon"><i class="bi bi-link-45deg"></i></span>
@@ -487,17 +483,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 7-QUALITY VS QUANTITY (DIFFERENTIATION) -->
-<section class="bam-section bg-dark-green">
+<section class="bam-section bg-cream2">
   <div class="container">
     <div class="row g-5 align-items-center">
       <div class="col-lg-5 reveal">
-        <span class="section-label">Why Quality Matters</span>
-        <h2 class="section-title light">Why <em>Cheap Backlinks Hurt</em> Your Rankings - and What We Do Differently</h2>
+        
+        <h2 class="section-title">Why Cheap Backlinks Hurt Your Rankings - and What We Do Differently</h2>
         <div class="section-divider"></div>
-        <p class="txt-muted-hero">The off-page SEO industry is full of vendors offering hundreds of backlinks for a few hundred rupees. These bulk link services use link farms, private blog networks, and automated directory submissions that look like shortcuts but are actually ranking poison. Google's algorithm is specifically designed to identify and penalize manipulative link patterns - and when a penalty hits, it can wipe out years of organic ranking progress.</p>
-        <p class="txt-muted-hero mt-3">Bamboost operates on the opposite principle: fewer, better links from real, authoritative websites in relevant industries. One genuine backlink from a high-authority publication in your industry is worth more ranking power than five hundred links from low-quality directories. This quality-focused approach is slower but produces sustainable, penalty-free authority growth that compounds month after month.</p>
-        <a href="../contact.html" class="btn bam-btn-green px-4 py-2 mt-4">Build Quality Links &#8594;</a>
+        <p class="txt-body">The off-page SEO industry is full of vendors offering hundreds of backlinks for a few hundred rupees. These bulk link services use link farms, private blog networks, and automated directory submissions that look like shortcuts but are actually ranking poison. Google's algorithm is specifically designed to identify and penalize manipulative link patterns - and when a penalty hits, it can wipe out years of organic ranking progress.</p>
+        <p class="txt-body mt-3">Bamboost operates on the opposite principle: fewer, better links from real, authoritative websites in relevant industries. One genuine backlink from a high-authority publication in your industry is worth more ranking power than five hundred links from low-quality directories. This quality-focused approach is slower but produces sustainable, penalty-free authority growth that compounds month after month.</p>
+        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2 mt-4">Build Quality Links &#8594;</a>
       </div>
       <div class="col-lg-7">
         <!-- Quality vs Quantity comparison table -->
@@ -534,109 +529,78 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-
-<!-- SECTION 8-OUR PROCESS -->
-<section class="bam-section bg-white-custom">
+<!-- PROCESS -->
+<section class="bam-section bg-white-custom process-section" id="how-we-work">
   <div class="container">
-    <div class="row g-5 align-items-start">
-      <div class="col-lg-4 reveal">
-        <span class="section-label">How We Work</span>
-        <h2 class="section-title">Our <em>Off-Page SEO</em> Process - Strategic, Transparent, Results-Driven</h2>
+    <div class="process-layout">
+      <div class="process-intro reveal">
+        <span class="section-label process-eyebrow">Our process</span>
+        <h2 class="section-title">Our Off-Page SEO Process - Strategic, Transparent, Results-Driven</h2>
         <div class="section-divider"></div>
-        <p class="txt-body">Our link building methodology follows a structured, six-stage process that ensures every backlink we acquire is strategic, relevant, and genuinely valuable to your domain's authority profile. We don't build links randomly - every placement is chosen based on topical relevance, domain authority, and the specific ranking goals of your campaign.</p>
-        <p class="txt-body mt-3">Complete transparency throughout: you see every link we build, every metric of the referring domain, and the impact of each placement on your domain authority and keyword rankings every month.</p>
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2 mt-3">Start My Campaign &#8594;</a>
+        <p class="txt-body process-lead">Our link building methodology follows a structured, six-stage process that ensures every backlink we acquire is strategic, relevant, and genuinely valuable to your domain's authority profile. We don't build links randomly - every placement is chosen based on topical relevance, domain authority, and the specific ranking goals of your campaign.</p>
+        <a href="../contact.html" class="btn bam-btn-primary process-cta">Start with a free audit</a>
       </div>
-      <div class="col-lg-8">
-        <div class="process-step reveal">
-          <div class="step-num-box">01</div>
-          <div>
-            <h5>Backlink Audit &amp; Toxic Link Review</h5>
-            <p>We conduct a comprehensive analysis of your current backlink profile using Ahrefs and Semrush - assessing domain authority, identifying toxic or spammy links from previous SEO work, analysing anchor text distribution, and benchmarking your link profile against top-ranking competitors in your market. This audit forms the foundation of your link building strategy.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">02</div>
-          <div>
-            <h5>Competitor Backlink Analysis</h5>
-            <p>We analyse the complete backlink profiles of your top-ranking competitors - identifying which authoritative websites link to them, what content earns the most links in your niche, and which link acquisition opportunities exist that your competitors haven't captured. This competitive intelligence shapes a link building strategy designed to close the authority gap efficiently.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">03</div>
-          <div>
-            <h5>Link Building Strategy Development</h5>
-            <p>Based on the audit and competitor analysis, we develop a custom link building strategy for your domain - specifying the types of links to pursue (guest posts, editorial links, resource pages, citations), the target authority thresholds for each placement, the anchor text distribution plan, and the monthly acquisition targets aligned with your ranking goals.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">04</div>
-          <div>
-            <h5>Outreach, Content &amp; Link Placement</h5>
-            <p>Our outreach marketing team researches and contacts relevant website owners, editors, and bloggers to secure genuine link placements. For guest posting, we research, write, and pitch expert content that provides real value to the target publication's audience - ensuring editorial acceptance and natural link integration that Google evaluates positively.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">05</div>
-          <div>
-            <h5>Quality Review &amp; Verification</h5>
-            <p>Before any link is counted in your monthly report, we verify that it has been successfully placed, that the referring page is indexed by Google, that the domain meets our minimum quality thresholds, and that the link is not marked as nofollow where a dofollow placement was agreed. Every link in your report is a live, verified, quality placement.</p>
-          </div>
-        </div>
+      <div class="process-main">
+        <ol class="process-grid">
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+              <span class="process-num" aria-hidden="true">01</span>
+            </div>
+            <p class="process-card-title">Backlink Audit &amp; Toxic Link Review</p>
+            <p class="process-card-text">We conduct a comprehensive analysis of your current backlink profile using Ahrefs and Semrush - assessing domain authority, identifying toxic or spammy links from previous SEO work, analysing anchor text distribution, and benchmarking your link profile against top-ranking competitors in your market. This audit forms the foundation of your link building strategy.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span>
+              <span class="process-num" aria-hidden="true">02</span>
+            </div>
+            <p class="process-card-title">Competitor Backlink Analysis</p>
+            <p class="process-card-text">We analyse the complete backlink profiles of your top-ranking competitors - identifying which authoritative websites link to them, what content earns the most links in your niche, and which link acquisition opportunities exist that your competitors haven't captured. This competitive intelligence shapes a link building strategy designed to close the authority gap efficiently.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+              <span class="process-num" aria-hidden="true">03</span>
+            </div>
+            <p class="process-card-title">Link Building Strategy Development</p>
+            <p class="process-card-text">Based on the audit and competitor analysis, we develop a custom link building strategy for your domain - specifying the types of links to pursue (guest posts, editorial links, resource pages, citations), the target authority thresholds for each placement, the anchor text distribution plan, and the monthly acquisition targets aligned with your ranking goals.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span>
+              <span class="process-num" aria-hidden="true">04</span>
+            </div>
+            <p class="process-card-title">Outreach, Content &amp; Link Placement</p>
+            <p class="process-card-text">Our outreach marketing team researches and contacts relevant website owners, editors, and bloggers to secure genuine link placements. For guest posting, we research, write, and pitch expert content that provides real value to the target publication's audience - ensuring editorial acceptance and natural link integration that Google evaluates positively.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5"/><path d="M12 16V7"/><path d="M17 16v-8"/></svg></span>
+              <span class="process-num" aria-hidden="true">05</span>
+            </div>
+            <p class="process-card-title">Quality Review &amp; Verification</p>
+            <p class="process-card-text">Before any link is counted in your monthly report, we verify that it has been successfully placed, that the referring page is indexed by Google, that the domain meets our minimum quality thresholds, and that the link is not marked as nofollow where a dofollow placement was agreed. Every link in your report is a live, verified, quality placement.</p>
+          </li>
+        </ol>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SECTION 9 — CASE STUDIES POINTER -->
-<section class="bam-section bg-dark-green">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">Real Results</span>
-      <h2 class="section-title light">See What Our <em>Off-Page SEO Services</em> Deliver</h2>
-      <p style="color:rgba(255,255,255,0.6);font-size:0.93rem;max-width:560px;margin:0 auto;">Every off-page SEO engagement is tracked against domain authority and ranking movement, and reported to you monthly. Browse our case studies to see this in action.</p>
-    </div>
-    <div class="text-center">
-      <a href="../case-studies.html" class="btn bam-btn-green px-5 py-3">View Case Studies &#8594;</a>
-    </div>
-  </div>
-</section>
-
-<!-- MICRO CTA 2 -->
-<div class="micro-cta mc-cream">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <span class="mc-icon"><i class="bi bi-graph-up-arrow"></i></span>
-        <div>
-          <p class="mc-headline">Want Domain Authority Growth and Ranking Improvements Like These?</p>
-          <p class="mc-sub">Talk to our link building specialists today - get a custom authority building strategy for your domain and a clear timeline for results.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2">Get My Link Strategy &#8594;</a>
-        <a href="../case-studies.html" class="btn bam-btn-outline px-4 py-2">See More Results</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 10-WHY CHOOSE BAMBOOST -->
 <section class="bam-section bg-cream2">
   <div class="container">
     <div class="row g-5 align-items-center">
       <div class="col-lg-5 reveal">
-        <span class="section-label">Why Bamboost</span>
-        <h2 class="section-title">Why Choose Bamboost as Your <em>Off-Page SEO Company</em> in Kerala?</h2>
+        
+        <h2 class="section-title">Why Choose Bamboost as Your Off-Page SEO Company in Kerala?</h2>
         <div class="section-divider"></div>
         <p class="txt-body">The off-page SEO market is full of agencies that sell backlinks in bulk without strategic thinking, topical relevance, or quality control. Bamboost operates differently: every link we acquire is manually researched, manually outreached, and manually verified against our quality standards before it appears in your monthly report.</p>
         <p class="txt-body mt-3">We build backlink profiles that Google rewards, not ones that trigger penalties. We focus on authority metrics that actually drive rankings, not vanity metrics that look impressive in reports. And we integrate our link building strategy with your on-page SEO and web development to ensure every authority gain translates into real business outcomes.</p>
-        <div class="mission-box mt-4">
-          <p>"We build the backlink profiles that ambitious businesses deserve - quality, relevance, and authority over volume, speed, and shortcuts."</p>
-        </div>
+        <div class="box-green-soft seo-ai-item mt-4"><p class="svc-quote">"We build the backlink profiles that ambitious businesses deserve - quality, relevance, and authority over volume, speed, and shortcuts."</p></div>
       </div>
       <div class="col-lg-7">
-        <div class="row g-3">
+        <div class="row g-3 justify-content-center">
           <div class="col-sm-6 reveal">
             <div class="bam-card">
               <span class="card-icon"><i class="bi bi-trophy-fill"></i></span>
@@ -682,85 +646,77 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
     </div>
+  
+    <div class="text-center mt-5 reveal">
+      <a href="../case-studies.html" class="btn bam-btn-outline px-5 py-3">See our case studies →</a>
+    </div>
   </div>
 </section>
 
-<!-- MICRO CTA 3-Gold -->
-<div class="micro-cta">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <div>
-          <p class="mc-headline">Performance-Based Off-Page SEO - Pay for Authority Growth, Not Just Link Reports</p>
-          <p class="mc-sub">Our fee is tied to measurable domain authority improvements and keyword ranking gains. No results means no full fee.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-gold px-4 py-2">Build My Authority &#8594;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 11-FAQ -->
-<section class="bam-section bg-cream2">
-  <div class="container" style="max-width:800px;">
+<!-- FAQ -->
+<section class="bam-section bg-white-custom" id="faq">
+  <div class="container gads-faq-wrap">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Common Questions</span>
-      <h2 class="section-title">Frequently Asked Questions About <em>Off-Page SEO Services</em></h2>
+      <h2 class="section-title">Frequently Asked Questions About Off-Page SEO Services</h2>
+      <div class="section-divider center"></div>
     </div>
 
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What are off-page SEO services?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a"><strong>Off-page SEO services</strong> are strategies that build your website's authority, credibility, and ranking power through activities performed outside your own website. These include acquiring high-quality backlinks through link building services, guest posting on authoritative industry publications, building business citations across directories, earning brand mentions through digital PR and blog outreach services, and developing the complete external trust profile that Google uses to determine how much your website deserves to rank. Unlike on-page SEO which optimizes what is on your pages, off-page SEO builds the external signals that tell Google your domain is trustworthy and authoritative. <a href="../services/on-page-seo-services.html" style="color:var(--g3);font-weight:600;">See how on-page and off-page SEO work together &#8594;</a></div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">What are off-page SEO services?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><strong>Off-page SEO services</strong> are strategies that build your website's authority, credibility, and ranking power through activities performed outside your own website. These include acquiring high-quality backlinks through link building services, guest posting on authoritative industry publications, building business citations across directories, earning brand mentions through digital PR and blog outreach services, and developing the complete external trust profile that Google uses to determine how much your website deserves to rank. Unlike on-page SEO which optimizes what is on your pages, off-page SEO builds the external signals that tell Google your domain is trustworthy and authoritative. <a href="../services/on-page-seo-services.html" style="color:var(--g3);font-weight:600;">See how on-page and off-page SEO work together &#8594;</a></div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Are backlinks still important for SEO in 2025?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Yes - <strong>backlinks for SEO</strong> remain one of Google's most important and consistently significant ranking signals. Despite numerous algorithm updates and the rise of new ranking factors, independent research from leading SEO tool providers consistently confirms that high-quality backlinks are among the strongest predictors of Google Search ranking position. The nature of effective link building has evolved - quality, relevance, and editorial legitimacy matter far more than volume - but the fundamental principle that authoritative external endorsements improve rankings remains unchanged and continues to be reflected in Google's own documentation.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">Are backlinks still important for SEO in 2025?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">Yes - <strong>backlinks for SEO</strong> remain one of Google's most important and consistently significant ranking signals. Despite numerous algorithm updates and the rise of new ranking factors, independent research from leading SEO tool providers consistently confirms that high-quality backlinks are among the strongest predictors of Google Search ranking position. The nature of effective link building has evolved - quality, relevance, and editorial legitimacy matter far more than volume - but the fundamental principle that authoritative external endorsements improve rankings remains unchanged and continues to be reflected in Google's own documentation.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">How many backlinks do I need to rank?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">There is no fixed number - the backlinks you need depend entirely on the authority of your competitors for your target keywords. Our approach begins with a competitor backlink analysis that shows exactly how many links your top-ranking competitors have earned, from which domains, and what authority levels those domains carry. This gives us a realistic target to work towards, rather than a generic monthly quota disconnected from your actual competitive context. In most markets, 10 to 30 high-quality backlinks per month produces meaningful domain authority growth and ranking improvements within 3 to 6 months. Quality always matters more than quantity.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">How many backlinks do I need to rank?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">There is no fixed number - the backlinks you need depend entirely on the authority of your competitors for your target keywords. Our approach begins with a competitor backlink analysis that shows exactly how many links your top-ranking competitors have earned, from which domains, and what authority levels those domains carry. This gives us a realistic target to work towards, rather than a generic monthly quota disconnected from your actual competitive context. In most markets, 10 to 30 high-quality backlinks per month produces meaningful domain authority growth and ranking improvements within 3 to 6 months. Quality always matters more than quantity.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">How long does off-page SEO take to improve rankings?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Most domains see measurable domain authority improvements within 2 to 3 months of starting a structured link building campaign. Keyword ranking improvements typically become visible within 3 to 6 months as Google recrawls and reassesses your domain's authority in response to new backlinks. Off-page SEO is a compounding process - the authority you build in month one continues contributing to rankings in month six and beyond. The exact timeline depends on your starting domain authority, the competitiveness of your target keywords, and the quality and pace of link acquisition. Our team will give you a realistic, data-backed timeline based on your specific domain and market during the free audit.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">How long does off-page SEO take to improve rankings?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">Most domains see measurable domain authority improvements within 2 to 3 months of starting a structured link building campaign. Keyword ranking improvements typically become visible within 3 to 6 months as Google recrawls and reassesses your domain's authority in response to new backlinks. Off-page SEO is a compounding process - the authority you build in month one continues contributing to rankings in month six and beyond. The exact timeline depends on your starting domain authority, the competitiveness of your target keywords, and the quality and pace of link acquisition. Our team will give you a realistic, data-backed timeline based on your specific domain and market during the free audit.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What is the difference between off-page SEO and link building?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Link building is the most important component of off-page SEO, but off-page SEO is broader. Our <strong>off-page SEO services</strong> include link building (acquiring backlinks from external websites), but also encompass guest posting for topical authority, digital PR for brand mentions, business citation building for local SEO authority, social bookmarking and profile optimization, competitor backlink analysis, and toxic link auditing and removal. All of these activities collectively build the external authority profile that Google evaluates when determining your website's ranking position - with backlinks being the most heavily weighted signal among them.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">What is the difference between off-page SEO and link building?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5">Link building is the most important component of off-page SEO, but off-page SEO is broader. Our <strong>off-page SEO services</strong> include link building (acquiring backlinks from external websites), but also encompass guest posting for topical authority, digital PR for brand mentions, business citation building for local SEO authority, social bookmarking and profile optimization, competitor backlink analysis, and toxic link auditing and removal. All of these activities collectively build the external authority profile that Google evaluates when determining your website's ranking position - with backlinks being the most heavily weighted signal among them.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What makes a backlink high-quality vs low-quality?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">A high-quality backlink comes from a website with strong domain authority (typically DA 40+), is topically relevant to your industry or content, is placed editorially within real content (not in footers, sidebars, or link dumps), uses natural anchor text that fits the surrounding content, and comes from a domain that Google actively indexes and trusts. Low-quality backlinks come from link farms, private blog networks, irrelevant directories, automated submissions, and sites created solely for link selling. Our <strong>link building services</strong> target only high-quality placements that meet strict relevance and authority criteria - avoiding the toxic links that can trigger Google penalties and suppress your rankings rather than improving them.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">What makes a backlink high-quality vs low-quality?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">A high-quality backlink comes from a website with strong domain authority (typically DA 40+), is topically relevant to your industry or content, is placed editorially within real content (not in footers, sidebars, or link dumps), uses natural anchor text that fits the surrounding content, and comes from a domain that Google actively indexes and trusts. Low-quality backlinks come from link farms, private blog networks, irrelevant directories, automated submissions, and sites created solely for link selling. Our <strong>link building services</strong> target only high-quality placements that meet strict relevance and authority criteria - avoiding the toxic links that can trigger Google penalties and suppress your rankings rather than improving them.</div>
     </div>
-
   </div>
 </section>
 
-<!-- FINAL CTA BANNER -->
-<section class="bam-cta bam-cta-v2 text-center">
+<!-- FINAL CTA -->
+<section class="bam-cta bam-cta-v2 text-center" id="final-cta">
   <div class="container">
     <div class="cta-card">
       <h2>Ready to Build Authority and Rank Higher With Quality <em style="color:var(--g5);font-style:italic;">Off-Page SEO</em>?</h2>
       <p>Your competitors are building backlinks every month you don't. Let's build the link profile your domain needs to rank consistently above the competition.</p>
       <div class="d-flex justify-content-center flex-wrap gap-3">
-        <a href="../contact.html" class="btn bam-btn-green px-5 py-3">Get Free Backlink Audit &#8594;</a>
+        <a href="../contact.html" class="btn bam-btn-ghost px-5 py-3">Get Free Backlink Audit</a>
+        <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20SEO%20audit" class="btn bam-btn-outline px-5 py-3" target="_blank" rel="noopener" data-link-location="offpage_final_cta"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp us</a>
       </div>
     </div>
   </div>
 </section>
 
+</main>
+
+<!-- MOBILE STICKY CTA -->
+<div class="gads-sticky-cta seo-sticky-cta" id="seoStickyCta">
+  <a href="tel:+919090209054" class="btn bam-btn-outline" data-link-location="sticky_mobile"><i class="bi bi-telephone" aria-hidden="true"></i> Call</a>
+  <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20SEO%20audit" class="btn bam-btn-outline" target="_blank" rel="noopener" data-link-location="sticky_mobile"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+  <a href="../contact.html" class="btn bam-btn-green">Free audit</a>
+</div>
+
+<!-- FOOTER -->
 <footer class="bam-footer pt-5 pb-3">
   <div class="container">
     <div class="row g-4 mb-4">
       <div class="col-lg-4 col-md-6">
-        <a class="bam-logo footer-logo d-inline-block mb-3" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784"></a>
+        <a class="bam-logo footer-logo d-inline-block mb-3" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784" loading="lazy"></a>
         <p class="footer-desc">Bamboost LLP: SEO first, with web development and Google Ads, from Kozhikode. We build deep digital roots that drive steady, lasting growth, just like bamboo.</p>
         <div class="d-flex gap-2 mt-3">
          <a href="https://www.facebook.com/profile.php?id=61574353935492" class="social-btn" aria-label="Facebook">f</a>
@@ -772,10 +728,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h6 class="footer-heading">Services</h6>
         <ul class="footer-links">
           <li><a href="../best-seo-company-in-kerala.html">SEO</a></li>
-          <li><a href="../services/local-seo-services.html">Local SEO</a></li>
-          <li><a href="../services/on-page-seo-services.html">On-Page SEO</a></li>
-          <li><a href="../services/off-page-seo-services.html">Off-Page SEO</a></li>
-          <li><a href="../services/technical-seo-services.html">Technical SEO</a></li>
+          <li><a href="local-seo-services.html">Local SEO</a></li>
+          <li><a href="on-page-seo-services.html">On-Page SEO</a></li>
+          <li><a href="off-page-seo-services.html">Off-Page SEO</a></li>
+          <li><a href="technical-seo-services.html">Technical SEO</a></li>
           <li><a href="../best-web-development-company-in-kerala.html">Web Development</a></li>
           <li><a href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
         </ul>
@@ -783,16 +739,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Industries</h6>
         <ul class="footer-links">
-          <li><a href="../services/seo-for-educational-institutes.html">Education</a></li>
-          <li><a href="../services/ecommerce-seo-services.html">Ecommerce</a></li>
-          <li><a href="../services/seo-for-real-estate.html">Real Estate</a></li>
-          <li><a href="../services/seo-for-hotels.html">Hotel</a></li>
+          <li><a href="seo-for-educational-institutes.html">Education</a></li>
+          <li><a href="seo-for-hotels.html">Hotel</a></li>
+          <li><a href="ecommerce-seo-services.html">Ecommerce</a></li>
+          <li><a href="seo-for-real-estate.html">Real Estate</a></li>
         </ul>
       </div>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Company</h6>
         <ul class="footer-links">
-           <li><a href="../about.html">About Us</a></li>
+          <li><a href="../about.html">About Us</a></li>
           <li><a href="../case-studies.html">Case Studies</a></li>
           <li><a href="../blog.html">Blog</a></li>
           <li><a href="../frequently-asked-questions.html">FAQ's</a></li>
@@ -815,7 +771,47 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 </footer>
+
 <script src="../assets/js/bootstrap.bundle.min.js"></script>
 <script src="../assets/js/main.js"></script>
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+
+  // Conversion-intent tracking (GTM Custom Event triggers)
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('a');
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var location = el.getAttribute('data-link-location') || '';
+    if (href.indexOf('tel:') === 0) {
+      window.dataLayer.push({ event: 'click_call', link_location: location });
+    } else if (href.indexOf('https://wa.me/') === 0) {
+      window.dataLayer.push({ event: 'click_whatsapp', link_location: location });
+    }
+  });
+
+  // Keep aria-expanded in sync with the shared FAQ accordion in main.js
+  document.querySelectorAll('.bam-faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      document.querySelectorAll('.bam-faq-item').forEach(function (item) {
+        var btn = item.querySelector('.bam-faq-q');
+        if (btn) btn.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+      });
+    });
+  });
+
+  // Mobile sticky CTA: show after the hero, hide while the final CTA is on screen
+  var sticky = document.getElementById('seoStickyCta');
+  var heroCtas = document.getElementById('heroCtas');
+  var finalCta = document.getElementById('final-cta');
+  if (sticky && heroCtas && finalCta && 'IntersectionObserver' in window) {
+    var heroVisible = true, ctaVisible = false;
+    var update = function () { sticky.classList.toggle('show', !heroVisible && !ctaVisible); };
+    new IntersectionObserver(function (en) { heroVisible = en[0].isIntersecting; update(); }).observe(heroCtas);
+    new IntersectionObserver(function (en) { ctaVisible = en[0].isIntersecting; update(); }).observe(finalCta);
+  }
+})();
+</script>
 </body>
 </html>

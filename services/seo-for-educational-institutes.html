@@ -161,17 +161,27 @@ src="https://www.facebook.com/tr?id=3891606284476113&ev=PageView&noscript=1"
 }
 </script>
 
+<style>
+/* Extends the shared .seo-page design (style.min.css) */
+.svc-subhead{font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin:0 0 .6rem}
+.svc-subhead.mt{margin-top:1.4rem}
+.svc-stat{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.4rem 1rem;text-align:center;height:100%}
+.svc-stat .stat-num-dark{font-size:2rem}
+.svc-stat .stat-label{display:block;margin-top:.3rem}
+.svc-quote{font-family:var(--serif);font-size:1.05rem;font-style:italic;color:var(--g1);line-height:1.6;margin:0}
+@media(min-width:992px){.seo-sticky-cta{display:none!important}}
+</style>
 </head>
-<body>
+
+<body class="seo-page">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T7ZBWLQ5"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
- 
 <!-- NAVIGATION -->
 <nav class="navbar navbar-expand-lg fixed-top bam-nav">
   <div class="container">
-    <a class="navbar-brand bam-logo" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></a>
+    <a class="navbar-brand bam-logo" href="/"><picture><source srcset="../assets/images/bamboost-logo-bg-rm.webp" type="image/webp"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></picture></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -182,12 +192,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle active" href="../services.html" role="button" data-bs-toggle="dropdown">Services</a>
           <ul class="dropdown-menu bam-dropdown">
-            <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO) </a></li>
+            <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO)</a></li>
+            <li><a class="dropdown-item" href="technical-seo-services.html">Technical SEO</a></li>
+            <li><a class="dropdown-item" href="on-page-seo-services.html">On-Page SEO</a></li>
+            <li><a class="dropdown-item" href="off-page-seo-services.html">Off-Page SEO</a></li>
+            <li><a class="dropdown-item" href="local-seo-services.html">Local SEO</a></li>
             <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item active" href="../services/seo-for-educational-institutes.html">Education SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-hotels.html">Hotel SEO</a></li>
-            <li><a class="dropdown-item" href="../services/ecommerce-seo-services.html">Ecommerce SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-real-estate.html">Real Estate SEO</a></li>
+            <li><a class="dropdown-item active" href="seo-for-educational-institutes.html">Education SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-hotels.html">Hotel SEO</a></li>
+            <li><a class="dropdown-item" href="ecommerce-seo-services.html">Ecommerce SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-real-estate.html">Real Estate SEO</a></li>
             <li><hr class="dropdown-divider"></li>
             <li><a class="dropdown-item" href="../best-web-development-company-in-kerala.html">Web Development</a></li>
             <li><a class="dropdown-item" href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
@@ -204,69 +218,134 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </nav>
 
-<!-- HERO -->
-<section class="bam-hero bam-hero-v2">
+<main>
+
+<!-- SECTION 1 — HERO -->
+<section class="bam-hero bam-hero-v2 seo-hero" id="top">
   <div class="container position-relative">
-    <div class="bam-hero-content">
-      <div class="hero-v2-breadcrumb"><a href="https://bamboost.in/">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>SEO for Education</span></div>
-      <span class="hero-v2-badge"><span class="hero-v2-badge-dot"></span>Education SEO Specialists - Kerala</span>
-      <h1><em>Education SEO Services</em> for Schools, Colleges &amp; Coaching Institutes in India</h1>
-      <p class="lead">Specialist SEO for schools, colleges, coaching centres, and EdTech platforms — built to grow admissions, search rankings, and long-term online visibility.</p>
-      <div class="hero-v2-cta-row">
-        <a href="../contact.html" class="btn bam-btn-green px-5 py-3">Get Free Education SEO Audit <i class="bi bi-arrow-right"></i></a>
-        <a href="../contact.html" class="btn bam-btn-outline px-5 py-3">Book Free Strategy Call</a>
-        <a href="https://wa.me/919090209054?text=Hi%2C%20I%27d%20like%20a%20free%20education%20SEO%20audit" target="_blank" rel="noopener" class="btn bam-btn-outline px-5 py-3">WhatsApp Us</a>
+    <div class="seo-hero-grid">
+      <div class="seo-hero-content">
+        <div class="hero-v2-breadcrumb"><a href="https://bamboost.in/">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>SEO for Education</span></div>
+        <h1>Education SEO Services for Schools, Colleges &amp; Coaching Institutes in India</h1>
+        <p class="lead">Specialist SEO for schools, colleges, coaching centres and EdTech platforms — built to grow admissions, search rankings and long-term online visibility.</p>
+        <div class="seo-hero-ctas" id="heroCtas">
+          <a href="../contact.html" class="btn bam-btn-primary seo-hero-btn">Get Free Education SEO Audit <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20education%20SEO%20audit" class="seo-hero-link" target="_blank" rel="noopener" data-link-location="edu_hero"><span class="seo-hero-link-icon" aria-hidden="true"><i class="bi bi-whatsapp"></i></span>WhatsApp us</a>
+        </div>
       </div>
-      <div class="hero-v2-chip-row">
-        <span class="hero-v2-chip"><i class="bi bi-mortarboard"></i>Admission Growth</span>
-        <span class="hero-v2-chip"><i class="bi bi-laptop"></i>EdTech SEO</span>
-        <span class="hero-v2-chip"><i class="bi bi-geo-alt"></i>Local SEO for Schools</span>
-        <span class="hero-v2-chip"><i class="bi bi-search"></i>Course Visibility</span>
+      <div class="seo-hero-media">
+        <img src="../assets/images/blog-images/how-to-increase-students-in-your-coaching-institute.jpeg" alt="5 steps to increase students in a coaching institute" width="1500" height="844" fetchpriority="high" decoding="async">
+      </div>
+      <ul class="seo-hero-benefits" aria-label="What education SEO does for your institution">
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-mortarboard"></i></span><span class="seo-hero-benefit-label">Admission Growth</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-geo-alt"></i></span><span class="seo-hero-benefit-label">Local SEO for Schools</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-search"></i></span><span class="seo-hero-benefit-label">Course Visibility</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2 — PROBLEMS -->
+<section class="bam-section seo-problems" aria-labelledby="edu-problems-title">
+  <div class="container position-relative">
+    <div class="text-center seo-problems-head reveal">
+      <h2 class="section-title seo-problems-title" id="edu-problems-title">Why Most Education Websites Struggle to Rank on Google</h2>
+      <p class="txt-body mx-auto seo-problems-intro">Most educational institutions in Kerala have a website, but very few rank where it matters. The reasons are predictable, fixable and costing you admissions right now:</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-file-earmark-text"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Generic, unoptimized content.</h3>
+            <p class="seo-pcard-text">Thin, template-style copy that doesn't target what students and parents actually search for.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-gear"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Poor technical foundation.</h3>
+            <p class="seo-pcard-text">Slow pages, missing schema, poor mobile layout and broken internal links stop Google ranking the site.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-geo-alt"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Ignored local SEO.</h3>
+            <p class="seo-pcard-text">An unoptimized Google Business Profile and citations mean missing high-intent "near me" searches.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-link-45deg"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">No authority or backlinks.</h3>
+            <p class="seo-pcard-text">Without links from news portals, education directories and blogs, even good content won't rank.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-robot"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Invisible in AI search.</h3>
+            <p class="seo-pcard-text">Students ask ChatGPT, Gemini and Copilot for course and college recommendations. Without GEO, you're not in the answer.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-bar-chart-line"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">No strategy or tracking.</h3>
+            <p class="seo-pcard-text">Random keyword changes with no plan, analytics or benchmarking, so nobody knows what's working.</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SECTION 2: SEARCH BEHAVIOUR -->
-<section class="bam-section bg-white-custom">
+<!-- SECTION 3 — HOW STUDENTS SEARCH -->
+<section class="bam-section bg-cream2">
   <div class="container">
-    <div class="row g-5 align-items-center">
+    <div class="row g-5 align-items-start">
       <div class="col-lg-6 reveal">
-        <span class="section-label">How Students Search</span>
-        <h2 class="section-title">How Students &amp; Parents Search for <em>Educational Institutions</em> Online - And Why It Matters for SEO</h2>
+        <h2 class="section-title">How Students &amp; Parents Search for Educational Institutions Online</h2>
         <div class="section-divider"></div>
-        <p class="txt-body">Before a student fills any admission form, they search. Before a parent visits any campus, they Google. The digital discovery journey for education begins on search engines, and institutions that appear at the top of those results consistently win the majority of enquiries, campus visits, and enrolments.</p>
-        <p class="txt-body mt-3">Understanding this search behaviour is the foundation of effective <strong>SEO for education</strong>. Prospective students use different search queries depending on where they are in their decision-making journey. A student in the awareness phase searches broadly. A student ready to apply searches with high intent and location specificity. SEO for schools, colleges, and universities must address every stage of this journey.</p>
-        <p class="txt-body mt-3">For SEO for EdTech platforms and online courses, the search behaviour shifts further, with users searching nationally and internationally using course-specific and outcome-driven queries. Effective SEO services for universities and large institutions must simultaneously serve local, regional, and national search audiences, requiring a multi-layer keyword and content strategy.</p>
+        <p class="txt-body">Before a student fills any admission form, they search. Before a parent visits any campus, they Google. Institutions at the top of those results win most of the enquiries, campus visits and enrolments.</p>
+        <p class="txt-body">Understanding this behaviour is the foundation of effective <strong>SEO for education</strong>. Students search broadly in the awareness phase, then with high intent and location detail when they're ready to apply. SEO for schools, colleges and universities must cover every stage.</p>
+        <p class="txt-body mb-0">For EdTech platforms and online courses, searches are national and international, using course-specific and outcome-driven queries. Large institutions need to serve local, regional and national audiences at once.</p>
       </div>
-      <div class="col-lg-6 reveal">
+      <div class="col-lg-6">
         <div class="row g-3">
-          <div class="col-sm-6">
-            <div class="box-green-soft">
-              <span style="font-size:1.1rem;display:block;margin-bottom:0.4rem;color:var(--g3);"><i class="bi bi-search"></i></span>
-              <h5 style="font-size:0.88rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;">Awareness Searches</h5>
-              <p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">"Best colleges in Kerala", "Top CBSE schools near me", "MBA colleges in Kochi"</p>
+          <div class="col-sm-6 reveal">
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Awareness searches</p>
+              <p>"Best colleges in Kerala", "Top CBSE schools near me", "MBA colleges in Kochi"</p>
             </div>
           </div>
-          <div class="col-sm-6">
-            <div class="box-green-soft">
-              <span style="font-size:1.1rem;display:block;margin-bottom:0.4rem;color:var(--g3);"><i class="bi bi-list-check"></i></span>
-              <h5 style="font-size:0.88rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;">Comparison Searches</h5>
-              <p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">"Best engineering college Kerala vs Tamil Nadu", "Fees for nursing colleges in Thrissur"</p>
+          <div class="col-sm-6 reveal">
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Comparison searches</p>
+              <p>"Best engineering college Kerala vs Tamil Nadu", "Fees for nursing colleges in Thrissur"</p>
             </div>
           </div>
-          <div class="col-sm-6">
-            <div class="box-green-soft">
-              <span style="font-size:1.1rem;display:block;margin-bottom:0.4rem;color:var(--g3);"><i class="bi bi-geo-alt"></i></span>
-              <h5 style="font-size:0.88rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;">Local &amp; Near-Me Searches</h5>
-              <p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">"Coaching centre near me", "NEET coaching in Kozhikode", "Tuition classes Thiruvananthapuram"</p>
+          <div class="col-sm-6 reveal">
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Local and near-me searches</p>
+              <p>"Coaching centre near me", "NEET coaching in Kozhikode", "Tuition classes Thiruvananthapuram"</p>
             </div>
           </div>
-          <div class="col-sm-6">
-            <div class="box-green-soft">
-              <span style="font-size:1.1rem;display:block;margin-bottom:0.4rem;color:var(--g3);"><i class="bi bi-laptop"></i></span>
-              <h5 style="font-size:0.88rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;">Course &amp; EdTech Searches</h5>
-              <p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">"Online digital marketing course Kerala", "Python programming course online", "Best EdTech platform India"</p>
+          <div class="col-sm-6 reveal">
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Course and EdTech searches</p>
+              <p>"Online digital marketing course Kerala", "Python programming course online", "Best EdTech platform India"</p>
             </div>
           </div>
         </div>
@@ -274,312 +353,473 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="row g-3 mt-4">
       <div class="col-6 col-md-3 reveal">
-        <div style="background:var(--cream2);border-radius:16px;padding:1.4rem 1rem;text-align:center;border:1px solid rgba(21,130,62,0.12);">
-          <span class="stat-num-dark" style="font-size:2rem;" data-count="93" data-suffix="%">0%</span>
-          <span class="stat-label" style="display:block;margin-top:0.3rem;">Students research online before applying</span>
+        <div class="svc-stat">
+          <span class="stat-num-dark" data-count="93" data-suffix="%">0%</span>
+          <span class="stat-label">Students research online before applying</span>
         </div>
       </div>
       <div class="col-6 col-md-3 reveal">
-        <div style="background:var(--cream2);border-radius:16px;padding:1.4rem 1rem;text-align:center;border:1px solid rgba(21,130,62,0.12);">
-          <span class="stat-num-dark" style="font-size:2rem;" data-count="75" data-suffix="%">0%</span>
-          <span class="stat-label" style="display:block;margin-top:0.3rem;">Click only page-one results on Google</span>
+        <div class="svc-stat">
+          <span class="stat-num-dark" data-count="75" data-suffix="%">0%</span>
+          <span class="stat-label">Click only page-one results on Google</span>
         </div>
       </div>
       <div class="col-6 col-md-3 reveal">
-        <div style="background:var(--cream2);border-radius:16px;padding:1.4rem 1rem;text-align:center;border:1px solid rgba(21,130,62,0.12);">
-          <span class="stat-num-dark" style="font-size:2rem;" data-count="68" data-suffix="%">0%</span>
-          <span class="stat-label" style="display:block;margin-top:0.3rem;">Begin with a mobile search query</span>
+        <div class="svc-stat">
+          <span class="stat-num-dark" data-count="68" data-suffix="%">0%</span>
+          <span class="stat-label">Begin with a mobile search query</span>
         </div>
       </div>
       <div class="col-6 col-md-3 reveal">
-        <div style="background:var(--cream2);border-radius:16px;padding:1.4rem 1rem;text-align:center;border:1px solid rgba(21,130,62,0.12);">
-          <span class="stat-num-dark" style="font-size:2rem;" data-count="3" data-suffix="X">0X</span>
-          <span class="stat-label" style="display:block;margin-top:0.3rem;">More enquiries from top-3 ranked institutions</span>
+        <div class="svc-stat">
+          <span class="stat-num-dark" data-count="3" data-suffix="X">0X</span>
+          <span class="stat-label">More enquiries from top-3 ranked institutions</span>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SECTION 3: PROBLEM AWARENESS -->
-<section class="bam-section bg-dark-green">
+<!-- SECTION 4 — WHAT IS EDUCATION SEO -->
+<section class="bam-section bg-white-custom">
   <div class="container">
     <div class="row g-5 align-items-start">
-      <div class="col-lg-4 reveal">
-        <span class="section-label">The Problem</span>
-        <h2 class="section-title light">Why Most Education Websites Struggle to Rank on Google</h2>
+      <div class="col-lg-6 reveal">
+        <h2 class="section-title">What Is SEO for Education and Why It Directly Impacts Admissions</h2>
         <div class="section-divider"></div>
-        <p class="txt-muted-hero">Most educational institutions in Kerala have a website but very few rank where it matters. The reasons are predictable, fixable, and costing you admissions right now.</p>
-        <a href="../contact.html" class="btn bam-btn-green px-4 py-2 mt-3">Fix My Rankings &#8594;</a>
+        <h3 class="svc-subhead">Understanding SEO for Education</h3>
+        <p class="txt-body">SEO for education is optimizing an institution's digital presence so students, parents and professionals can easily find its courses, programmes and admissions on Google, Bing and AI platforms like ChatGPT and Gemini. As an <a href="../best-seo-company-in-kerala.html" class="seo-inline-link">SEO company in Kozhikode</a>, we treat it as a long-term strategy that grows rankings, organic traffic and enquiries without recurring ad costs.</p>
+        <p class="txt-body">Education SEO means understanding how students research institutions. The journey spans weeks or months, from broad discovery to intent-driven queries. SEO for colleges targets course and admission keywords; SEO for schools emphasizes local visibility and reviews.</p>
+        <h3 class="svc-subhead mt">Why Education SEO Delivers Long-Term ROI</h3>
+        <p class="txt-body mb-0">Unlike Google Ads or paid social, organic rankings keep driving qualified traffic and admissions, so cost per admission falls as the foundation strengthens.</p>
       </div>
-      <div class="col-lg-8">
+      <div class="col-lg-6">
+        <div class="box-green-soft seo-ai-item mb-3 reveal">
+          <p class="svc-quote">"Every unanswered search query is a lost admission. Education SEO ensures your institution is always the answer."</p>
+        </div>
         <div class="row g-3">
-          <div class="col-sm-6 reveal"><div class="bam-card-dark"><span class="card-icon"><i class="bi bi-file-earmark-text"></i></span><h4>Generic, Unoptimized Content</h4><p>Most institution websites have thin, template-style copy that does not target the specific keywords students and parents actually search for, resulting in zero organic visibility.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="bam-card-dark"><span class="card-icon"><i class="bi bi-gear-fill"></i></span><h4>Poor Technical SEO Foundation</h4><p>Slow page load speeds, missing schema markup, non-mobile-optimized pages, and broken internal linking structures prevent Google from properly crawling and ranking the site.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="bam-card-dark"><span class="card-icon"><i class="bi bi-geo-alt-fill"></i></span><h4>Ignored Local SEO Signals</h4><p>Most institutions have not properly optimized their Google Business Profile, local citations, or location-specific keywords, causing them to miss high-intent near-me searches entirely.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="bam-card-dark"><span class="card-icon"><i class="bi bi-link-45deg"></i></span><h4>No Domain Authority or Backlinks</h4><p>Without credible external links from news portals, education directories, and authority blogs, Google will not rank education websites regardless of how good the content is.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="bam-card-dark"><span class="card-icon"><i class="bi bi-robot"></i></span><h4>Not Visible in AI Search Results</h4><p>Students increasingly use ChatGPT, Gemini, and Bing Copilot for course and college recommendations. Institutions with no GEO optimization are invisible in this rapidly growing channel.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="bam-card-dark"><span class="card-icon"><i class="bi bi-bar-chart-line-fill"></i></span><h4>No SEO Strategy or Tracking</h4><p>Many institutions try random keyword changes with no structured plan, no analytics tracking, and no competitor benchmarking, making it impossible to know what is working or where to improve.</p></div></div>
+          <div class="col-sm-6 reveal">
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Impact on growth</p>
+              <p>More Google visibility means more admission enquiries, campus visits and enrolments.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 reveal">
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Brand authority</p>
+              <p>Institutions that rank consistently are seen as more credible by parents and students.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 reveal">
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Lower cost per lead</p>
+              <p>Far lower cost per enquiry than Google Ads or paid campaigns over 12 months.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 reveal">
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Future-ready SEO</p>
+              <p>GEO so your institution can appear in ChatGPT, Gemini and AI Overviews answers.</p>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- MICRO CTA 1 -->
-<div class="micro-cta">
+<!-- SECTION 5 — WHO WE HELP -->
+<section class="bam-section bg-cream2">
   <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <div>
-          <p class="mc-headline">Is Your Institution Making These SEO Mistakes? Find Out Free.</p>
-          <p class="mc-sub">Get a detailed education SEO audit. We will identify every issue costing your institution admission enquiries.</p>
+    <div class="text-center mb-5 reveal">
+      <h2 class="section-title">Which Educational Institutions Need SEO for Education in Kerala?</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Our <strong>education SEO agency</strong> works with every type of institution and builds a custom strategy around your institution type, competition and admission goals.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-building" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Schools: CBSE, ICSE and State Board</p>
+          <p>Rank for "best school in [city]", near-me and admission searches, with strong Google Maps visibility for local parent enquiries.</p>
         </div>
       </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-green px-4 py-2">Get Free SEO Audit &#8594;</a>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Colleges and degree institutions</p>
+          <p>Course and programme keywords like "B.Tech colleges Kerala" and "BCA admission 2026", ranking admission pages and course listings.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-bank2" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Universities and higher education</p>
+          <p>Large site architectures, department-level content and national keyword competition.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Coaching institutes and test prep</p>
+          <p>"NEET coaching in Kerala", "JEE preparation classes near me" and similar searches that fill batches.</p>
+          <a href="../blogs/how-to-increase-students-in-coaching.html" class="card-link">increase students in coaching →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-laptop" aria-hidden="true"></i></span>
+          <p class="seo-card-title">EdTech platforms and online courses</p>
+          <p><strong>SEO for online courses</strong>: national and international learner keywords, topical authority and course pages that convert.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-wrench-adjustable" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Skill development and training</p>
+          <p>Career-intent keywords that attract working professionals and students to vocational and certification programmes.</p>
+        </div>
       </div>
     </div>
   </div>
-</div>
+</section>
 
-<!-- SECTION 4: WHAT IS EDUCATION SEO -->
+<!-- SECTION 6 — SERVICES -->
+<section class="bam-section bg-white-custom">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <h2 class="section-title">Our Complete SEO for Education Services in Kerala</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Every service is tailored to the education sector and built around how students and parents search, to generate real, measurable admission enquiries.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-key-fill" aria-hidden="true"></i></span>
+          <h3>Education keyword research</h3>
+          <p>From "top colleges in Kerala" to "direct admission B.Pharma 2026 Kerala", every keyword your prospective students use, mapped to a strategy.</p>
+          <a href="../blogs/keyword-research-tools.html" class="card-link">keyword research tools →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-file-earmark-text" aria-hidden="true"></i></span>
+          <h3>On-page SEO</h3>
+          <p>Course, admission, faculty and blog pages optimized with the right keywords, headings and conversion-focused copy.</p>
+          <a href="on-page-seo-services.html" class="card-link">on-page SEO services →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-gear-fill" aria-hidden="true"></i></span>
+          <h3>Technical SEO</h3>
+          <p>Page speed, Core Web Vitals, mobile, crawl errors, Course and Organization schema, and sitemap structure.</p>
+          <a href="technical-seo-services.html" class="card-link">technical SEO services →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span>
+          <h3>Local SEO for schools and colleges</h3>
+          <p>Google Business Profile, local citations, reviews and location pages to rank in the Maps local pack.</p>
+          <a href="local-seo-services.html" class="card-link">local SEO services →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-pencil-square" aria-hidden="true"></i></span>
+          <h3>Education content strategy</h3>
+          <p>Course guides, admission FAQs, career articles and success stories that answer what prospective students search.</p>
+          <a href="../blog.html" class="card-link">our blog →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-link-45deg" aria-hidden="true"></i></span>
+          <h3>Link building</h3>
+          <p>Links from education blogs, local news portals, alumni communities and academic directories.</p>
+          <a href="off-page-seo-services.html" class="card-link">off-page SEO services →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-robot" aria-hidden="true"></i></span>
+          <h3>GEO: AI search optimization</h3>
+          <p>Especially useful for <strong>SEO for online courses</strong>: content and structured data for ChatGPT, Gemini, Perplexity and AI Overviews.</p>
+          <a href="../blogs/what-is-generative-engine-optimization.html" class="card-link">what is GEO? →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-bar-chart-line-fill" aria-hidden="true"></i></span>
+          <h3>SEO analytics and reporting</h3>
+          <p>Monthly reports on rankings, organic traffic, enquiry quality and ROI from Google Analytics 4 and Search Console.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 7 — PROCESS -->
+<section class="bam-section bg-cream2 process-section" id="how-we-work">
+  <div class="container">
+    <div class="process-layout">
+      <div class="process-intro reveal">
+        <span class="section-label process-eyebrow">Our process</span>
+        <h2 class="section-title">How We Increase Student Enrollment Online</h2>
+        <div class="section-divider"></div>
+        <p class="txt-body process-lead">Like bamboo: deep roots first, then rapid growth. Understanding <strong>how to increase student enrollment online</strong> starts with what your prospective students search for, when, and why they choose one institution over another.</p>
+        <a href="../contact.html" class="btn bam-btn-primary process-cta">Start with a free audit</a>
+      </div>
+      <div class="process-main">
+        <ol class="process-grid">
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+              <span class="process-num" aria-hidden="true">01</span>
+            </div>
+            <p class="process-card-title">Education website SEO audit.</p>
+            <p class="process-card-text">Technical health, content, rankings, backlinks, competitors and Google Business Profile performance.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+              <span class="process-num" aria-hidden="true">02</span>
+            </div>
+            <p class="process-card-title">Student search and keyword research.</p>
+            <p class="process-card-text">Queries for every stage of the admission journey, mapped to your site architecture.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg></span>
+              <span class="process-num" aria-hidden="true">03</span>
+            </div>
+            <p class="process-card-title">On-page and technical SEO.</p>
+            <p class="process-card-text">Course and admission pages optimized; speed, crawl errors, schema and mobile issues fixed.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></span>
+              <span class="process-num" aria-hidden="true">04</span>
+            </div>
+            <p class="process-card-title">Content and link building.</p>
+            <p class="process-card-text">Admission guides, course comparisons and career blogs, plus white-hat links from education sources.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+              <span class="process-num" aria-hidden="true">05</span>
+            </div>
+            <p class="process-card-title">Local SEO and Google Business Profile.</p>
+            <p class="process-card-text">Course listings, photos, FAQs, posts and reviews for Maps and near-me visibility.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5"/><path d="M12 16V7"/><path d="M17 16v-8"/></svg></span>
+              <span class="process-num" aria-hidden="true">06</span>
+            </div>
+            <p class="process-card-title">Monthly tracking and reporting.</p>
+            <p class="process-card-text">Rankings, organic traffic, Google Business Profile performance and lead quality, with next month's priorities.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 8 — RESULTS -->
+<section class="bam-section bg-white-custom">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <h2 class="section-title">What Results Can Your Institution Expect From Education SEO?</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">The measurable outcomes schools, colleges and institutions see from a structured SEO campaign, including our <strong>SEO for universities</strong> strategies.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Higher rankings for admission keywords</p>
+          <p>Page-one positions for the course, programme and location keywords students search, all year round.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-telephone-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">More admission enquiries</p>
+          <p>Students and parents find you first and submit forms, call your office or visit your campus.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Strong Google Maps presence</p>
+          <p>The local 3-pack for city and near-me searches, bringing walk-ins and phone enquiries.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-trophy-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">More institutional credibility</p>
+          <p>Consistent page-one rankings build trust with students and parents during their research.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-cash-stack" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Lower cost per admission</p>
+          <p>Lower cost per enquiry than paid campaigns, with results that compound over time.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-robot" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Visibility in AI recommendations</p>
+          <p>Appear in ChatGPT, Gemini and Google AI Overviews answers when students ask for colleges and courses.</p>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5 reveal">
+      <a href="../case-studies.html" class="btn bam-btn-outline px-5 py-3">See our case studies →</a>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 9 — WHY BAMBOOST -->
 <section class="bam-section bg-cream2">
   <div class="container">
     <div class="row g-5 align-items-start">
-      <div class="col-lg-6 reveal">
-        <span class="section-label">What It Is</span>
-        <h2 class="section-title">What is <em>SEO for Education</em> and Why It Directly Impacts Admissions &amp; Enrolments</h2>
-        <div class="section-divider"></div>
-        <h3 style="font-family:var(--serif);font-size:1.2rem;color:var(--g2);font-weight:700;margin-bottom:0.7rem;">Understanding SEO for Education</h3>
-        <p class="txt-body">SEO for education is the practice of optimizing an educational institution’s digital presence so students, parents, and professionals can easily find courses, programmes, and admissions on Google, Bing, and AI platforms like ChatGPT and Gemini. As an <a href="../best-seo-company-in-kerala.html">SEO company in Kozhikode</a>, we treat it as a long-term digital marketing strategy that improves search engine rankings, organic traffic, and enquiry volume without recurring ad costs.</p>
-        <p class="txt-body mt-3">Unlike general SEO, education SEO requires understanding how students research institutions. The journey spans weeks or months, evolving from broad discovery searches to intent-driven queries. SEO for colleges targets both course keywords and admission queries, while SEO for schools emphasizes local search visibility and reputation signals like reviews.</p>
-        <h3 style="font-family:var(--serif);font-size:1.2rem;color:var(--g2);font-weight:700;margin:1.5rem 0 0.7rem;">Why Education SEO Delivers Long-Term ROI</h3>
-        <p class="txt-body">SEO provides compounding returns. Unlike Google Ads or paid social campaigns, organic rankings continuously drive qualified traffic and admissions, reducing cost-per-admission over time as the SEO foundation strengthens.</p>
-      </div>
-      <div class="col-lg-6 reveal">
-        <div class="what-box mb-3">
-          <blockquote>"Every unanswered search query is a lost admission. Education SEO ensures your institution is always the answer."</blockquote>
-        </div>
-        <div class="row g-3 mt-3">
-          <div class="col-6"><div class="box-green-soft"><h5 style="font-size:0.85rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;"><i class="bi bi-graph-up-arrow" style="color:var(--g3);margin-right:0.35rem;"></i>Impact on Growth</h5><p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">More Google visibility directly translates to more admission enquiries, campus visits, and enrolments.</p></div></div>
-          <div class="col-6"><div class="box-green-soft"><h5 style="font-size:0.85rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;"><i class="bi bi-award" style="color:var(--g3);margin-right:0.35rem;"></i>Brand Authority</h5><p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">Institutions that rank consistently on Google are perceived as more credible and trustworthy by parents and students.</p></div></div>
-          <div class="col-6"><div class="box-green-soft"><h5 style="font-size:0.85rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;"><i class="bi bi-cash-coin" style="color:var(--g3);margin-right:0.35rem;"></i>Lower Cost Per Lead</h5><p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">Organic SEO delivers far lower cost-per-enquiry than Google Ads or paid campaigns over a 12-month period.</p></div></div>
-          <div class="col-6"><div class="box-green-soft"><h5 style="font-size:0.85rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;"><i class="bi bi-robot" style="color:var(--g3);margin-right:0.35rem;"></i>Future-Ready SEO</h5><p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">Our GEO optimization ensures your institution appears in AI-generated answers from ChatGPT, Gemini, and AI Overviews.</p></div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 5: WHO NEEDS THIS -->
-<section class="bam-section bg-white-custom">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">Who We Help</span>
-      <h2 class="section-title">Which Educational Institutions Need <em>SEO for Education</em> in Kerala?</h2>
-      <p class="text-muted mx-auto" style="max-width:580px;font-size:0.95rem;">Our <strong>education SEO agency</strong> in Kerala works with every type of institution. Whether you need SEO for schools, SEO for colleges, SEO services for universities, or SEO for EdTech platforms, we build a custom strategy around your institution type, competition, and admission goals.</p>
-    </div>
-    <div class="row g-4">
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-building"></i></span><h3>Schools - CBSE, ICSE &amp; State Board</h3><p>Rank for "best school in [city]", near-me searches, and admission-related queries. Build strong Google Maps visibility to drive parent enquiries from your local area.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-mortarboard-fill"></i></span><h3>SEO for Colleges &amp; Degree Institutions</h3><p>Our SEO for colleges targets high-intent course and programme keywords like "B.Tech colleges Kerala" and "BCA admission 2026", ranking admission pages, faculty profiles, and course listings for maximum enquiry volume.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-bank2"></i></span><h3>SEO for Universities &amp; Higher Education</h3><p>Our SEO services for universities manage large-scale site architectures, department-level content strategies, and national keyword competition, all areas where our technical and content SEO expertise consistently delivers first-page rankings.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-book-half"></i></span><h3>Coaching Institutes &amp; Test Prep</h3><p>Rank for high-intent keywords like "NEET coaching in Kerala", "JEE preparation classes near me", and "IAS coaching Thiruvananthapuram" to consistently fill your batches. Our guide explains <a href="../blogs/how-to-increase-students-in-coaching.html">how to increase students in your coaching centre</a>.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-laptop"></i></span><h3>SEO for EdTech Platforms &amp; Online Courses</h3><p>Our SEO for EdTech platforms and <strong>SEO for online courses</strong> targets national and international learner keywords, builds topical authority around your subject area, and optimizes course landing pages to convert high-intent organic traffic into enrolments at scale.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-wrench-adjustable"></i></span><h3>Skill Development &amp; Training Institutes</h3><p>Vocational training centres, certification institutes, and skill development programmes can rank for a wide range of career-intent keywords to attract working professionals and students.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 6: CORE SERVICES -->
-<section class="bam-section bg-cream2">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">Our Education SEO Services</span>
-      <h2 class="section-title">Our Complete <em>SEO for Education</em> Services in Kerala</h2>
-      <p class="text-muted mx-auto" style="max-width:680px;font-size:0.95rem;">Every service in our <strong>education SEO agency</strong> is tailored specifically for the education sector. From SEO for schools to SEO for colleges, SEO services for universities, coaching centres, and EdTech platforms, every strategy is built around how students and parents search, and optimized to generate real, measurable admission enquiries.</p>
-    </div>
-    <div class="row g-4">
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-key-fill"></i></span><h3>Education Keyword Research</h3><p>We map every keyword your prospective students use, from awareness queries like "top colleges in Kerala" to high-intent admission searches like "direct admission B.Pharma 2026 Kerala", and build a targeted strategy around them.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-file-earmark-text"></i></span><h3>On-Page SEO for Education Websites</h3><p>Full optimization of your course pages, admission pages, faculty profiles, and blog content ensuring every page targets the right keyword, uses proper heading hierarchy, and contains compelling, conversion-focused copy.</p><a href="../services/on-page-seo-services.html" class="card-link-light">On-page SEO →</a></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-gear-fill"></i></span><h3>Technical SEO for Education Sites</h3><p>We fix page speed, Core Web Vitals, mobile responsiveness, crawl errors, schema markup for Course and Organization entities, and sitemap structure, building the technical foundation that lets Google rank your site confidently.</p><a href="../services/technical-seo-services.html" class="card-link-light">Technical SEO →</a></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-geo-alt-fill"></i></span><h3>Local SEO for Schools &amp; Colleges</h3><p>We optimize your Google Business Profile, build consistent local citations, manage reviews, and create location-specific landing pages ensuring you rank in the Google Maps local pack and near-me searches.</p><a href="../services/local-seo-services.html" class="card-link-light">Local SEO →</a></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-pencil-square"></i></span><h3>Education Content Strategy</h3><p>We create and optimize high-value SEO content including course guides, admission FAQs, career articles, and student success stories that ranks on Google, builds topical authority, and answers questions your prospective students are already searching for.</p><!-- TODO: link to education blog post when published --><a href="/blog.html" class="card-link-light">Read More →</a></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-link-45deg"></i></span><h3>Link Building for Education Sites</h3><p>We build high-authority backlinks from educational blogs, local news portals, government education websites, alumni communities, and academic directories to strengthen domain authority and outrank competitors.</p><a href="../services/off-page-seo-services.html" class="card-link-light">Off-page SEO →</a></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-robot"></i></span><h3>GEO - AI Search Optimization</h3><p>Particularly powerful for <strong>SEO for online courses</strong> and EdTech platforms, we optimize your content and structured data to appear inside ChatGPT recommendations, Gemini AI answers, Perplexity results, and Google AI Overviews, ensuring visibility in the next generation of student search.</p><a href="../blog.html" class="card-link-light">Read More →</a></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-bar-chart-line-fill"></i></span><h3>SEO Analytics &amp; Reporting</h3><p>Every month you receive a comprehensive SEO performance report covering keyword ranking changes, organic traffic growth, enquiry quality, and ROI using Google Analytics 4 and Search Console data.</p><a href="../blog.html" class="card-link-light">Read More →</a></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 7: SEO STRATEGY PROCESS -->
-<section class="bam-section bg-white-custom">
-  <div class="container">
-    <div class="row g-5 align-items-start">
-      <div class="col-lg-4 reveal">
-        <span class="section-label">Our Process</span>
-        <h2 class="section-title">Our <em>Education SEO Strategy</em> - How We Increase Student Enrollment Online</h2>
-        <div class="section-divider"></div>
-        <p class="txt-body">Our education SEO process is modelled on how bamboo grows: deep roots first, then rapid upward growth. We build a solid technical and strategic foundation before scaling visibility and driving admissions growth. Every institution we work with, from local schools to national EdTech platforms, follows the same structured, data-driven roadmap.</p>
-        <p class="txt-body mt-3">Understanding <strong>how to increase student enrollment online</strong> starts with understanding exactly what your prospective students search for, when they search for it, and why they choose one institution over another. Our process is built to answer all three questions simultaneously, then translate those insights into rankings, traffic, and conversions.</p>
-        <p class="txt-body mt-3">Every stage is documented, tracked, and reported so your institution has complete clarity on what is being done, why it is being done, and what results it is producing each month.</p>
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2 mt-3">Start the Process &#8594;</a>
-      </div>
-      <div class="col-lg-8">
-        <div class="process-step reveal"><div class="step-num-box">01</div><div><h5>Education Website SEO Audit</h5><p>We conduct a comprehensive audit of your institution's website analysing technical health, content quality, keyword rankings, backlink profile, competitor positioning, and Google Business Profile performance. This baseline tells us exactly where your opportunities and problems lie.</p></div></div>
-        <div class="process-step reveal"><div class="step-num-box">02</div><div><h5>Student Search &amp; Keyword Research</h5><p>We research the exact search queries your prospective students and parents use at every stage of the admission journey, from broad awareness queries to specific course and admission keywords, then map these to your site architecture for maximum coverage.</p></div></div>
-        <div class="process-step reveal"><div class="step-num-box">03</div><div><h5>On-Page Optimization</h5><p>We optimize every key page including course listings, admission pages, about pages, and blog content with targeted keyword usage, proper heading structure, compelling meta tags, internal linking, and structured data markup relevant to educational institutions.</p></div></div>
-        <div class="process-step reveal"><div class="step-num-box">04</div><div><h5>Technical SEO &amp; Site Health Fixes</h5><p>We resolve all technical issues identified in the audit, improving page speed, fixing crawl errors, implementing Course and Organization schema, improving mobile experience, and ensuring Google can fully index and rank all key pages of your site.</p></div></div>
-        <div class="process-step reveal"><div class="step-num-box">05</div><div><h5>Content Creation &amp; Link Building</h5><p>We publish targeted SEO content including admission guides, course comparison articles, career path blogs, and FAQ pages that rank for long-tail keywords and build topical authority. Simultaneously we build authority through ethical white-hat backlink acquisition from relevant educational sources.</p></div></div>
-        <div class="process-step reveal"><div class="step-num-box">06</div><div><h5>Local SEO &amp; Google Business Profile Optimization</h5><p>We optimize your Google Business Profile with accurate course listings, updated photos, FAQs, posts, and review management ensuring maximum visibility in local map pack searches and near-me queries from students in your area.</p></div></div>
-        <div class="process-step reveal"><div class="step-num-box">07</div><div><h5>Monthly Tracking, Reporting &amp; Optimization</h5><p>Every month we track keyword ranking changes, organic traffic growth, Google Business Profile performance, and lead quality. You receive a clear report with insights and next month's priorities so you always know exactly what is happening and what comes next.</p></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 8: RESULTS -->
-<section class="bam-section bg-dark-green">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">What You Gain</span>
-      <h2 class="section-title light">What Results Can Your Institution Expect From Education SEO?</h2>
-      <p style="color:rgba(255,255,255,0.6);font-size:0.93rem;max-width:560px;margin:0 auto;">These are the real, measurable outcomes that schools, colleges, and institutions using our <strong style="color:var(--g5);">SEO for universities</strong> and institution-level strategies have experienced after implementing a structured SEO campaign with Bamboost in Kerala.</p>
-    </div>
-    <div class="row g-3">
-      <div class="col-sm-6 col-lg-4 reveal"><div class="why-point"><span class="wi"><i class="bi bi-graph-up-arrow"></i></span><h5>Higher Google Rankings for Admission Keywords</h5><p>Your institution appears on page one for the specific course, programme, and location keywords your prospective students search, generating consistent organic visibility throughout the year.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="why-point"><span class="wi"><i class="bi bi-phone-fill"></i></span><h5>More Organic Admission Enquiries</h5><p>Qualified students and parents actively searching for your programmes find your institution first and submit enquiry forms, call your office, or visit your campus directly.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="why-point"><span class="wi"><i class="bi bi-geo-alt-fill"></i></span><h5>Dominant Google Maps Presence</h5><p>Rank in the local 3-pack for city-based and near-me searches, capturing the high-intent local traffic that converts into walk-in visits and phone enquiries.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="why-point"><span class="wi"><i class="bi bi-trophy-fill"></i></span><h5>Increased Institutional Credibility</h5><p>Institutions that consistently rank on page one are perceived as more credible and established, improving the trust of prospective students and parents during their research phase.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="why-point"><span class="wi"><i class="bi bi-cash-stack"></i></span><h5>Reduced Cost Per Admission</h5><p>Organic SEO delivers a significantly lower cost-per-enquiry and cost-per-admission compared to paid advertising campaigns, and the results compound and grow over time.</p></div></div>
-      <div class="col-sm-6 col-lg-4 reveal"><div class="why-point"><span class="wi"><i class="bi bi-robot"></i></span><h5>Visibility in AI Search Recommendations</h5><p>Your institution appears in AI-generated answers from ChatGPT, Gemini, and Google AI Overviews when students ask for college and course recommendations, capturing a new and fast-growing search channel.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 9 — CASE STUDIES POINTER -->
-<section class="bam-section bg-cream2">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">Real Results</span>
-      <h2 class="section-title">See What Our <em>Education SEO Services</em> Deliver</h2>
-      <p class="text-muted mx-auto" style="max-width:560px;font-size:0.95rem;">Every education SEO engagement is tracked against rankings, enquiries, and admissions traffic, and reported to you monthly. Browse our case studies to see this in action.</p>
-    </div>
-    <div class="text-center">
-      <a href="../case-studies.html" class="btn bam-btn-primary px-5 py-3">View Case Studies &#8594;</a>
-    </div>
-  </div>
-</section>
-
-<!-- MICRO CTA 2 -->
-<div class="micro-cta mc-cream">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <span class="mc-icon"><i class="bi bi-graph-up-arrow"></i></span>
-        <div>
-          <p class="mc-headline">Want Results Like These for Your Institution?</p>
-          <p class="mc-sub">Talk to our education SEO specialists today and get a custom strategy tailored to your institution's specific goals.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2">Start Growing &#8594;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 10: WHY CHOOSE BAMBOOST -->
-<section class="bam-section bg-white-custom">
-  <div class="container">
-    <div class="row g-5 align-items-center">
       <div class="col-lg-5 reveal">
-        <span class="section-label">Why Bamboost</span>
-        <h2 class="section-title">Why Choose Bamboost as Your <em>Education SEO Agency</em> in Kerala?</h2>
+        <h2 class="section-title">Why Choose Bamboost as Your Education SEO Agency in Kerala?</h2>
         <div class="section-divider"></div>
-        <p class="txt-body">There are many digital marketing agencies in Kerala but very few with deep, specialised experience in SEO for educational institutions. Bamboost's <strong>education SEO agency</strong> team understands the unique search behaviour of students and parents, the seasonal nature of admission cycles, the competitive landscape of Kerala's education market, and the technical content requirements of education websites at every scale.</p>
-        <p class="txt-body mt-3">We do not offer generic SEO packages. Every SEO for education campaign we run is built around your institution's specific admission goals, your target student profile, your service area, and your competitive landscape. Whether we are delivering SEO for schools in a local market or SEO services for universities competing nationally, the approach is custom, data-driven, and performance-accountable.</p>
-        <p class="txt-body mt-3">Our transparent reporting model means you always know exactly how your rankings are improving, how much organic traffic is growing, and how many of those visitors are converting into enquiries. No black boxes. No jargon. Just clear evidence of results every single month.</p>
-        <div class="mission-box mt-3">
-          <p>"We treat every institution's growth like our own. When your admissions grow, we grow together."</p>
+        <p class="txt-body">Few agencies in Kerala have specialised experience in SEO for educational institutions. Our <strong>education SEO agency</strong> team understands how students and parents search, seasonal admission cycles, Kerala's competitive education market and the content needs of education websites at every scale.</p>
+        <p class="txt-body">We don't offer generic packages. Every campaign is built around your admission goals, target students, service area and competition, with transparent monthly reporting on rankings, traffic and enquiries.</p>
+        <div class="box-green-soft seo-ai-item mt-4">
+          <p class="svc-quote">"We treat every institution's growth like our own. When your admissions grow, we grow together."</p>
         </div>
       </div>
       <div class="col-lg-7">
         <div class="row g-3">
-          <div class="col-sm-6 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-mortarboard-fill"></i></span><h3>Education-Specific Expertise</h3><p>We understand the education sector's search behaviour, seasonal admission patterns, and content requirements, unlike generalist agencies that apply the same approach to every industry.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-bar-chart-line-fill"></i></span><h3>Data-Driven Strategy</h3><p>Every keyword we target, every page we optimize, and every link we build is backed by real data from Google Analytics 4, Search Console, Ahrefs, and SEMrush, not guesswork.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-tree-fill"></i></span><h3>White-Hat SEO Only</h3><p>We never use black-hat tactics, keyword stuffing, or manipulative link schemes. Every SEO technique we apply follows Google's guidelines, protecting your institution's long-term ranking stability.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-clipboard-check"></i></span><h3>Transparent Monthly Reporting</h3><p>You receive clear, jargon-free monthly reports covering ranking improvements, organic traffic growth, enquiry quality, and ROI so you can always see the value being delivered.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-people-fill"></i></span><h3>Dedicated SEO Consultant</h3><p>Your institution gets a single dedicated SEO specialist who understands your programmes, your competition, and your admission goals, not a rotating team of junior executives.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="bam-card"><span class="card-icon"><i class="bi bi-award-fill"></i></span><h3>Performance-Based Pricing</h3><p>Our fee model is tied to measurable outcomes. You pay for results, not just effort. No results, no full fee. That is the Bamboost commitment to every education client.</p></div></div>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Education-specific expertise.</p>
+              <p>Search behaviour, admission seasons and content needs that generalist agencies miss.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-bar-chart-line-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Data-driven strategy.</p>
+              <p>Every keyword, page and link backed by GA4, Search Console, Ahrefs and SEMrush data.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-shield-check" aria-hidden="true"></i></span>
+              <p class="seo-card-title">White-hat only.</p>
+              <p>No keyword stuffing or link schemes. Every technique follows Google's guidelines.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-clipboard-data" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Transparent monthly reports.</p>
+              <p>Rankings, traffic, enquiry quality and ROI, written without jargon.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-person-check" aria-hidden="true"></i></span>
+              <p class="seo-card-title">One dedicated consultant.</p>
+              <p>A single specialist who knows your programmes, competition and admission goals.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Performance-based pricing.</p>
+              <p>Our fee is tied to measurable outcomes. You pay for results, not just effort.</p>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SECTION 11: FAQ -->
-<section class="bam-section bg-cream2">
-  <div class="container" style="max-width:780px;">
+<!-- SECTION 10 — FAQ -->
+<section class="bam-section bg-white-custom" id="faq">
+  <div class="container gads-faq-wrap">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Common Questions</span>
-      <h2 class="section-title">Frequently Asked Questions About <em>SEO for Education</em></h2>
+      <h2 class="section-title">Frequently Asked Questions About SEO for Education</h2>
+      <div class="section-divider center"></div>
+    </div>
+
+    <div class="bam-faq-item">
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">What is SEO for education and how does it help institutions?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><strong>SEO for education</strong> is the process of optimizing a school, college, university, coaching centre, or EdTech platform's online presence so that it ranks higher on Google and other search engines when students and parents search for relevant courses, programmes, or institutions. It helps educational institutions attract more qualified organic traffic, generate more admission enquiries, build brand credibility, and significantly reduce dependency on paid advertising. Over a 12 to 24 month period, a well-executed education SEO strategy delivers a substantially lower cost-per-enquiry and cost-per-admission than paid search campaigns.</div>
     </div>
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What is SEO for education and how does it help institutions?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a"><strong>SEO for education</strong> is the process of optimizing a school, college, university, coaching centre, or EdTech platform's online presence so that it ranks higher on Google and other search engines when students and parents search for relevant courses, programmes, or institutions. It helps educational institutions attract more qualified organic traffic, generate more admission enquiries, build brand credibility, and significantly reduce dependency on paid advertising. Over a 12 to 24 month period, a well-executed education SEO strategy delivers a substantially lower cost-per-enquiry and cost-per-admission than paid search campaigns.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">What is the difference between SEO for schools, SEO for colleges, and SEO services for universities?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><strong>SEO for schools</strong> focuses primarily on local SEO — ranking for city-specific and near-me queries, Google Maps optimization, and parent-facing search terms. Competition is typically local. SEO for colleges targets both local admission keywords and programme-level searches across a wider geographic area, with emphasis on course page optimization and admission intent queries. SEO services for universities involve the most complexity — managing hundreds of department and programme pages, competing for national and regional keywords, building subject-level topical authority, and executing large-scale technical SEO across a complex site architecture. All three share the same foundational principles but differ significantly in scale, scope, and keyword strategy.</div>
     </div>
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What is the difference between SEO for schools, SEO for colleges, and SEO services for universities?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a"><strong>SEO for schools</strong> focuses primarily on local SEO — ranking for city-specific and near-me queries, Google Maps optimization, and parent-facing search terms. Competition is typically local. SEO for colleges targets both local admission keywords and programme-level searches across a wider geographic area, with emphasis on course page optimization and admission intent queries. SEO services for universities involve the most complexity — managing hundreds of department and programme pages, competing for national and regional keywords, building subject-level topical authority, and executing large-scale technical SEO across a complex site architecture. All three share the same foundational principles but differ significantly in scale, scope, and keyword strategy.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">How to increase student enrollment online using SEO?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">To effectively <strong>increase student enrollment online</strong> using SEO, institutions need to: (1) research and target the exact search queries prospective students use at every stage of the admission journey; (2) resolve all technical SEO issues that prevent Google from ranking key pages; (3) create comprehensive, keyword-optimized content that answers admission and course questions better than competitors; (4) build local SEO visibility via Google Business Profile and local citations; (5) earn domain authority through quality backlinks from educational directories, news portals, and academic sources; and (6) optimize for AI search recommendations via GEO so your institution appears in ChatGPT, Gemini, and AI Overviews. A structured, sustained education SEO strategy compounds over time and consistently grows organic enquiries without the ongoing cost of paid advertising.</div>
     </div>
     <div class="bam-faq-item">
-      <button class="bam-faq-q">How to increase student enrollment online using SEO?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">To effectively <strong>increase student enrollment online</strong> using SEO, institutions need to: (1) research and target the exact search queries prospective students use at every stage of the admission journey; (2) resolve all technical SEO issues that prevent Google from ranking key pages; (3) create comprehensive, keyword-optimized content that answers admission and course questions better than competitors; (4) build local SEO visibility via Google Business Profile and local citations; (5) earn domain authority through quality backlinks from educational directories, news portals, and academic sources; and (6) optimize for AI search recommendations via GEO so your institution appears in ChatGPT, Gemini, and AI Overviews. A structured, sustained education SEO strategy compounds over time and consistently grows organic enquiries without the ongoing cost of paid advertising.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">How long does education SEO take to show results for a school or college?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">Most educational institutions begin seeing meaningful improvements in keyword rankings and organic traffic within 3 to 6 months of starting a properly structured SEO campaign. Local SEO improvements, particularly Google Maps visibility and near-me rankings, often appear faster, sometimes within 4 to 8 weeks for lower-competition local keywords. Highly competitive national queries like "best engineering college Kerala" naturally take longer. The exact timeline depends on your starting website condition, the competitiveness of your target keywords, and the pace of content and link-building execution. Our education SEO clients typically see consistent ranking growth from month three onward, with significant enquiry volume increases from month six.</div>
     </div>
     <div class="bam-faq-item">
-      <button class="bam-faq-q">How long does education SEO take to show results for a school or college?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Most educational institutions begin seeing meaningful improvements in keyword rankings and organic traffic within 3 to 6 months of starting a properly structured SEO campaign. Local SEO improvements, particularly Google Maps visibility and near-me rankings, often appear faster, sometimes within 4 to 8 weeks for lower-competition local keywords. Highly competitive national queries like "best engineering college Kerala" naturally take longer. The exact timeline depends on your starting website condition, the competitiveness of your target keywords, and the pace of content and link-building execution. Our education SEO clients typically see consistent ranking growth from month three onward, with significant enquiry volume increases from month six.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">What is SEO for EdTech platforms and online courses?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><strong>SEO for EdTech platforms</strong> and <strong>SEO for online courses</strong> differs from traditional education SEO primarily in its geographic and keyword scope. Rather than targeting local institution-based queries, EdTech SEO targets broad national and international learner keywords, course outcome searches, certification queries, and comparison-intent searches across subject areas. It requires building strong domain authority, creating deep subject-matter content to establish topical relevance, and optimizing course landing pages for both Google rankings and conversion. Additionally, EdTech platforms benefit enormously from GEO optimization, as AI tools like ChatGPT and Gemini are increasingly used to discover and recommend online learning resources.</div>
     </div>
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What is SEO for EdTech platforms and online courses?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a"><strong>SEO for EdTech platforms</strong> and <strong>SEO for online courses</strong> differs from traditional education SEO primarily in its geographic and keyword scope. Rather than targeting local institution-based queries, EdTech SEO targets broad national and international learner keywords, course outcome searches, certification queries, and comparison-intent searches across subject areas. It requires building strong domain authority, creating deep subject-matter content to establish topical relevance, and optimizing course landing pages for both Google rankings and conversion. Additionally, EdTech platforms benefit enormously from GEO optimization, as AI tools like ChatGPT and Gemini are increasingly used to discover and recommend online learning resources.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">Does an education SEO agency also provide local SEO and Google Maps visibility?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">Yes. Local SEO and Google Maps optimization are core components of our <strong>education SEO agency</strong> services, particularly for schools, coaching centres, colleges, and training institutes serving a local or regional audience. We optimize your Google Business Profile with updated course listings, facility photographs, frequently asked questions, and regular posts. We also build consistent local citations across educational directories and manage review acquisition strategies. This ensures your institution appears prominently in the Google Maps local pack and all city-based or near-me searches that generate the highest-quality, most conversion-ready admission enquiries.</div>
     </div>
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Does an education SEO agency also provide local SEO and Google Maps visibility?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Yes. Local SEO and Google Maps optimization are core components of our <strong>education SEO agency</strong> services, particularly for schools, coaching centres, colleges, and training institutes serving a local or regional audience. We optimize your Google Business Profile with updated course listings, facility photographs, frequently asked questions, and regular posts. We also build consistent local citations across educational directories and manage review acquisition strategies. This ensures your institution appears prominently in the Google Maps local pack and all city-based or near-me searches that generate the highest-quality, most conversion-ready admission enquiries.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">Can SEO help a coaching centre or training institute get more admissions?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7">Absolutely. Coaching centres and training institutes are among the biggest beneficiaries of education SEO in Kerala. Prospective students actively search for specific coaching options using high-intent queries like "NEET coaching in Kozhikode", "best IAS coaching Kerala", and "JEE preparation classes near me". Ranking on the first page for these queries, particularly in Google Maps, directly drives qualified phone calls, enquiry form submissions, and walk-in visits. Our SEO for coaching centres combines local SEO, Google Business Profile optimization, targeted landing page creation, and review management to consistently fill batches and reduce paid ad dependency.</div>
     </div>
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Can SEO help a coaching centre or training institute get more admissions?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Absolutely. Coaching centres and training institutes are among the biggest beneficiaries of education SEO in Kerala. Prospective students actively search for specific coaching options using high-intent queries like "NEET coaching in Kozhikode", "best IAS coaching Kerala", and "JEE preparation classes near me". Ranking on the first page for these queries, particularly in Google Maps, directly drives qualified phone calls, enquiry form submissions, and walk-in visits. Our SEO for coaching centres combines local SEO, Google Business Profile optimization, targeted landing page creation, and review management to consistently fill batches and reduce paid ad dependency.</div>
-    </div>
-    <div class="bam-faq-item">
-      <button class="bam-faq-q">How does Bamboost measure and report on education SEO performance?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Every education SEO client receives a comprehensive monthly performance report covering: keyword ranking position changes for all tracked target keywords; organic search traffic volume and growth trends from Google Analytics 4; Google Business Profile insights including views, call clicks, and direction requests; backlink acquisition and domain authority progress; and enquiry or conversion data where tracking is set up. Reports are written in plain English with no jargon, clearly showing what improved, what is in progress, and what the focus will be for the following month. We believe transparent, honest reporting is what separates a genuine SEO partner from a vendor who simply sends invoices.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a8" id="faq-q8">How does Bamboost measure and report on education SEO performance?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a8" role="region" aria-labelledby="faq-q8">Every education SEO client receives a comprehensive monthly performance report covering: keyword ranking position changes for all tracked target keywords; organic search traffic volume and growth trends from Google Analytics 4; Google Business Profile insights including views, call clicks, and direction requests; backlink acquisition and domain authority progress; and enquiry or conversion data where tracking is set up. Reports are written in plain English with no jargon, clearly showing what improved, what is in progress, and what the focus will be for the following month. We believe transparent, honest reporting is what separates a genuine SEO partner from a vendor who simply sends invoices.</div>
     </div>
   </div>
 </section>
 
-<!-- SECTION 12: FINAL CTA -->
-<section class="bam-cta bam-cta-v2 text-center">
+<!-- SECTION 11 — FINAL CTA -->
+<section class="bam-cta bam-cta-v2 text-center" id="final-cta">
   <div class="container">
     <div class="cta-card">
       <h2>Ready to Grow Admissions With <em style="color:var(--g5);font-style:italic;">Expert Education SEO</em>?</h2>
-      <p>Get a free education SEO audit. We'll identify what's preventing you from ranking for your target admission keywords and deliver a clear roadmap to grow enquiries.</p>
+      <p>Get a free education SEO audit. We'll identify what's stopping you from ranking for your target admission keywords and give you a clear roadmap to grow enquiries.</p>
       <div class="d-flex justify-content-center flex-wrap gap-3">
-        <a href="../contact.html" class="btn bam-btn-green px-5 py-3">Get Free Education SEO Audit &#8594;</a>
-        <a href="tel:+919090209054" class="btn bam-btn-outline px-5 py-3">Call +91 90902 09054</a>
+        <a href="../contact.html" class="btn bam-btn-ghost px-5 py-3">Get my free education SEO audit</a>
+        <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20education%20SEO%20audit" class="btn bam-btn-outline px-5 py-3" target="_blank" rel="noopener" data-link-location="edu_final_cta"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp us</a>
       </div>
     </div>
   </div>
 </section>
+
+</main>
+
+<!-- MOBILE STICKY CTA -->
+<div class="gads-sticky-cta seo-sticky-cta" id="seoStickyCta">
+  <a href="tel:+919090209054" class="btn bam-btn-outline" data-link-location="sticky_mobile"><i class="bi bi-telephone" aria-hidden="true"></i> Call</a>
+  <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20education%20SEO%20audit" class="btn bam-btn-outline" target="_blank" rel="noopener" data-link-location="sticky_mobile"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+  <a href="../contact.html" class="btn bam-btn-green">Free audit</a>
+</div>
 
 <!-- FOOTER -->
 <footer class="bam-footer pt-5 pb-3">
   <div class="container">
     <div class="row g-4 mb-4">
       <div class="col-lg-4 col-md-6">
-        <a class="bam-logo footer-logo d-inline-block mb-3" href="https://bamboost.in/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784"></a>
+        <a class="bam-logo footer-logo d-inline-block mb-3" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784" loading="lazy"></a>
         <p class="footer-desc">Bamboost LLP: SEO first, with web development and Google Ads, from Kozhikode. We build deep digital roots that drive steady, lasting growth, just like bamboo.</p>
         <div class="d-flex gap-2 mt-3">
          <a href="https://www.facebook.com/profile.php?id=61574353935492" class="social-btn" aria-label="Facebook">f</a>
@@ -590,30 +830,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Services</h6>
         <ul class="footer-links">
-           <ul class="footer-links">
           <li><a href="../best-seo-company-in-kerala.html">SEO</a></li>
-          <li><a href="../services/local-seo-services.html">Local SEO</a></li>
-          <li><a href="../services/on-page-seo-services.html">On-Page SEO</a></li>
-          <li><a href="../services/off-page-seo-services.html">Off-Page SEO</a></li>
-          <li><a href="../services/technical-seo-services.html">Technical SEO</a></li>
+          <li><a href="local-seo-services.html">Local SEO</a></li>
+          <li><a href="on-page-seo-services.html">On-Page SEO</a></li>
+          <li><a href="off-page-seo-services.html">Off-Page SEO</a></li>
+          <li><a href="technical-seo-services.html">Technical SEO</a></li>
           <li><a href="../best-web-development-company-in-kerala.html">Web Development</a></li>
           <li><a href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
-        </ul>
         </ul>
       </div>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Industries</h6>
         <ul class="footer-links">
-          <li><a href="../services/seo-for-educational-institutes.html">Education</a></li>
-          <li><a href="../services/ecommerce-seo-services.html">Ecommerce</a></li>
-          <li><a href="../services/seo-for-real-estate.html">Real Estate</a></li>
-          <li><a href="../services/seo-for-hotels.html">Hotel</a></li>
+          <li><a href="seo-for-educational-institutes.html">Education</a></li>
+          <li><a href="seo-for-hotels.html">Hotel</a></li>
+          <li><a href="ecommerce-seo-services.html">Ecommerce</a></li>
+          <li><a href="seo-for-real-estate.html">Real Estate</a></li>
         </ul>
       </div>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Company</h6>
         <ul class="footer-links">
-           <li><a href="../about.html">About Us</a></li>
+          <li><a href="../about.html">About Us</a></li>
           <li><a href="../case-studies.html">Case Studies</a></li>
           <li><a href="../blog.html">Blog</a></li>
           <li><a href="../frequently-asked-questions.html">FAQ's</a></li>
@@ -624,8 +862,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h6 class="footer-heading">Contact</h6>
         <ul class="footer-links">
          <li><span>C.M. Mathew Brothers Arcade, 5th Floor, Kannur Road, Chakkorathukulam, Kozhikode, Kerala 673006</span></li>
-          <li><a href="mailto:connect@bamboost.in">connect@bamboost.in</a></li>
-          <li><a href="tel:+919090209054">+91 90902 09054</a></li>
+          <li><span>connect@bamboost.in</span></li>
+          <li><span>+91 90902 09054</span></li>
         </ul>
       </div>
     </div>
@@ -639,5 +877,44 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <script src="../assets/js/bootstrap.bundle.min.js"></script>
 <script src="../assets/js/main.js"></script>
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+
+  // Conversion-intent tracking (GTM Custom Event triggers)
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('a');
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var location = el.getAttribute('data-link-location') || '';
+    if (href.indexOf('tel:') === 0) {
+      window.dataLayer.push({ event: 'click_call', link_location: location });
+    } else if (href.indexOf('https://wa.me/') === 0) {
+      window.dataLayer.push({ event: 'click_whatsapp', link_location: location });
+    }
+  });
+
+  // Keep aria-expanded in sync with the shared FAQ accordion in main.js
+  document.querySelectorAll('.bam-faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      document.querySelectorAll('.bam-faq-item').forEach(function (item) {
+        var btn = item.querySelector('.bam-faq-q');
+        if (btn) btn.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+      });
+    });
+  });
+
+  // Mobile sticky CTA: show after the hero, hide while the final CTA is on screen
+  var sticky = document.getElementById('seoStickyCta');
+  var heroCtas = document.getElementById('heroCtas');
+  var finalCta = document.getElementById('final-cta');
+  if (sticky && heroCtas && finalCta && 'IntersectionObserver' in window) {
+    var heroVisible = true, ctaVisible = false;
+    var update = function () { sticky.classList.toggle('show', !heroVisible && !ctaVisible); };
+    new IntersectionObserver(function (en) { heroVisible = en[0].isIntersecting; update(); }).observe(heroCtas);
+    new IntersectionObserver(function (en) { ctaVisible = en[0].isIntersecting; update(); }).observe(finalCta);
+  }
+})();
+</script>
 </body>
 </html>

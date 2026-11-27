@@ -127,16 +127,27 @@ src="https://www.facebook.com/tr?id=3891606284476113&ev=PageView&noscript=1"
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 <link rel="stylesheet" href="../assets/css/style.min.css">
 
+<style>
+/* Extends the shared .seo-page design (style.min.css) */
+.svc-subhead{font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin:0 0 .6rem}
+.svc-subhead.mt{margin-top:1.4rem}
+.svc-stat{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.4rem 1rem;text-align:center;height:100%}
+.svc-stat .stat-num-dark{font-size:2rem}
+.svc-stat .stat-label{display:block;margin-top:.3rem}
+.svc-quote{font-family:var(--serif);font-size:1.05rem;font-style:italic;color:var(--g1);line-height:1.6;margin:0}
+@media(min-width:992px){.seo-sticky-cta{display:none!important}}
+</style>
 </head>
-<body>
-  <!-- Google Tag Manager (noscript) -->
+
+<body class="seo-page">
+<!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T7ZBWLQ5"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
- 
+<!-- NAVIGATION -->
 <nav class="navbar navbar-expand-lg fixed-top bam-nav">
   <div class="container">
-    <a class="navbar-brand bam-logo" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></a>
+    <a class="navbar-brand bam-logo" href="/"><picture><source srcset="../assets/images/bamboost-logo-bg-rm.webp" type="image/webp"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></picture></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -145,18 +156,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="../services.html" role="button" data-bs-toggle="dropdown">Services</a>
+          <a class="nav-link dropdown-toggle active" href="../services.html" role="button" data-bs-toggle="dropdown">Services</a>
           <ul class="dropdown-menu bam-dropdown">
             <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO)</a></li>
-            <li><a class="dropdown-item active" href="../services/technical-seo-services.html">Technical SEO</a></li>
-            <li><a class="dropdown-item" href="../services/on-page-seo-services.html">On-Page SEO</a></li>
-            <li><a class="dropdown-item" href="../services/off-page-seo-services.html">Off-Page SEO</a></li>
-            <li><a class="dropdown-item" href="../services/local-seo-services.html">Local SEO</a></li>
+            <li><a class="dropdown-item active" href="technical-seo-services.html">Technical SEO</a></li>
+            <li><a class="dropdown-item" href="on-page-seo-services.html">On-Page SEO</a></li>
+            <li><a class="dropdown-item" href="off-page-seo-services.html">Off-Page SEO</a></li>
+            <li><a class="dropdown-item" href="local-seo-services.html">Local SEO</a></li>
             <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="../services/seo-for-educational-institutes.html">Education SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-hotels.html">Hotel SEO</a></li>
-            <li><a class="dropdown-item" href="../services/ecommerce-seo-services.html">Ecommerce SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-real-estate.html">Real Estate SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-educational-institutes.html">Education SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-hotels.html">Hotel SEO</a></li>
+            <li><a class="dropdown-item" href="ecommerce-seo-services.html">Ecommerce SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-real-estate.html">Real Estate SEO</a></li>
             <li><hr class="dropdown-divider"></li>
             <li><a class="dropdown-item" href="../best-web-development-company-in-kerala.html">Web Development</a></li>
             <li><a class="dropdown-item" href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
@@ -173,83 +184,92 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </nav>
 
-<!-- SECTION 1 — HERO -->
-<section class="bam-hero bam-hero-v2">
+<main>
+
+<!-- HERO -->
+<section class="bam-hero bam-hero-v2 seo-hero" id="top">
   <div class="container position-relative">
-    <div class="bam-hero-content">
-      <div class="hero-v2-breadcrumb"><a href="../">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>Technical SEO Services</span></div>
-      <span class="hero-v2-badge"><span class="hero-v2-badge-dot"></span>Technical SEO Specialists - Kerala</span>
-      <h1>Expert <em>Technical SEO Services</em> - Fix Your Website's Foundation, Speed &amp; Search Visibility</h1>
-      <p class="lead">We identify and fix the crawlability, speed, and indexation issues holding your website back — building the technical foundation every other SEO investment depends on.</p>
-      <div class="hero-v2-cta-row">
-        <a href="../contact.html" class="btn bam-btn-green px-5 py-3">Get Free Technical SEO Audit <i class="bi bi-arrow-right"></i></a>
-        <a href="../contact.html" class="btn bam-btn-outline px-5 py-3">Book Free Strategy Call</a>
+    <div class="seo-hero-grid">
+      <div class="seo-hero-content">
+        <div class="hero-v2-breadcrumb"><a href="https://bamboost.in/">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>Technical SEO Services</span></div>
+        <h1>Expert Technical SEO Services to Fix Your Website's Foundation, Speed &amp; Search Visibility</h1>
+        <p class="lead">We identify and fix the crawlability, speed, and indexation issues holding your website back — building the technical foundation every other SEO investment depends on.</p>
+        <div class="seo-hero-ctas" id="heroCtas">
+          <a href="../contact.html" class="btn bam-btn-primary seo-hero-btn">Get Free Technical SEO Audit <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20SEO%20audit" class="seo-hero-link" target="_blank" rel="noopener" data-link-location="technical_hero"><span class="seo-hero-link-icon" aria-hidden="true"><i class="bi bi-whatsapp"></i></span>WhatsApp us</a>
+        </div>
       </div>
-      <div class="hero-v2-chip-row">
-        <span class="hero-v2-chip"><i class="bi bi-speedometer2"></i>Core Web Vitals</span>
-        <span class="hero-v2-chip"><i class="bi bi-search"></i>Crawlability</span>
-        <span class="hero-v2-chip"><i class="bi bi-diagram-3"></i>Indexation</span>
-        <span class="hero-v2-chip"><i class="bi bi-code-square"></i>Schema Markup</span>
+      <div class="seo-hero-media">
+        <img src="../assets/images/blog-images/what-is-technical-seo-and-why-does-my-website-need-it.jpeg" alt="Website under a magnifying glass with technical SEO checks: speed, crawlability, schema, HTTPS" width="1500" height="844" fetchpriority="high" decoding="async">
       </div>
+      <ul class="seo-hero-benefits" aria-label="What this service does for your business">
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-speedometer2"></i></span><span class="seo-hero-benefit-label">Core Web Vitals</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-search"></i></span><span class="seo-hero-benefit-label">Crawlability</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-diagram-3"></i></span><span class="seo-hero-benefit-label">Indexation</span></li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- SECTION 2 — PROBLEM / PAIN POINTS -->
-<section class="bam-section bg-white-custom">
-  <div class="container">
-    <div class="row g-5 align-items-start">
-      <div class="col-lg-4 reveal">
-        <span class="section-label">The Problem</span>
-        <h2 class="section-title">Why Your Website Isn't Ranking - Even With Good Content</h2>
-        <div class="section-divider"></div>
-        <p class="txt-body">Most businesses focus on writing content and building backlinks without realising that their website's technical foundation is actively preventing Google from crawling and ranking their pages effectively. Website technical issues are invisible to the human eye but very visible to Google Search and they cost you rankings every single day.</p>
-        <p class="txt-body mt-3">These are the most common technical problems we find when conducting a <strong>technical SEO audit</strong> for new clients:</p>
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2 mt-4">Get a Free Technical Audit &#8594;</a>
+<!-- PROBLEMS -->
+<section class="bam-section seo-problems" aria-labelledby="problems-title">
+  <div class="container position-relative">
+    <div class="text-center seo-problems-head reveal">
+      <h2 class="section-title seo-problems-title" id="problems-title">Why Your Website Isn't Ranking - Even With Good Content</h2>
+      <p class="txt-body mx-auto seo-problems-intro">Most businesses focus on writing content and building backlinks without realising that their website's technical foundation is actively preventing Google from crawling and ranking their pages effectively. Website technical issues are invisible to the human eye but very visible to Google Search and they cost you rankings every single day. These are the most common technical problems we find when conducting a <strong>technical SEO audit</strong> for new clients:</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-lightning-charge"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Slow Page Loading Speed</h3>
+            <p class="seo-pcard-text">Google uses page speed as a direct ranking signal. Pages that take more than 3 seconds to load lose 53% of mobile visitors before they even see your content and rank significantly lower than faster competitors. Poor Google PageSpeed Insights scores directly suppress your search rankings.</p>
+          </div>
+        </div>
       </div>
-      <div class="col-lg-8">
-        <div class="row g-3">
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-lightning-charge"></i> Problem 1</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Slow Page Loading Speed</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Google uses page speed as a direct ranking signal. Pages that take more than 3 seconds to load lose 53% of mobile visitors before they even see your content and rank significantly lower than faster competitors. Poor Google PageSpeed Insights scores directly suppress your search rankings.</p>
-            </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-exclamation-triangle"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Crawl Errors &amp; Indexation Issues</h3>
+            <p class="seo-pcard-text">Google Search Console crawl errors, incorrectly blocked pages, noindex tags applied to pages that should rank, and missing XML sitemaps all prevent Google from properly finding and indexing your content - meaning your pages literally cannot appear in search results.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-exclamation-triangle"></i> Problem 2</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Crawl Errors &amp; Indexation Issues</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Google Search Console crawl errors, incorrectly blocked pages, noindex tags applied to pages that should rank, and missing XML sitemaps all prevent Google from properly finding and indexing your content - meaning your pages literally cannot appear in search results.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-phone"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Poor Mobile Performance</h3>
+            <p class="seo-pcard-text">Google uses mobile-first indexing - meaning your mobile website's performance determines your rankings for all devices. Poor mobile usability, slow mobile load times, and unoptimized mobile layouts directly penalize your search visibility across every device type.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-phone"></i> Problem 3</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Poor Mobile Performance</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Google uses mobile-first indexing - meaning your mobile website's performance determines your rankings for all devices. Poor mobile usability, slow mobile load times, and unoptimized mobile layouts directly penalize your search visibility across every device type.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-link-45deg"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Broken Links &amp; 404 Errors</h3>
+            <p class="seo-pcard-text">Broken internal and external links waste Google's crawl budget, create dead-end navigation paths for users, and lose the link equity that should flow through your site. Every broken link is a small signal to Google that your website isn't properly maintained.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-link-45deg"></i> Problem 4</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Broken Links &amp; 404 Errors</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Broken internal and external links waste Google's crawl budget, create dead-end navigation paths for users, and lose the link equity that should flow through your site. Every broken link is a small signal to Google that your website isn't properly maintained.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-bar-chart-line"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Failed Core Web Vitals</h3>
+            <p class="seo-pcard-text">Google's Core Web Vitals (LCP, CLS, FID/INP) are direct ranking factors measuring real-world page experience. Websites that fail these benchmarks receive a measurable ranking penalty and miss out on the Page Experience ranking boost that passing sites receive.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-bar-chart-line"></i> Problem 5</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Failed Core Web Vitals</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Google's Core Web Vitals (LCP, CLS, FID/INP) are direct ranking factors measuring real-world page experience. Websites that fail these benchmarks receive a measurable ranking penalty and miss out on the Page Experience ranking boost that passing sites receive.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-diagram-3"></i> Problem 6</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Poor Site Architecture</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Websites with illogical URL structures, missing canonical tags, duplicate content from URL parameters, and inefficient internal linking waste crawl budget and dilute ranking signals - preventing your most important pages from accumulating the authority they need to rank.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-diagram-3"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Poor Site Architecture</h3>
+            <p class="seo-pcard-text">Websites with illogical URL structures, missing canonical tags, duplicate content from URL parameters, and inefficient internal linking waste crawl budget and dilute ranking signals - preventing your most important pages from accumulating the authority they need to rank.</p>
           </div>
         </div>
       </div>
@@ -257,48 +277,47 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 3 — SOLUTION  -->
-<section class="bam-section bg-dark-green">
+<section class="bam-section bg-cream2">
   <div class="container">
     <div class="row g-5 align-items-center">
       <div class="col-lg-5 reveal">
-        <span class="section-label">Our Solution</span>
-        <h2 class="section-title light">How Bamboost's <em>Technical SEO Company</em> Fixes Your Website at the Foundation</h2>
+        
+        <h2 class="section-title">How Bamboost's Technical SEO Company Fixes Your Website at the Foundation</h2>
         <div class="section-divider"></div>
-        <p class="txt-muted-hero">Bamboost is not a standard SEO agency that identifies technical issues and sends recommendations to your web developer. We are a <strong>technical SEO company</strong> that combines Search Engine Optimization expertise with in-house web development capability - meaning we identify every technical barrier in your <strong>technical SEO audit</strong> and fix it at the code level ourselves.</p>
-        <p class="txt-muted-hero mt-3">This integration within <a href="../about.html" style="color:var(--g5);">Bamboost's SEO team in Calicut</a> eliminates the delays, miscommunications, and implementation gaps that occur when technical SEO recommendations sit unimplemented for months while your competitors continue outranking you. When we find a speed issue, we fix it. When we find a crawl error, we resolve it. When we find a structured data opportunity, we implement it - immediately and correctly.</p>
+        <p class="txt-body">Bamboost is not a standard SEO agency that identifies technical issues and sends recommendations to your web developer. We are a <strong>technical SEO company</strong> that combines Search Engine Optimization expertise with in-house web development capability - meaning we identify every technical barrier in your <strong>technical SEO audit</strong> and fix it at the code level ourselves.</p>
+        <p class="txt-body mt-3">This integration within <a href="../about.html" class="seo-inline-link">Bamboost's SEO team in Calicut</a> eliminates the delays, miscommunications, and implementation gaps that occur when technical SEO recommendations sit unimplemented for months while your competitors continue outranking you. When we find a speed issue, we fix it. When we find a crawl error, we resolve it. When we find a structured data opportunity, we implement it - immediately and correctly.</p>
         <div class="d-flex flex-wrap gap-3 mt-4">
-          <a href="../contact.html" class="btn bam-btn-green px-4 py-2">Fix My Website &#8594;</a>
-          <a href="../best-seo-company-in-kerala.html" class="btn bam-btn-ghost px-4 py-2">Full SEO Services</a>
+          <a href="../contact.html" class="btn bam-btn-primary px-4 py-2">Fix My Website &#8594;</a>
+          <a href="../best-seo-company-in-kerala.html" class="btn bam-btn-outline px-4 py-2">Full SEO Services</a>
         </div>
       </div>
       <div class="col-lg-7 reveal">
-        <div class="row g-3">
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-search"></i></span>
-              <h5>Deep Technical Audit</h5>
+        <div class="row g-3 justify-content-center">
+          <div class="col-sm-6">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-search"></i></span>
+              <p class="seo-card-title">Deep Technical Audit</p>
               <p>A comprehensive analysis using Google Search Console, Google PageSpeed Insights, Screaming Frog, and Ahrefs identifies every technical issue affecting your rankings.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-lightning-charge-fill"></i></span>
-              <h5>Speed &amp; Performance Fixes</h5>
+          <div class="col-sm-6">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-lightning-charge-fill"></i></span>
+              <p class="seo-card-title">Speed &amp; Performance Fixes</p>
               <p>We optimize page speed at the code level - not just recommendations. Image compression, caching, JavaScript optimization, and Core Web Vitals fixes implemented directly.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-tv-fill"></i></span>
-              <h5>Crawlability Improvements</h5>
+          <div class="col-sm-6">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-tv-fill"></i></span>
+              <p class="seo-card-title">Crawlability Improvements</p>
               <p>We fix every barrier preventing Google from properly crawling and indexing your pages - sitemap issues, robots.txt problems, crawl errors, and canonical tag misconfigurations.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-bar-chart-line-fill"></i></span>
-              <h5>Performance Monitoring</h5>
+          <div class="col-sm-6">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-bar-chart-line-fill"></i></span>
+              <p class="seo-card-title">Performance Monitoring</p>
               <p>Ongoing monitoring via Google Search Console ensures technical improvements hold over time and new issues are caught and resolved before they impact rankings.</p>
             </div>
           </div>
@@ -308,41 +327,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- MICRO CTA 1 -->
-<div class="micro-cta">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <span class="mc-icon"><i class="bi bi-gear-fill"></i></span>
-        <div>
-          <p class="mc-headline">Find Out Every Technical Issue Preventing Your Website from Ranking</p>
-          <p class="mc-sub">Free technical SEO audit delivered, we'll identify every speed, crawl, and indexation issue costing your website rankings and traffic.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-green px-4 py-2">Get Free Technical Audit &#8594;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 4 — WHAT IS TECHNICAL SEO  -->
-<section class="bam-section bg-cream2">
+<section class="bam-section bg-white-custom">
   <div class="container">
     <div class="row g-5 align-items-start">
       <div class="col-lg-6 reveal">
-        <span class="section-label">Understanding Technical SEO</span>
-        <h2 class="section-title">What Are <em>Technical SEO Services</em> and Why Do They Determine Your Rankings?</h2>
+        
+        <h2 class="section-title">What Are Technical SEO Services and Why Do They Determine Your Rankings?</h2>
         <div class="section-divider"></div>
-        <h3 style="font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin-bottom:0.6rem;">Technical SEO Explained Simply</h3>
+        <h3 class="svc-subhead">Technical SEO Explained Simply</h3>
         <p class="txt-body">Technical SEO focuses on the behind-the-scenes structure of your website that helps Google crawl, index, and understand your content effectively. It includes factors like page speed, mobile usability, site accessibility, and overall performance. Just like a physical shop needs a strong, functional building before showcasing products, your website needs a solid technical foundation to ensure both users and search engines can access and experience your content smoothly.</p>
         <h3><a href="../blogs/how-google-ranks-websites.html" style="font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin:1.4rem 0 0.6rem; text-decoration: none;">How Google Crawls and Indexes Websites</a></h3>
         <p class="txt-body">Google uses automated programs called crawlers (Googlebot) to discover, read, and evaluate web pages. These crawlers follow links between pages, read your content, and send information back to Google's index. Google Search Console provides data on how your site is being crawled, which pages are indexed, and what technical issues are preventing proper indexation. Our <strong>website optimization technical SEO</strong> process uses this data as the primary source of truth for identifying and fixing every issue affecting your search visibility.</p>
       </div>
       <div class="col-lg-6 reveal">
-        <div class="what-box mb-3">
-          <blockquote>"Technical SEO is not just about fixing errors - it's about building a website that Google can trust enough to rank prominently and users can rely on enough to convert."</blockquote>
-        </div>
+        <div class="box-green-soft seo-ai-item mb-3"><p class="svc-quote">"Technical SEO is not just about fixing errors - it's about building a website that Google can trust enough to rank prominently and users can rely on enough to convert."</p></div>
         <!-- What Google evaluates -->
         <div style="background:var(--cream2);border:1px solid rgba(45,106,79,0.1);border-radius:18px;padding:1.6rem;">
           <h5 style="font-family:var(--serif);font-size:1rem;color:var(--g2);font-weight:700;margin-bottom:1rem;">&#128269; What Google's Technical Evaluation Covers</h5>
@@ -360,15 +358,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 5 — KEY BENEFITS  -->
-<section class="bam-section bg-white-custom">
+<section class="bam-section bg-cream2">
   <div class="container">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Business Outcomes</span>
-      <h2 class="section-title">What <em>Technical SEO Services</em> Deliver for Your Business</h2>
-      <p class="text-muted mx-auto" style="max-width:580px;font-size:0.95rem;">Our <strong>technical SEO experts</strong> measure success in outcomes that matter to your business - not just technical metrics, but rankings, traffic, and conversions that grow as a direct result of a technically sound website.</p>
+      
+      <h2 class="section-title">What Technical SEO Services Deliver for Your Business</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Our <strong>technical SEO experts</strong> measure success in outcomes that matter to your business - not just technical metrics, but rankings, traffic, and conversions that grow as a direct result of a technically sound website.</p>
     </div>
-    <div class="row g-4">
+    <div class="row g-4 justify-content-center">
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
           <span class="card-icon"><i class="bi bi-lightning-charge-fill"></i></span>
@@ -415,15 +413,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 6 — TECHNICAL SEO SERVICES (CORE) -->
-<section class="bam-section bg-cream2">
+<section class="bam-section bg-white-custom">
   <div class="container">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Our Technical SEO Services</span>
-      <h2 class="section-title">Complete <em>Technical SEO Services</em> - Every Fix That Improves Rankings</h2>
-      <p class="text-muted mx-auto" style="max-width:640px;font-size:0.95rem;">Our <strong>website technical SEO</strong> approach covers every infrastructure element that Google evaluates when crawling, indexing, and ranking your website - implemented at the code level by our integrated SEO and web development team.</p>
+      
+      <h2 class="section-title">Complete Technical SEO Services - Every Fix That Improves Rankings</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Our <strong>website technical SEO</strong> approach covers every infrastructure element that Google evaluates when crawling, indexing, and ranking your website - implemented at the code level by our integrated SEO and web development team.</p>
     </div>
-    <div class="row g-4">
+    <div class="row g-4 justify-content-center">
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
           <span class="card-icon"><i class="bi bi-search"></i></span>
@@ -484,59 +482,58 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 7 — SEO + WEB DEVELOPMENT ADVANTAGE  -->
-<section class="bam-section bg-dark-green">
+<section class="bam-section bg-cream2">
   <div class="container">
     <div class="row g-5 align-items-start">
       <div class="col-lg-5 reveal">
-        <span class="section-label">Our Unique Advantage</span>
-        <h2 class="section-title light">Why a <em>Technical SEO + Web Development</em> Company Gets Better Results</h2>
+        
+        <h2 class="section-title">Why a Technical SEO + Web Development Company Gets Better Results</h2>
         <div class="section-divider"></div>
-        <p class="txt-muted-hero">The fundamental problem with most <strong>technical SEO companies</strong> is that they are SEO agencies without real web development capability. They produce excellent audit reports identifying every technical issue and then hand those recommendations to your web developer or leave you to figure out implementation yourself. The result is a lengthy delay between diagnosis and fix, during which your competitors continue outranking you.</p>
-        <p class="txt-muted-hero mt-3">Bamboost eliminates this problem entirely. Our team includes both <strong>technical SEO experts</strong> and experienced web developers working in the same engagement. When our audit identifies a speed issue, we fix it at the code level immediately. When we find a crawl architecture problem, we restructure it ourselves. When schema needs implementing, we write and deploy it directly. No handoffs, no delays, no miscommunication between SEO recommendations and technical execution.</p>
-        <a href="../best-web-development-company-in-kerala.html" class="btn bam-btn-green px-4 py-2 mt-4">Explore Web Development &#8594;</a>
+        <p class="txt-body">The fundamental problem with most <strong>technical SEO companies</strong> is that they are SEO agencies without real web development capability. They produce excellent audit reports identifying every technical issue and then hand those recommendations to your web developer or leave you to figure out implementation yourself. The result is a lengthy delay between diagnosis and fix, during which your competitors continue outranking you.</p>
+        <p class="txt-body mt-3">Bamboost eliminates this problem entirely. Our team includes both <strong>technical SEO experts</strong> and experienced web developers working in the same engagement. When our audit identifies a speed issue, we fix it at the code level immediately. When we find a crawl architecture problem, we restructure it ourselves. When schema needs implementing, we write and deploy it directly. No handoffs, no delays, no miscommunication between SEO recommendations and technical execution.</p>
+        <a href="../best-web-development-company-in-kerala.html" class="btn bam-btn-primary px-4 py-2 mt-4">Explore Web Development &#8594;</a>
       </div>
       <div class="col-lg-7">
-        <div class="row g-3">
+        <div class="row g-3 justify-content-center">
           <div class="col-sm-6 reveal">
-            <div class="bam-card-dark">
+            <div class="bam-card">
               <span class="card-icon"><i class="bi bi-file-earmark-text"></i></span>
-              <h4>Code-Level Optimization</h4>
+              <p class="seo-card-title">Code-Level Optimization</p>
               <p>We fix technical issues at the source code level - not just in a CMS settings panel. This produces more complete, more durable, and more impactful technical improvements than surface-level plugin-based fixes.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
-            <div class="bam-card-dark">
+            <div class="bam-card">
               <span class="card-icon"><i class="bi bi-lightning-charge-fill"></i></span>
-              <h4>Faster Implementation</h4>
+              <p class="seo-card-title">Faster Implementation</p>
               <p>Technical SEO recommendations are worthless until implemented. With our integrated team, fixes happen in days, not months - meaning your rankings improve faster than clients of SEO-only agencies.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
-            <div class="bam-card-dark">
+            <div class="bam-card">
               <span class="card-icon"><i class="bi bi-house-door-fill"></i></span>
-              <h4>Clean Architecture by Design</h4>
+              <p class="seo-card-title">Clean Architecture by Design</p>
               <p>For websites we build from scratch, SEO-friendly architecture is built in from the first line of code. No technical debt to resolve - just a website designed to rank from launch day.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
-            <div class="bam-card-dark">
+            <div class="bam-card">
               <span class="card-icon"><i class="bi bi-graph-up-arrow"></i></span>
-              <h4>Performance + Conversion Aligned</h4>
+              <p class="seo-card-title">Performance + Conversion Aligned</p>
               <p>Every technical improvement we make benefits both your rankings and your conversion rate. Faster sites convert better. Better-structured sites convert better. SEO and UX improvement are not competing priorities - they compound together.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
-            <div class="bam-card-dark">
+            <div class="bam-card">
               <span class="card-icon"><i class="bi bi-phone-fill"></i></span>
-              <h4>Mobile-First From the Ground Up</h4>
+              <p class="seo-card-title">Mobile-First From the Ground Up</p>
               <p>We build and optimize for mobile performance first, then scale to desktop - directly aligned with how Google indexes websites, ensuring your mobile performance always supports rather than limits your rankings.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
-            <div class="bam-card-dark">
+            <div class="bam-card">
               <span class="card-icon"><i class="bi bi-link-45deg"></i></span>
-              <h4>No Vendor Dependencies</h4>
+              <p class="seo-card-title">No Vendor Dependencies</p>
               <p>No waiting for your web developer to implement our recommendations. No communication gaps between SEO strategy and technical execution. One team, one accountable engagement, complete end-to-end delivery.</p>
             </div>
           </div>
@@ -546,12 +543,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 8 — CORE WEB VITALS & PERFORMANCE  -->
-<section class="bam-section bg-cream2">
+<section class="bam-section bg-white-custom">
   <div class="container">
     <div class="row g-5 align-items-center">
       <div class="col-lg-5 reveal">
-        <span class="section-label">Core Web Vitals</span>
+        
         <h2 class="section-title">Core Web Vitals - Google's Performance Ranking Signal That Most Websites Fail</h2>
         <div class="section-divider"></div>
         <p class="txt-body">Google's Core Web Vitals are a set of specific, measurable page experience metrics that Google uses as direct ranking signals. Unlike some ranking factors that are difficult to verify, Core Web Vitals are publicly measurable - you can check your scores right now in Google PageSpeed Insights or Google Search Console and websites that meet the "Good" threshold for all three metrics receive a meaningful ranking advantage over those that fail.</p>
@@ -561,37 +557,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="col-lg-7 reveal">
         <div class="row g-3">
           <div class="col-12">
-            <div style="background:var(--g1);border-radius:18px;padding:1.6rem;">
+            <div style="background:#fff;border:1px solid var(--border);border-radius:18px;padding:1.6rem;">
               <div class="row g-3">
                 <div class="col-sm-4">
                   <div style="text-align:center;padding:1rem;">
-                    <div style="font-family:var(--serif);font-size:2rem;font-weight:700;color:var(--g5);margin-bottom:0.3rem;">LCP</div>
-                    <h5 style="font-size:0.85rem;color:var(--cream);font-weight:700;margin-bottom:0.4rem;">Largest Contentful Paint</h5>
-                    <p style="font-size:0.75rem;color:rgba(255,255,255,0.55);margin:0;line-height:1.5;">How fast your main content loads. Target: under 2.5 seconds. Affects your visual load perception rating.</p>
-                    <div style="margin-top:0.6rem;background:rgba(21,130,62,0.15);border-radius:6px;padding:0.3rem 0.5rem;font-size:0.68rem;color:var(--g5);font-weight:600;">Good: &lt; 2.5s</div>
+                    <div style="font-family:var(--serif);font-size:2rem;font-weight:700;color:var(--g3);margin-bottom:0.3rem;">LCP</div>
+                    <h5 style="font-size:0.85rem;color:var(--g1);font-weight:700;margin-bottom:0.4rem;">Largest Contentful Paint</h5>
+                    <p style="font-size:0.75rem;color:var(--text3);margin:0;line-height:1.5;">How fast your main content loads. Target: under 2.5 seconds. Affects your visual load perception rating.</p>
+                    <div style="margin-top:0.6rem;background:var(--g6);border-radius:6px;padding:0.3rem 0.5rem;font-size:0.68rem;color:var(--g2);font-weight:600;">Good: &lt; 2.5s</div>
                   </div>
                 </div>
                 <div class="col-sm-4">
-                  <div style="text-align:center;padding:1rem;border-left:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);">
-                    <div style="font-family:var(--serif);font-size:2rem;font-weight:700;color:var(--g5);margin-bottom:0.3rem;">CLS</div>
-                    <h5 style="font-size:0.85rem;color:var(--cream);font-weight:700;margin-bottom:0.4rem;">Cumulative Layout Shift</h5>
-                    <p style="font-size:0.75rem;color:rgba(255,255,255,0.55);margin:0;line-height:1.5;">How stable your page layout is as it loads. Prevents elements jumping around and disrupting users.</p>
-                    <div style="margin-top:0.6rem;background:rgba(21,130,62,0.15);border-radius:6px;padding:0.3rem 0.5rem;font-size:0.68rem;color:var(--g5);font-weight:600;">Good: &lt; 0.1</div>
+                  <div style="text-align:center;padding:1rem;border-left:1px solid var(--border);border-right:1px solid var(--border);">
+                    <div style="font-family:var(--serif);font-size:2rem;font-weight:700;color:var(--g3);margin-bottom:0.3rem;">CLS</div>
+                    <h5 style="font-size:0.85rem;color:var(--g1);font-weight:700;margin-bottom:0.4rem;">Cumulative Layout Shift</h5>
+                    <p style="font-size:0.75rem;color:var(--text3);margin:0;line-height:1.5;">How stable your page layout is as it loads. Prevents elements jumping around and disrupting users.</p>
+                    <div style="margin-top:0.6rem;background:var(--g6);border-radius:6px;padding:0.3rem 0.5rem;font-size:0.68rem;color:var(--g2);font-weight:600;">Good: &lt; 0.1</div>
                   </div>
                 </div>
                 <div class="col-sm-4">
                   <div style="text-align:center;padding:1rem;">
-                    <div style="font-family:var(--serif);font-size:2rem;font-weight:700;color:var(--g5);margin-bottom:0.3rem;">INP</div>
-                    <h5 style="font-size:0.85rem;color:var(--cream);font-weight:700;margin-bottom:0.4rem;">Interaction to Next Paint</h5>
-                    <p style="font-size:0.75rem;color:rgba(255,255,255,0.55);margin:0;line-height:1.5;">How quickly your page responds to user interactions like clicks, taps, and key presses. Measures responsiveness.</p>
-                    <div style="margin-top:0.6rem;background:rgba(21,130,62,0.15);border-radius:6px;padding:0.3rem 0.5rem;font-size:0.68rem;color:var(--g5);font-weight:600;">Good: &lt; 200ms</div>
+                    <div style="font-family:var(--serif);font-size:2rem;font-weight:700;color:var(--g3);margin-bottom:0.3rem;">INP</div>
+                    <h5 style="font-size:0.85rem;color:var(--g1);font-weight:700;margin-bottom:0.4rem;">Interaction to Next Paint</h5>
+                    <p style="font-size:0.75rem;color:var(--text3);margin:0;line-height:1.5;">How quickly your page responds to user interactions like clicks, taps, and key presses. Measures responsiveness.</p>
+                    <div style="margin-top:0.6rem;background:var(--g6);border-radius:6px;padding:0.3rem 0.5rem;font-size:0.68rem;color:var(--g2);font-weight:600;">Good: &lt; 200ms</div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
           <div class="col-12">
-            <div class="box-gold-soft" style="border-radius:14px;padding:1.2rem 1.4rem;">
+            <div class="box-green-soft" style="border-radius:14px;padding:1.2rem 1.4rem;">
               <p style="font-size:0.85rem;color:var(--text1);margin:0;line-height:1.7;"><strong>&#127775; Why this matters for rankings:</strong> Google confirmed Core Web Vitals as a ranking signal in 2021. Websites passing all three metrics receive a Page Experience ranking boost over failing competitors. We have improved Core Web Vitals scores for every client we have worked with - verifiable in Google Search Console before and after our optimization. <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener" style="color:var(--g3);font-weight:600;">Check your scores for free &#8594;</a></p>
             </div>
           </div>
@@ -601,108 +597,78 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 9 — OUR PROCESS  -->
-<section class="bam-section bg-white-custom">
+<!-- PROCESS -->
+<section class="bam-section bg-cream2 process-section" id="how-we-work">
   <div class="container">
-    <div class="row g-5 align-items-start">
-      <div class="col-lg-4 reveal">
-        <span class="section-label">How We Work</span>
-        <h2 class="section-title">Our <em>Technical SEO</em> Process - Audit, Fix, Verify, Monitor</h2>
+    <div class="process-layout">
+      <div class="process-intro reveal">
+        <span class="section-label process-eyebrow">Our process</span>
+        <h2 class="section-title">Our Technical SEO Process - Audit, Fix, Verify, Monitor</h2>
         <div class="section-divider"></div>
-        <p class="txt-body">Our technical SEO methodology follows a structured five-stage process that moves from comprehensive diagnosis to systematic implementation to ongoing monitoring. Every stage is documented and transparent - you receive a full audit report before any work begins, progress updates during implementation, and monthly monitoring reports after completion.</p>
-        <p class="txt-body mt-3">Unlike agencies that deliver audit reports and disappear, Bamboost implements every fix identified - verifying improvements in Google Search Console and Google PageSpeed Insights before considering each stage complete.</p>
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2 mt-3">Start My Technical SEO &#8594;</a>
+        <p class="txt-body process-lead">Our technical SEO methodology follows a structured five-stage process that moves from comprehensive diagnosis to systematic implementation to ongoing monitoring. Every stage is documented and transparent - you receive a full audit report before any work begins, progress updates during implementation, and monthly monitoring reports after completion.</p>
+        <a href="../contact.html" class="btn bam-btn-primary process-cta">Start with a free audit</a>
       </div>
-      <div class="col-lg-8">
-        <div class="process-step reveal">
-          <div class="step-num-box">01</div>
-          <div>
-            <h5>Comprehensive Technical SEO Audit</h5>
-            <p>We conduct a full website crawl using Screaming Frog alongside data from Google Search Console and Google PageSpeed Insights - mapping every page's crawlability status, indexation condition, speed performance, mobile usability score, Core Web Vitals pass/fail status, structured data errors, broken links, redirect chains, and canonical tag issues. The audit report is prioritized by expected ranking impact.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">02</div>
-          <div>
-            <h5>Issue Prioritization &amp; Strategy</h5>
-            <p>Not all technical issues have equal ranking impact. We categorize every identified issue by severity and expected impact - critical issues affecting crawlability and indexation, high-impact issues like Core Web Vitals failures and speed problems, and lower-priority improvements like structured data enhancements. We fix in impact order, ensuring the highest-value improvements are implemented first.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">03</div>
-          <div>
-            <h5>Technical Implementation</h5>
-            <p>Our web development team implements every technical fix identified in the audit - fixing crawl errors, resolving indexation issues, optimizing page speed at the code level, improving Core Web Vitals scores, implementing or correcting schema markup, fixing broken links and redirect chains, and optimizing XML sitemaps and robots.txt configuration. All changes are documented and staged for review before going live.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">04</div>
-          <div>
-            <h5>Verification &amp; Testing</h5>
-            <p>After implementation, we verify every fix using Google Search Console (for crawlability and indexation improvements), Google PageSpeed Insights (for speed and Core Web Vitals scores), and mobile usability testing tools. We do not mark an issue as resolved until the data confirms the improvement has been successfully implemented and recognised by Google's systems.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">05</div>
-          <div>
-            <h5>Ongoing Monitoring &amp; Reporting</h5>
-            <p>Technical issues are not static - new problems emerge as websites evolve, content is added, and Google's crawling behaviour changes. We monitor your website's technical health ongoing via Google Search Console, tracking crawl error rates, Core Web Vitals field data, indexation coverage, and page speed performance. Monthly reports show every metric and flag any new issues before they impact rankings.</p>
-          </div>
-        </div>
+      <div class="process-main">
+        <ol class="process-grid">
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+              <span class="process-num" aria-hidden="true">01</span>
+            </div>
+            <p class="process-card-title">Comprehensive Technical SEO Audit</p>
+            <p class="process-card-text">We conduct a full website crawl using Screaming Frog alongside data from Google Search Console and Google PageSpeed Insights - mapping every page's crawlability status, indexation condition, speed performance, mobile usability score, Core Web Vitals pass/fail status, structured data errors, broken links, redirect chains, and canonical tag issues. The audit report is prioritized by expected ranking impact.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+              <span class="process-num" aria-hidden="true">02</span>
+            </div>
+            <p class="process-card-title">Issue Prioritization &amp; Strategy</p>
+            <p class="process-card-text">Not all technical issues have equal ranking impact. We categorize every identified issue by severity and expected impact - critical issues affecting crawlability and indexation, high-impact issues like Core Web Vitals failures and speed problems, and lower-priority improvements like structured data enhancements. We fix in impact order, ensuring the highest-value improvements are implemented first.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg></span>
+              <span class="process-num" aria-hidden="true">03</span>
+            </div>
+            <p class="process-card-title">Technical Implementation</p>
+            <p class="process-card-text">Our web development team implements every technical fix identified in the audit - fixing crawl errors, resolving indexation issues, optimizing page speed at the code level, improving Core Web Vitals scores, implementing or correcting schema markup, fixing broken links and redirect chains, and optimizing XML sitemaps and robots.txt configuration. All changes are documented and staged for review before going live.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></span>
+              <span class="process-num" aria-hidden="true">04</span>
+            </div>
+            <p class="process-card-title">Verification &amp; Testing</p>
+            <p class="process-card-text">After implementation, we verify every fix using Google Search Console (for crawlability and indexation improvements), Google PageSpeed Insights (for speed and Core Web Vitals scores), and mobile usability testing tools. We do not mark an issue as resolved until the data confirms the improvement has been successfully implemented and recognised by Google's systems.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5"/><path d="M12 16V7"/><path d="M17 16v-8"/></svg></span>
+              <span class="process-num" aria-hidden="true">05</span>
+            </div>
+            <p class="process-card-title">Ongoing Monitoring &amp; Reporting</p>
+            <p class="process-card-text">Technical issues are not static - new problems emerge as websites evolve, content is added, and Google's crawling behaviour changes. We monitor your website's technical health ongoing via Google Search Console, tracking crawl error rates, Core Web Vitals field data, indexation coverage, and page speed performance. Monthly reports show every metric and flag any new issues before they impact rankings.</p>
+          </li>
+        </ol>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SECTION 10 — CASE STUDIES POINTER -->
-<section class="bam-section bg-dark-green">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">Real Results</span>
-      <h2 class="section-title light">See What Our <em>Technical SEO Services</em> Deliver</h2>
-      <p style="color:rgba(255,255,255,0.6);font-size:0.93rem;max-width:560px;margin:0 auto;">Every technical SEO engagement is tracked in Google Search Console and PageSpeed Insights, and reported to you monthly. Browse our case studies to see this in action.</p>
-    </div>
-    <div class="text-center">
-      <a href="../case-studies.html" class="btn bam-btn-green px-5 py-3">View Case Studies &#8594;</a>
-    </div>
-  </div>
-</section>
-
-<!-- MICRO CTA 2 -->
-<div class="micro-cta mc-cream">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <span class="mc-icon"><i class="bi bi-graph-up-arrow"></i></span>
-        <div>
-          <p class="mc-headline">Want Speed Improvements, Better Rankings, and More Organic Traffic?</p>
-          <p class="mc-sub">Talk to our technical SEO experts today - get a custom technical improvement plan and realistic timelines for measurable results.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2">Get My Technical Plan &#8594;</a>
-        <a href="../case-studies.html" class="btn bam-btn-outline px-4 py-2">See More Results</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 11 — WHY CHOOSE BAMBOOST  -->
-<section class="bam-section bg-cream2">
+<section class="bam-section bg-white-custom">
   <div class="container">
     <div class="row g-5 align-items-center">
       <div class="col-lg-5 reveal">
-        <span class="section-label">Why Bamboost</span>
-        <h2 class="section-title">Why Choose Bamboost as Your <em>Technical SEO Company</em> in Kerala?</h2>
+        
+        <h2 class="section-title">Why Choose Bamboost as Your Technical SEO Company in Kerala?</h2>
         <div class="section-divider"></div>
         <p class="txt-body">Most technical SEO providers in Kerala produce audit reports. Bamboost produces results. The difference is in our integrated web development capability - we don't just identify what needs fixing, we fix it. Our <strong>technical SEO experts</strong> work alongside our web developers in a single team, ensuring that every issue identified in your audit is implemented correctly and verified in Google Search Console before the engagement concludes.</p>
         <p class="txt-body mt-3">We also believe that technical SEO should be explained in plain English. Business owners don't need to understand the difference between server-side rendering and client-side rendering to know whether their website is fast enough for Google. We focus on what technical improvements mean for your rankings, your traffic, and your conversions - not just the technical metrics that only SEO specialists care about.</p>
-        <div class="mission-box mt-4">
-          <p>"We fix your website's technical foundation completely - not just on paper, but in production. Every issue resolved. Every improvement verified. Every ranking benefit delivered."</p>
-        </div>
+        <div class="box-green-soft seo-ai-item mt-4"><p class="svc-quote">"We fix your website's technical foundation completely - not just on paper, but in production. Every issue resolved. Every improvement verified. Every ranking benefit delivered."</p></div>
       </div>
       <div class="col-lg-7">
-        <div class="row g-3">
+        <div class="row g-3 justify-content-center">
           <div class="col-sm-6 reveal">
             <div class="bam-card">
               <span class="card-icon"><i class="bi bi-laptop"></i></span>
@@ -748,87 +714,77 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
     </div>
+  
+    <div class="text-center mt-5 reveal">
+      <a href="../case-studies.html" class="btn bam-btn-outline px-5 py-3">See our case studies →</a>
+    </div>
   </div>
 </section>
 
-<!-- MICRO CTA 3 — -->
-<div class="micro-cta">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <div>
-          <p class="mc-headline">Performance-Based Technical SEO - Pay for Speed &amp; Rankings, Not Just Audit Reports</p>
-          <p class="mc-sub">Our fee is tied to measurable page speed improvements, Core Web Vitals scores, and ranking gains.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-gold px-4 py-2">Fix My Website &#8594;</a>
-        <div class="d-flex flex-column gap-1">
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 12 — FAQ -->
-<section class="bam-section bg-cream2">
-  <div class="container" style="max-width:800px;">
+<!-- FAQ -->
+<section class="bam-section bg-cream2" id="faq">
+  <div class="container gads-faq-wrap">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Common Questions</span>
-      <h2 class="section-title">Frequently Asked Questions About <em>Technical SEO Services</em></h2>
+      <h2 class="section-title">Frequently Asked Questions About Technical SEO Services</h2>
+      <div class="section-divider center"></div>
     </div>
 
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What are technical SEO services?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a"><strong>Technical SEO services</strong> optimize the structural and infrastructure elements of your website that affect how Google crawls, indexes, and ranks your pages. This covers page speed optimization, Core Web Vitals improvement, mobile usability, crawl error fixing, XML sitemap and robots.txt optimization, structured data implementation, HTTPS security, URL architecture, and internal linking structure. Unlike on-page SEO which focuses on content, technical SEO focuses on the website's infrastructure - ensuring Google can access, understand, and evaluate your content correctly. Our <strong>website technical SEO</strong> service addresses every one of these factors through a systematic audit and implementation process. <a href="../services/on-page-seo-services.html" style="color:var(--g3);font-weight:600;">See how technical and on-page SEO work together &#8594;</a></div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">What are technical SEO services?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><strong>Technical SEO services</strong> optimize the structural and infrastructure elements of your website that affect how Google crawls, indexes, and ranks your pages. This covers page speed optimization, Core Web Vitals improvement, mobile usability, crawl error fixing, XML sitemap and robots.txt optimization, structured data implementation, HTTPS security, URL architecture, and internal linking structure. Unlike on-page SEO which focuses on content, technical SEO focuses on the website's infrastructure - ensuring Google can access, understand, and evaluate your content correctly. Our <strong>website technical SEO</strong> service addresses every one of these factors through a systematic audit and implementation process. <a href="../services/on-page-seo-services.html" style="color:var(--g3);font-weight:600;">See how technical and on-page SEO work together &#8594;</a></div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Why is technical SEO important for rankings?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Technical SEO is important because Google cannot rank pages it cannot crawl and index properly and even pages it can access will underperform if the website is slow, has poor mobile performance, or fails Core Web Vitals. Think of technical SEO as the foundation: excellent content and strong backlinks will always underperform on a technically flawed website. Google's PageSpeed Insights score, Core Web Vitals performance, and Google Search Console coverage report all provide direct windows into how technical issues are affecting your rankings. Our <strong>website optimization technical SEO</strong> service addresses every one of these technical performance signals systematically.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">Why is technical SEO important for rankings?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">Technical SEO is important because Google cannot rank pages it cannot crawl and index properly and even pages it can access will underperform if the website is slow, has poor mobile performance, or fails Core Web Vitals. Think of technical SEO as the foundation: excellent content and strong backlinks will always underperform on a technically flawed website. Google's PageSpeed Insights score, Core Web Vitals performance, and Google Search Console coverage report all provide direct windows into how technical issues are affecting your rankings. Our <strong>website optimization technical SEO</strong> service addresses every one of these technical performance signals systematically.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What is a technical SEO audit?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">A comprehensive <strong>technical SEO audit</strong> is a systematic analysis of every technical element affecting your website's search performance. Our audits cover: crawlability analysis (which pages Google can and cannot access), indexation review (which pages are in Google's index and why others aren't), page speed and Core Web Vitals assessment using Google PageSpeed Insights, mobile usability testing, XML sitemap accuracy, robots.txt configuration, canonical tag review, structured data validity checking, broken link identification, redirect chain analysis, HTTPS security review, and duplicate content identification. The output is a prioritized list of every issue found, ranked by expected impact on your rankings, with specific implementation recommendations for each.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">What is a technical SEO audit?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">A comprehensive <strong>technical SEO audit</strong> is a systematic analysis of every technical element affecting your website's search performance. Our audits cover: crawlability analysis (which pages Google can and cannot access), indexation review (which pages are in Google's index and why others aren't), page speed and Core Web Vitals assessment using Google PageSpeed Insights, mobile usability testing, XML sitemap accuracy, robots.txt configuration, canonical tag review, structured data validity checking, broken link identification, redirect chain analysis, HTTPS security review, and duplicate content identification. The output is a prioritized list of every issue found, ranked by expected impact on your rankings, with specific implementation recommendations for each.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">How long does technical SEO take to improve rankings?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">The timeline depends on the severity and volume of issues found. Page speed improvements are immediately measurable in Google PageSpeed Insights - often the same day changes are implemented. Crawl error fixes and indexation improvements typically appear in Google Search Console within 2 to 4 weeks of Google recrawling updated pages. Broader ranking improvements that result from technical fixes typically become measurable within 4 to 8 weeks. The exact timeline depends on how frequently Google crawls your site, the severity of the issues resolved, and how competitive your target keywords are. Our team will give you realistic, data-backed timelines based on your specific website during the free audit.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">How long does technical SEO take to improve rankings?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">The timeline depends on the severity and volume of issues found. Page speed improvements are immediately measurable in Google PageSpeed Insights - often the same day changes are implemented. Crawl error fixes and indexation improvements typically appear in Google Search Console within 2 to 4 weeks of Google recrawling updated pages. Broader ranking improvements that result from technical fixes typically become measurable within 4 to 8 weeks. The exact timeline depends on how frequently Google crawls your site, the severity of the issues resolved, and how competitive your target keywords are. Our team will give you realistic, data-backed timelines based on your specific website during the free audit.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What is the difference between technical SEO and on-page SEO?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Technical SEO focuses on your website's infrastructure - how Google accesses, crawls, and processes your pages. On-page SEO focuses on what is visible on those pages - content quality, keyword optimization, meta tags, and headings. Both are essential for strong rankings and they work together: technical SEO ensures Google can access and evaluate your pages, while on-page SEO ensures those pages clearly communicate their relevance for your target keywords. Bamboost handles both disciplines in-house, ensuring your technical foundation and on-page optimization are aligned and mutually reinforcing. <a href="../services/on-page-seo-services.html" style="color:var(--g3);font-weight:600;">Explore our on-page SEO services &#8594;</a></div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">What is the difference between technical SEO and on-page SEO?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5">Technical SEO focuses on your website's infrastructure - how Google accesses, crawls, and processes your pages. On-page SEO focuses on what is visible on those pages - content quality, keyword optimization, meta tags, and headings. Both are essential for strong rankings and they work together: technical SEO ensures Google can access and evaluate your pages, while on-page SEO ensures those pages clearly communicate their relevance for your target keywords. Bamboost handles both disciplines in-house, ensuring your technical foundation and on-page optimization are aligned and mutually reinforcing. <a href="../services/on-page-seo-services.html" style="color:var(--g3);font-weight:600;">Explore our on-page SEO services &#8594;</a></div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Do you fix technical SEO issues or just report them?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">We fix them. This is one of the key differences between Bamboost and most <strong>technical SEO companies</strong> in Kerala. Many agencies deliver comprehensive technical audits and then leave implementation to your web developer - creating delays of weeks or months before any fix is live. Bamboost has an in-house web development team that implements every technical fix identified in the audit directly on your website. We fix speed issues at the code level, implement schema markup ourselves, resolve crawl architecture problems, and correct every technical error we identify - verifying each fix in Google Search Console or Google PageSpeed Insights before considering it complete.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">Do you fix technical SEO issues or just report them?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">We fix them. This is one of the key differences between Bamboost and most <strong>technical SEO companies</strong> in Kerala. Many agencies deliver comprehensive technical audits and then leave implementation to your web developer - creating delays of weeks or months before any fix is live. Bamboost has an in-house web development team that implements every technical fix identified in the audit directly on your website. We fix speed issues at the code level, implement schema markup ourselves, resolve crawl architecture problems, and correct every technical error we identify - verifying each fix in Google Search Console or Google PageSpeed Insights before considering it complete.</div>
     </div>
-
   </div>
 </section>
 
-<!-- FINAL CTA BANNER -->
-<section class="bam-cta bam-cta-v2 text-center">
+<!-- FINAL CTA -->
+<section class="bam-cta bam-cta-v2 text-center" id="final-cta">
   <div class="container">
     <div class="cta-card">
       <h2>Ready to Fix Your Website's <em style="color:var(--g5);font-style:italic;">Foundation</em>?</h2>
       <p>Every day your website has unresolved technical issues, competitors rank higher than you deserve. Let's fix the foundation and unlock your full ranking potential.</p>
       <div class="d-flex justify-content-center flex-wrap gap-3">
-        <a href="../contact.html" class="btn bam-btn-green px-5 py-3">Get Free Technical SEO Audit &#8594;</a>
+        <a href="../contact.html" class="btn bam-btn-ghost px-5 py-3">Get Free Technical SEO Audit</a>
+        <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20SEO%20audit" class="btn bam-btn-outline px-5 py-3" target="_blank" rel="noopener" data-link-location="technical_final_cta"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp us</a>
       </div>
     </div>
   </div>
 </section>
 
+</main>
+
+<!-- MOBILE STICKY CTA -->
+<div class="gads-sticky-cta seo-sticky-cta" id="seoStickyCta">
+  <a href="tel:+919090209054" class="btn bam-btn-outline" data-link-location="sticky_mobile"><i class="bi bi-telephone" aria-hidden="true"></i> Call</a>
+  <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20SEO%20audit" class="btn bam-btn-outline" target="_blank" rel="noopener" data-link-location="sticky_mobile"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+  <a href="../contact.html" class="btn bam-btn-green">Free audit</a>
+</div>
+
+<!-- FOOTER -->
 <footer class="bam-footer pt-5 pb-3">
   <div class="container">
     <div class="row g-4 mb-4">
       <div class="col-lg-4 col-md-6">
-        <a class="bam-logo footer-logo d-inline-block mb-3" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784"></a>
+        <a class="bam-logo footer-logo d-inline-block mb-3" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784" loading="lazy"></a>
         <p class="footer-desc">Bamboost LLP: SEO first, with web development and Google Ads, from Kozhikode. We build deep digital roots that drive steady, lasting growth, just like bamboo.</p>
         <div class="d-flex gap-2 mt-3">
          <a href="https://www.facebook.com/profile.php?id=61574353935492" class="social-btn" aria-label="Facebook">f</a>
@@ -840,10 +796,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h6 class="footer-heading">Services</h6>
         <ul class="footer-links">
           <li><a href="../best-seo-company-in-kerala.html">SEO</a></li>
-          <li><a href="../services/local-seo-services.html">Local SEO</a></li>
-          <li><a href="../services/on-page-seo-services.html">On-Page SEO</a></li>
-          <li><a href="../services/off-page-seo-services.html">Off-Page SEO</a></li>
-          <li><a href="../services/technical-seo-services.html">Technical SEO</a></li>
+          <li><a href="local-seo-services.html">Local SEO</a></li>
+          <li><a href="on-page-seo-services.html">On-Page SEO</a></li>
+          <li><a href="off-page-seo-services.html">Off-Page SEO</a></li>
+          <li><a href="technical-seo-services.html">Technical SEO</a></li>
           <li><a href="../best-web-development-company-in-kerala.html">Web Development</a></li>
           <li><a href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
         </ul>
@@ -851,16 +807,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Industries</h6>
         <ul class="footer-links">
-          <li><a href="../services/seo-for-educational-institutes.html">Education</a></li>
-          <li><a href="../services/ecommerce-seo-services.html">Ecommerce</a></li>
-          <li><a href="../services/seo-for-real-estate.html">Real Estate</a></li>
-          <li><a href="../services/seo-for-hotels.html">Hotel</a></li>
+          <li><a href="seo-for-educational-institutes.html">Education</a></li>
+          <li><a href="seo-for-hotels.html">Hotel</a></li>
+          <li><a href="ecommerce-seo-services.html">Ecommerce</a></li>
+          <li><a href="seo-for-real-estate.html">Real Estate</a></li>
         </ul>
       </div>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Company</h6>
         <ul class="footer-links">
-           <li><a href="../about.html">About Us</a></li>
+          <li><a href="../about.html">About Us</a></li>
           <li><a href="../case-studies.html">Case Studies</a></li>
           <li><a href="../blog.html">Blog</a></li>
           <li><a href="../frequently-asked-questions.html">FAQ's</a></li>
@@ -883,7 +839,47 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 </footer>
+
 <script src="../assets/js/bootstrap.bundle.min.js"></script>
 <script src="../assets/js/main.js"></script>
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+
+  // Conversion-intent tracking (GTM Custom Event triggers)
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('a');
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var location = el.getAttribute('data-link-location') || '';
+    if (href.indexOf('tel:') === 0) {
+      window.dataLayer.push({ event: 'click_call', link_location: location });
+    } else if (href.indexOf('https://wa.me/') === 0) {
+      window.dataLayer.push({ event: 'click_whatsapp', link_location: location });
+    }
+  });
+
+  // Keep aria-expanded in sync with the shared FAQ accordion in main.js
+  document.querySelectorAll('.bam-faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      document.querySelectorAll('.bam-faq-item').forEach(function (item) {
+        var btn = item.querySelector('.bam-faq-q');
+        if (btn) btn.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+      });
+    });
+  });
+
+  // Mobile sticky CTA: show after the hero, hide while the final CTA is on screen
+  var sticky = document.getElementById('seoStickyCta');
+  var heroCtas = document.getElementById('heroCtas');
+  var finalCta = document.getElementById('final-cta');
+  if (sticky && heroCtas && finalCta && 'IntersectionObserver' in window) {
+    var heroVisible = true, ctaVisible = false;
+    var update = function () { sticky.classList.toggle('show', !heroVisible && !ctaVisible); };
+    new IntersectionObserver(function (en) { heroVisible = en[0].isIntersecting; update(); }).observe(heroCtas);
+    new IntersectionObserver(function (en) { ctaVisible = en[0].isIntersecting; update(); }).observe(finalCta);
+  }
+})();
+</script>
 </body>
 </html>

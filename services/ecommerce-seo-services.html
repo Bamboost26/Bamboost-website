@@ -153,17 +153,25 @@ src="https://www.facebook.com/tr?id=3891606284476113&ev=PageView&noscript=1"
 <link href="../assets/css/bootstrapv5.3.3.min.css" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 <link rel="stylesheet" href="../assets/css/style.min.css">
+
+<style>
+/* Extends the shared .seo-page design (style.min.css) */
+.svc-subhead{font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin:0 0 .6rem}
+.svc-subhead.mt{margin-top:1.4rem}
+.svc-quote{font-family:var(--serif);font-size:1.05rem;font-style:italic;color:var(--g1);line-height:1.6;margin:0}
+@media(min-width:992px){.seo-sticky-cta{display:none!important}}
+</style>
 </head>
-<body>
+
+<body class="seo-page">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T7ZBWLQ5"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
- 
 <!-- NAVIGATION -->
 <nav class="navbar navbar-expand-lg fixed-top bam-nav">
   <div class="container">
-    <a class="navbar-brand bam-logo" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></a>
+    <a class="navbar-brand bam-logo" href="/"><picture><source srcset="../assets/images/bamboost-logo-bg-rm.webp" type="image/webp"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></picture></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -172,14 +180,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle active" role="button" data-bs-toggle="dropdown">Services</a>
+          <a class="nav-link dropdown-toggle active" href="../services.html" role="button" data-bs-toggle="dropdown">Services</a>
           <ul class="dropdown-menu bam-dropdown">
-            <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO) </a></li>
+            <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO)</a></li>
+            <li><a class="dropdown-item" href="technical-seo-services.html">Technical SEO</a></li>
+            <li><a class="dropdown-item" href="on-page-seo-services.html">On-Page SEO</a></li>
+            <li><a class="dropdown-item" href="off-page-seo-services.html">Off-Page SEO</a></li>
+            <li><a class="dropdown-item" href="local-seo-services.html">Local SEO</a></li>
             <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="../services/seo-for-educational-institutes.html">Education SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-hotels.html">Hotel SEO</a></li>
-            <li><a class="dropdown-item active" href="../services/ecommerce-seo-services.html">Ecommerce SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-real-estate.html">Real Estate SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-educational-institutes.html">Education SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-hotels.html">Hotel SEO</a></li>
+            <li><a class="dropdown-item active" href="ecommerce-seo-services.html">Ecommerce SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-real-estate.html">Real Estate SEO</a></li>
             <li><hr class="dropdown-divider"></li>
             <li><a class="dropdown-item" href="../best-web-development-company-in-kerala.html">Web Development</a></li>
             <li><a class="dropdown-item" href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
@@ -196,82 +208,198 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </nav>
 
-<!-- SECTION 1 — HERO-->
-<section class="bam-hero bam-hero-v2">
+<main>
+
+<!-- SECTION 1 — HERO -->
+<section class="bam-hero bam-hero-v2 seo-hero" id="top">
   <div class="container position-relative">
-    <div class="bam-hero-content">
-      <div class="hero-v2-breadcrumb"><a href="https://bamboost.in/">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>Ecommerce SEO Services</span></div>
-      <span class="hero-v2-badge"><span class="hero-v2-badge-dot"></span>Ecommerce SEO Specialists - Kerala</span>
-      <h1><em>Ecommerce SEO Services</em> - Increase Organic Traffic, Product Rankings &amp; Online Sales</h1>
-      <p class="lead">We rank your product and category pages for high-intent buyer keywords, growing organic traffic and revenue without increasing your ad spend.</p>
-      <div class="hero-v2-cta-row">
-        <a href="../contact.html" class="btn bam-btn-green px-5 py-3">Get Your Store Audited Free <i class="bi bi-arrow-right"></i></a>
-        <a href="../contact.html" class="btn bam-btn-outline px-5 py-3">Book Free Strategy Call</a>
+    <div class="seo-hero-grid">
+      <div class="seo-hero-content">
+        <div class="hero-v2-breadcrumb"><a href="https://bamboost.in/">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>Ecommerce SEO Services</span></div>
+        <h1>Ecommerce SEO Services to Increase Organic Traffic, Product Rankings &amp; Online Sales</h1>
+        <p class="lead">We rank your product and category pages for high-intent buyer keywords, growing organic traffic and revenue without increasing your ad spend.</p>
+        <div class="seo-hero-ctas" id="heroCtas">
+          <a href="../contact.html" class="btn bam-btn-primary seo-hero-btn">Get Your Store Audited Free <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20ecommerce%20SEO%20audit" class="seo-hero-link" target="_blank" rel="noopener" data-link-location="ecom_hero"><span class="seo-hero-link-icon" aria-hidden="true"><i class="bi bi-whatsapp"></i></span>WhatsApp us</a>
+        </div>
       </div>
-      <div class="hero-v2-chip-row">
-        <span class="hero-v2-chip"><i class="bi bi-box-seam"></i>Product Page SEO</span>
-        <span class="hero-v2-chip"><i class="bi bi-grid"></i>Category Optimization</span>
-        <span class="hero-v2-chip"><i class="bi bi-shop"></i>Shopify &amp; WooCommerce</span>
-        <span class="hero-v2-chip"><i class="bi bi-gear"></i>Technical Ecommerce SEO</span>
+      <div class="seo-hero-media">
+        <img src="../assets/images/blog-images/shopify-vs-woocommerce-business-comparison-2026.jpeg" alt="Shopify and WooCommerce online store mockups compared side by side with their key features" width="1500" height="844" fetchpriority="high" decoding="async">
+      </div>
+      <ul class="seo-hero-benefits" aria-label="What ecommerce SEO does for your store">
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-box-seam"></i></span><span class="seo-hero-benefit-label">Product Page SEO</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-grid"></i></span><span class="seo-hero-benefit-label">Category Optimization</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-shop"></i></span><span class="seo-hero-benefit-label">Shopify &amp; WooCommerce</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2 — PROBLEMS -->
+<section class="bam-section seo-problems" aria-labelledby="ecom-problems-title">
+  <div class="container position-relative">
+    <div class="text-center seo-problems-head reveal">
+      <h2 class="section-title seo-problems-title" id="ecom-problems-title">Why Most Online Stores Struggle to Rank &amp; Grow Organic Sales</h2>
+      <p class="txt-body mx-auto seo-problems-intro">Online stores have hundreds or thousands of pages that need to work together. Without a structured strategy, the kind built into <a href="../best-seo-company-in-kerala.html" class="seo-inline-link">Bamboost's SEO services in Kerala</a>, even well-designed stores stay invisible on Google. These are the most common barriers:</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-search"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Fierce competition for product keywords.</h3>
+            <p class="seo-pcard-text">Ranking for "buy [product] online" needs a sustained, technical SEO strategy most stores don't have.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-file-earmark-text"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Thin, duplicate product descriptions.</h3>
+            <p class="seo-pcard-text">Copy-pasted manufacturer text is ignored by Google, so product pages rank nowhere.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-lightning-charge"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Slow site speed.</h3>
+            <p class="seo-pcard-text">Heavy images, slow servers and poor Core Web Vitals cost you both rankings and conversions.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-grid"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Category pages with no SEO value.</h3>
+            <p class="seo-pcard-text">Just product listings, with no content, targeting or internal links, missing your biggest traffic opportunity.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-link-45deg"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">No backlinks or authority.</h3>
+            <p class="seo-pcard-text">Even well-optimized pages can't compete with established retailers without quality links.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-robot"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Invisible in AI shopping answers.</h3>
+            <p class="seo-pcard-text">Shoppers ask ChatGPT and Gemini for product recommendations. Without GEO, your products aren't mentioned.</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SECTION 2 — ECOMMERCE CHALLENGES (PAIN POINTS) -->
+<!-- SECTION 3 — WHY SEO MATTERS -->
+<section class="bam-section bg-cream2">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <h2 class="section-title">Why Ecommerce SEO Is the Smartest Investment for Your Store</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Paid ads stop delivering the moment your budget runs out. SEO builds lasting organic visibility that grows your store's revenue month after month.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-search" aria-hidden="true"></i></span>
+          <h3>Buyers search before they buy</h3>
+          <p>Over 80% of purchase decisions start with a Google search. Ecommerce SEO puts your products in front of customers at the moment they're ready to buy.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-cash-stack" aria-hidden="true"></i></span>
+          <h3>Less dependence on ads</h3>
+          <p>Organic traffic costs far less per acquisition than Google Ads or Meta campaigns. As rankings compound, your cost per sale keeps falling.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></span>
+          <h3>Consistent long-term revenue</h3>
+          <p>SEO rankings keep generating sales 24/7 without ongoing ad spend, and organic traffic grows every month.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-trophy-fill" aria-hidden="true"></i></span>
+          <h3>Brand credibility and trust</h3>
+          <p>Shoppers trust top-ranked stores more than ads, which lifts both click-through and conversion rates.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-cart-fill" aria-hidden="true"></i></span>
+          <h3>More product discovery</h3>
+          <p>Visibility across product, category, brand and comparison searches gives new customers more ways to find you.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-robot" aria-hidden="true"></i></span>
+          <h3>AI and future search channels</h3>
+          <p>GEO helps your products appear in ChatGPT, Gemini and Google AI Overviews shopping recommendations.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 4 — WHAT IS ECOMMERCE SEO -->
 <section class="bam-section bg-white-custom">
   <div class="container">
     <div class="row g-5 align-items-start">
-      <div class="col-lg-4 reveal">
-        <span class="section-label">The Challenge</span>
-        <h2 class="section-title">Why Most Online Stores Struggle to Rank &amp; Grow Organic Sales</h2>
+      <div class="col-lg-6 reveal">
+        <h2 class="section-title">What Are Ecommerce SEO Services and How Do They Grow Your Store?</h2>
         <div class="section-divider"></div>
-        <p class="txt-body">Ecommerce SEO is one of the most technically demanding areas of digital marketing. Most online stores have hundreds or thousands of pages that need to work together to drive organic traffic. Without a structured strategy - the kind built into <a href="../best-seo-company-in-kerala.html">Bamboost's SEO services in Kerala</a> - even well-designed stores remain invisible on Google.</p>
-        <p class="txt-body mt-3">These are the most common barriers holding back ecommerce stores from organic growth in Kerala and across India:</p>
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2 mt-4">Get Your Store Audited Free &#8594;</a>
+        <h3 class="svc-subhead">Understanding Ecommerce SEO</h3>
+        <p class="txt-body">Ecommerce SEO services are specialized strategies for online stores, focused on ranking large numbers of product and category pages. Unlike general SEO, it deals with product page optimization, category structure, duplicate content from variants and a strong technical foundation.</p>
+        <p class="txt-body">The goal is to rank products, categories and brand pages on the first page of Google for high-intent keywords. Organic search brings ready-to-buy visitors, making it one of the highest-ROI channels for ecommerce over time.</p>
+        <h3 class="svc-subhead mt">Our Ecommerce SEO Strategy</h3>
+        <p class="txt-body">We combine technical SEO, product content and authority building into one campaign. We prioritize best-selling categories, high-margin products and high-intent keywords first, for faster gains in traffic and sales on a foundation that keeps growing.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="../contact.html" class="btn bam-btn-primary px-4 py-2">Start Growing My Store &#8594;</a>
+          <a href="../services.html" class="btn bam-btn-outline px-4 py-2">See All Services</a>
+        </div>
       </div>
-      <div class="col-lg-8">
+      <div class="col-lg-6">
+        <div class="box-green-soft seo-ai-item mb-3 reveal">
+          <p class="svc-quote">"Organic traffic from ecommerce SEO compounds over time. Every ranking you earn today pays dividends every month for years."</p>
+        </div>
         <div class="row g-3">
           <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-search"></i> Problem 1</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Fierce Competition for Product Keywords</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Ranking for high-intent buyer keywords like "buy [product] online" requires a sustained, technical SEO strategy that most stores simply don't have.</p>
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Keyword strategy</p>
+              <p>Buyer-intent product, category and brand keywords with the highest conversion potential.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-file-earmark-text"></i> Problem 2</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Thin, Duplicate Product Descriptions</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Copy-pasted manufacturer descriptions and duplicate product content are ignored by Google, leaving your product pages ranked nowhere.</p>
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Product page SEO</p>
+              <p>Descriptions, schema markup, internal linking and conversion-focused copy for every key product.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-lightning-charge"></i> Problem 3</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Slow Site Speed &amp; Poor Core Web Vitals</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Ecommerce sites with heavy images, slow servers, and unoptimized code are penalized in rankings. Every second of delay costs you both rankings and conversions.</p>
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Technical SEO</p>
+              <p>Site speed, Core Web Vitals, structured data, duplicate content and crawl architecture fixes.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-grid"></i> Problem 4</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Category Pages With No SEO Value</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Most category pages contain only product listings with no content, no targeting, and no internal linking structure — missing the highest-traffic SEO opportunity in your store.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-link-45deg"></i> Problem 5</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">No Backlinks or Domain Authority</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Without quality ecommerce link building, even perfectly optimized product pages can't compete against established retailers with years of domain authority behind them.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-robot"></i> Problem 6</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Invisible in AI Shopping Recommendations</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Shoppers are increasingly asking ChatGPT and Gemini for product recommendations. Without GEO optimization, your products are completely absent from these conversations.</p>
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Link building</p>
+              <p>Product PR, niche directories, review platforms and high-authority content partnerships.</p>
             </div>
           </div>
         </div>
@@ -280,451 +408,297 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 3 — WHY SEO MATTERS FOR ECOMMERCE  -->
-<section class="bam-section bg-dark-green">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">Why It Matters</span>
-      <h2 class="section-title light">Why <em>Ecommerce SEO</em> Is the Smartest Investment for Your Store</h2>
-      <p style="color:rgba(255,255,255,0.6);font-size:0.93rem;max-width:560px;margin:0.5rem auto 0;">Paid ads stop delivering traffic the moment your budget runs out. SEO builds permanent, compound organic visibility that grows your store's revenue month after month.</p>
-    </div>
-    <div class="row g-3">
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="why-point">
-          <span class="wi"><i class="bi bi-search"></i></span>
-          <h5>Buyers Search Before They Buy</h5>
-          <p>Over 80% of purchase decisions start with a Google search. Ecommerce SEO ensures your products appear at exactly the moment customers are ready to buy, capturing high-intent organic traffic that converts.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="why-point">
-          <span class="wi"><i class="bi bi-cash-stack"></i></span>
-          <h5>Dramatically Reduces Ad Dependency</h5>
-          <p>Organic traffic from ecommerce SEO delivers a significantly lower cost-per-acquisition than Google Ads or Meta campaigns. As rankings compound, your cost per sale continues to fall while revenue grows.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="why-point">
-          <span class="wi"><i class="bi bi-graph-up-arrow"></i></span>
-          <h5>Delivers Consistent Long-Term Revenue</h5>
-          <p>Unlike paid advertising, SEO rankings continue generating sales 24/7 without ongoing spend. A well-optimized store builds compounding organic traffic that grows every month.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="why-point">
-          <span class="wi"><i class="bi bi-trophy-fill"></i></span>
-          <h5>Builds Brand Credibility &amp; Trust</h5>
-          <p>Online shoppers trust top-ranked stores more than paid ads. Consistently ranking on page one for product searches signals authority and quality, improving both click-through rates and conversion rates.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="why-point">
-          <span class="wi"><i class="bi bi-cart-fill"></i></span>
-          <h5>Maximizes Product Discovery</h5>
-          <p>Ecommerce SEO increases your store's visibility across product searches, category searches, brand searches, and comparison queries, maximizing the surface area through which new customers find your store.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="why-point">
-          <span class="wi"><i class="bi bi-robot"></i></span>
-          <h5>Captures AI &amp; Future Search Channels</h5>
-          <p>Through GEO optimization, your products appear in AI-generated shopping recommendations from ChatGPT, Gemini, and Google AI Overviews, capturing a fast-growing new channel that most competitors are completely ignoring.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- MICRO CTA 1 -->
-<div class="micro-cta">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <div>
-          <p class="mc-headline">Find Out Why Your Products Aren't Ranking on Google</p>
-          <p class="mc-sub">Get a free ecommerce SEO audit — we'll identify every issue costing your store organic traffic and sales.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-green px-4 py-2">Get Free Store Audit &#8594;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 4 — WHAT IS ECOMMERCE SEO + STRATEGY  -->
+<!-- SECTION 5 — SERVICES INCLUDED -->
 <section class="bam-section bg-cream2">
   <div class="container">
-    <div class="row g-5 align-items-start">
-      <div class="col-lg-6 reveal">
-        <span class="section-label">What It Is</span>
-        <h2 class="section-title">What Are <em>Ecommerce SEO Services</em> and How Do They Grow Your Store?</h2>
-        <div class="section-divider"></div>
-        <h3 style="font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin-bottom:0.6rem;">Understanding Ecommerce SEO</h3>
-        <p class="txt-body">Ecommerce SEO services are specialized strategies for online stores, focusing on ranking large numbers of product and category pages. Unlike general SEO, it addresses challenges like product page optimization, category structure, duplicate content from variants, and building a strong technical SEO foundation.</p>
-        <p class="txt-body mt-3">The goal of SEO for ecommerce websites is to rank products, categories, and brand pages on the first page of Google for high-intent keywords. Organic search traffic brings ready-to-buy users, making it one of the highest-ROI marketing channels for ecommerce businesses over time.</p>
-        <h3 style="font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin:1.4rem 0 0.6rem;">Our Ecommerce SEO Strategy</h3>
-        <p class="txt-body">Our approach to SEO for ecommerce websites combines technical excellence, product content strategy, and authority building into a unified campaign, optimizing everything from individual product pages to overall site architecture to improve rankings and conversions. We prioritize high-impact opportunities such as best-selling categories, high-margin products, and high-intent keywords, ensuring faster gains in traffic and sales while building a strong SEO foundation that delivers long-term growth on platforms.</p>
-        <div class="d-flex flex-wrap gap-3 mt-4">
-          <a href="../contact.html" class="btn bam-btn-primary px-5 py-3">Start Growing My Store &#8594;</a>
-          <a href="../services.html" class="btn bam-btn-outline px-5 py-3">See All Services</a>
+    <div class="text-center mb-5 reveal">
+      <h2 class="section-title">Complete Ecommerce SEO Services for Every Layer of Your Store</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Every campaign includes the full set of <strong>ecommerce SEO services</strong> your store needs to rank, attract targeted traffic and convert visitors into buyers. No services sold separately.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-key-fill" aria-hidden="true"></i></span>
+          <h3>Ecommerce keyword research</h3>
+          <p>Product, category, brand and long-tail purchase keywords, mapped to your site architecture for maximum coverage.</p>
+          <a href="../blogs/keyword-research-tools.html" class="card-link">keyword research tools →</a>
         </div>
       </div>
-      <div class="col-lg-6 reveal">
-        <div class="what-box mb-3">
-          <blockquote>"Organic traffic from ecommerce SEO compounds over time. Every ranking you earn today pays dividends every month for years."</blockquote>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-file-earmark-text" aria-hidden="true"></i></span>
+          <h3>Product page SEO</h3>
+          <p>Our <strong>product page SEO</strong> covers title tags, unique descriptions, image alt text, internal links, product schema, reviews and CRO.</p>
+          <a href="on-page-seo-services.html" class="card-link">on-page SEO services →</a>
         </div>
-        <div class="row g-3 mt-3">
-          <div class="col-6">
-            <div class="box-green-soft">
-              <h5 style="font-size:0.85rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;"><i class="bi bi-key" style="color:var(--g3);margin-right:0.35rem;"></i>Keyword Strategy</h5>
-              <p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">Ecommerce keyword research targeting buyer-intent product, category, and brand queries with the highest conversion potential.</p>
-            </div>
-          </div>
-          <div class="col-6">
-            <div class="box-green-soft">
-              <h5 style="font-size:0.85rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;"><i class="bi bi-file-earmark-text" style="color:var(--g3);margin-right:0.35rem;"></i>Product Page SEO</h5>
-              <p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">Complete product description optimization, schema markup, internal linking, and conversion-focused copywriting for every key product.</p>
-            </div>
-          </div>
-          <div class="col-6">
-            <div class="box-green-soft">
-              <h5 style="font-size:0.85rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;"><i class="bi bi-gear" style="color:var(--g3);margin-right:0.35rem;"></i>Technical SEO</h5>
-              <p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">Ecommerce site speed optimization, Core Web Vitals, structured data, duplicate content resolution, and crawl architecture fixes.</p>
-            </div>
-          </div>
-          <div class="col-6">
-            <div class="box-green-soft">
-              <h5 style="font-size:0.85rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;"><i class="bi bi-link-45deg" style="color:var(--g3);margin-right:0.35rem;"></i>Link Building</h5>
-              <p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">Ecommerce link building through product PR, niche directories, review platforms, and high-authority content partnerships.</p>
-            </div>
-          </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-bar-chart-line-fill" aria-hidden="true"></i></span>
+          <h3>Category page optimization</h3>
+          <p>Headings, meta tags, category descriptions, filters and internal links that rank category pages for your highest-volume keywords.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-gear-fill" aria-hidden="true"></i></span>
+          <h3>Technical SEO for ecommerce</h3>
+          <p><strong>Ecommerce site speed optimization</strong>, Core Web Vitals, mobile performance, URL structure, canonicals and product schema.</p>
+          <a href="technical-seo-services.html" class="card-link">technical SEO services →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-pencil-square" aria-hidden="true"></i></span>
+          <h3>Ecommerce content marketing</h3>
+          <p>Buying guides, product comparisons and how-to articles that rank for informational searches and lead buyers to your products.</p>
+          <a href="../blog.html" class="card-link">our blog →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-link-45deg" aria-hidden="true"></i></span>
+          <h3>Ecommerce link building</h3>
+          <p>Product PR, review platforms, industry directories, influencer partnerships and guest content that build domain authority.</p>
+          <a href="off-page-seo-services.html" class="card-link">off-page SEO services →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span>
+          <h3>Local SEO for ecommerce</h3>
+          <p>For stores with a physical presence or regional delivery: Google Business Profile, location pages and "near me" product searches.</p>
+          <a href="local-seo-services.html" class="card-link">local SEO services →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-robot" aria-hidden="true"></i></span>
+          <h3>GEO: AI shopping optimization</h3>
+          <p>Product content and structured data for ChatGPT recommendations, Gemini shopping guides, Google AI Overviews and Perplexity.</p>
+          <a href="../blogs/what-is-generative-engine-optimization.html" class="card-link">what is GEO? →</a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SECTION 5 — ECOMMERCE SEO SERVICES INCLUDED  -->
+<!-- SECTION 6 — PLATFORMS -->
 <section class="bam-section bg-white-custom">
   <div class="container">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">What's Included</span>
-      <h2 class="section-title">Complete <em>Ecommerce SEO Services</em> for Every Layer of Your Online Store</h2>
-      <p class="text-muted mx-auto" style="max-width:640px;font-size:0.95rem;">Every campaign includes the full stack of <strong>ecommerce SEO services</strong> your store needs to rank higher, attract more targeted organic traffic, and convert visitors into buyers - no services sold separately.</p>
+      <h2 class="section-title">Ecommerce SEO for Every Major Platform</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Our <strong>ecommerce SEO experts</strong> work across every major platform. Shopify, WooCommerce, Magento or a custom-built store, we know how to optimize it.</p>
     </div>
-    <div class="row g-4">
+    <div class="row g-4 justify-content-center">
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-key-fill"></i></span>
-          <h3>Ecommerce Keyword Research</h3>
-          <p>We identify every high-intent buyer keyword your store should rank for - product-specific queries, category keywords, brand searches, and long-tail purchase-intent terms - then map them to your site architecture for maximum coverage and impact.</p>
-          <a href="../blog.html" class="card-link">Learn More &#8594;</a>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-file-earmark-text"></i></span>
-          <h3>Product Page SEO &amp; Optimization</h3>
-          <p>Our <strong>product page SEO</strong> covers title tag optimization, unique product description optimization, image alt text, internal linking, product schema markup, review integration, and CRO improvements - turning each product page into a ranking and converting asset.</p>
-          <a href="../services/on-page-seo-services.html" class="card-link">Explore On-Page SEO &#8594;</a>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-bar-chart-line-fill"></i></span>
-          <h3>Category Page Optimization</h3>
-          <p>Category pages are the highest-traffic SEO opportunity in any ecommerce store. We optimize headings, meta tags, category descriptions, filter structures, internal linking, and content to rank category pages for your most competitive, highest-volume product keywords.</p>
-          <a href="../services/on-page-seo-services.html" class="card-link">Learn More &#8594;</a>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-gear-fill"></i></span>
-          <h3>Technical SEO for Ecommerce</h3>
-          <p>Our <strong>technical SEO for ecommerce</strong> fixes every barrier preventing Google from crawling, indexing, and ranking your store - including <strong>ecommerce site speed optimization</strong>, Core Web Vitals, mobile performance, URL structure, duplicate content, canonicalization, and product schema implementation.</p>
-          <a href="../services/technical-seo-services.html" class="card-link">Explore Technical SEO &#8594;</a>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-pencil-square"></i></span>
-          <h3>Ecommerce Content Marketing</h3>
-          <p>Our <strong>ecommerce content marketing</strong> strategy creates high-value SEO content - buying guides, product comparisons, how-to articles, and category blog posts - that ranks for informational keywords, builds topical authority in your niche, and feeds potential buyers directly into your product pages.</p>
-          <a href="../blog.html" class="card-link">See Our Blog &#8594;</a>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-link-45deg"></i></span>
-          <h3>Ecommerce Link Building</h3>
-          <p>We build high-authority backlinks through product PR campaigns, niche review platforms, industry directories, influencer partnerships, and guest content - building the domain authority that lets your store compete against larger, more established retailers.</p>
-          <a href="../services/off-page-seo-services.html" class="card-link">Explore Off-Page SEO &#8594;</a>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-geo-alt-fill"></i></span>
-          <h3>Local SEO for Ecommerce</h3>
-          <p>For stores with physical presence or regional delivery, we optimize for local product searches, Google Business Profile, location-specific landing pages, and "near me" product queries to capture high-converting local buyers searching for products in your delivery area.</p>
-          <a href="../services/local-seo-services.html" class="card-link">Explore Local SEO &#8594;</a>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-robot"></i></span>
-          <h3>GEO - AI Shopping Optimization</h3>
-          <p>We optimize your product content and structured data to appear inside ChatGPT product recommendations, Gemini AI shopping guides, Google AI Overviews, and Perplexity buying advice - capturing the fast-growing AI shopping channel before your competitors discover it.</p>
-          <a href="../blog.html" class="card-link">Learn About GEO &#8594;</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 6 — ECOMMERCE SEO PROCESS  -->
-<section class="bam-section bg-cream2">
-  <div class="container">
-    <div class="row g-5 align-items-start">
-      <div class="col-lg-4 reveal">
-        <span class="section-label">Our Process</span>
-        <h2 class="section-title">Our <em>Ecommerce SEO</em> Process - 7 Steps to Organic Growth</h2>
-        <div class="section-divider"></div>
-        <p class="txt-body">Our ecommerce SEO methodology is structured, data-driven, and completely transparent. We follow a proven seven-step process that addresses every layer of your store's search performance - from initial diagnosis to ongoing optimization.</p>
-        <p class="txt-body mt-3">Every stage is documented and reported monthly so you always understand exactly what is being done, what results it is producing, and what comes next. No black boxes. No vague promises. Just a clear growth roadmap built around your store's goals.</p>
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2 mt-3">Start My SEO Growth &#8594;</a>
-      </div>
-      <div class="col-lg-8">
-        <div class="process-step reveal">
-          <div class="step-num-box">01</div>
-          <div>
-            <h5>Ecommerce Website SEO Audit</h5>
-            <p>A comprehensive technical and content audit of your entire store - analysing site architecture, page speed, Core Web Vitals, existing keyword rankings, product page quality, category page health, backlink profile, and competitor positioning. This gives us the complete picture of where you stand and where the biggest opportunities lie.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">02</div>
-          <div>
-            <h5>Ecommerce Keyword Research &amp; Mapping</h5>
-            <p>We research every product keyword, category keyword, brand keyword, and long-tail buying query relevant to your store. We then map these to your site architecture, identifying which pages need to be created, optimized, or consolidated to maximize your organic traffic coverage.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">03</div>
-          <div>
-            <h5>Competitor Analysis</h5>
-            <p>We analyse the top-ranking ecommerce competitors in your niche - examining their content strategies, backlink profiles, technical setups, and keyword targets. This reveals exactly what it takes to outrank them and informs every optimization decision we make for your store.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">04</div>
-          <div>
-            <h5>Product &amp; Category Page Optimization</h5>
-            <p>We optimize your highest-priority product and category pages first - rewriting product descriptions, optimizing meta tags, fixing heading structures, implementing product schema markup, improving internal linking, and enhancing product page conversion signals to rank higher and convert more visitors.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">05</div>
-          <div>
-            <h5>Technical SEO Improvements</h5>
-            <p>We resolve all technical issues uncovered in the audit - improving page load speed, fixing duplicate product content and canonicalization issues, implementing structured data, improving mobile performance, cleaning up crawl errors, and building an internal linking architecture that distributes authority efficiently across your store.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">06</div>
-          <div>
-            <h5>Content Creation &amp; Link Building</h5>
-            <p>We publish targeted ecommerce content including buying guides, product comparison articles, and category-level SEO blogs that rank for informational keywords and drive potential buyers into your product pages. Simultaneously, we build authority through ethical white-hat ecommerce link building from relevant, high-authority sources.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">07</div>
-          <div>
-            <h5>Monthly Performance Tracking &amp; Reporting</h5>
-            <p>Every month you receive a comprehensive performance report covering keyword ranking changes across all tracked product and category terms, organic traffic growth, revenue attribution from organic search, and the priorities for the following month - so you always have complete visibility into the value being delivered.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!--SECTION 7 — CASE STUDIES POINTER -->
-<section class="bam-section bg-dark-green">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">Real Results</span>
-      <h2 class="section-title light">See What Our <em>Ecommerce SEO Services</em> Deliver</h2>
-      <p style="color:rgba(255,255,255,0.6);font-size:0.93rem;max-width:560px;margin:0 auto;">Every ecommerce SEO engagement is tracked against product rankings, organic traffic, and revenue, and reported to you monthly. Browse our case studies to see this in action.</p>
-    </div>
-    <div class="text-center">
-      <a href="../case-studies.html" class="btn bam-btn-green px-5 py-3">View Case Studies &#8594;</a>
-    </div>
-  </div>
-</section>
-
-<!-- MICRO CTA 2 -->
-<div class="micro-cta mc-cream">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <div>
-          <p class="mc-headline">Want Results Like These for Your Ecommerce Store?</p>
-          <p class="mc-sub">Talk to our ecommerce SEO experts today - get a custom strategy built around your products, niche, and growth goals.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2">Get My Growth Plan &#8594;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 8 — ECOMMERCE PLATFORMS -->
-<section class="bam-section bg-white-custom">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">Platforms We Optimize</span>
-      <h2 class="section-title">Ecommerce SEO for <em>Every Major Platform</em></h2>
-      <p class="text-muted mx-auto" style="max-width:580px;font-size:0.95rem;">Our <strong>ecommerce SEO experts</strong> are experienced across every major ecommerce platform. Whether you're on Shopify, WooCommerce, Magento, or a custom-built store, we know exactly how to optimize it for maximum organic performance.</p>
-    </div>
-    <div class="row g-4">
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-cart-fill"></i></span>
+          <span class="card-icon"><i class="bi bi-bag-fill" aria-hidden="true"></i></span>
           <h3>Shopify SEO</h3>
-          <p>Shopify is the most popular ecommerce platform, but its default SEO setup leaves significant ranking opportunities on the table. We optimize Shopify product pages, collection pages, URL structures, schema markup, and site speed to maximize your Shopify store's organic performance.</p>
+          <p>Shopify's default setup leaves ranking opportunities on the table. We optimize product and collection pages, URLs, schema and site speed.</p>
+          <a href="../blogs/shopify-vs-woocommerce.html" class="card-link">Shopify vs WooCommerce →</a>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-globe"></i></span>
+          <span class="card-icon"><i class="bi bi-globe" aria-hidden="true"></i></span>
           <h3>WooCommerce SEO</h3>
-          <p>WooCommerce gives enormous flexibility, but without expert SEO configuration it creates crawl bloat, duplicate content, and speed issues. We configure WooCommerce SEO correctly, optimize every product and category page, and ensure technical health across your entire store.</p>
+          <p>Without expert configuration, WooCommerce creates crawl bloat, duplicate content and speed issues. We set it up correctly and keep it healthy.</p>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-gear-fill"></i></span>
+          <span class="card-icon"><i class="bi bi-gear-wide-connected" aria-hidden="true"></i></span>
           <h3>Magento SEO</h3>
-          <p>Magento powers some of the largest ecommerce stores in the world. We provide enterprise-level Magento SEO services including layered navigation optimization, faceted URL management, large-scale product content strategy, and comprehensive technical SEO for complex Magento architectures.</p>
+          <p>Enterprise Magento SEO: layered navigation, faceted URL management, large-scale product content and technical SEO for complex catalogues.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SECTION 9 — INDUSTRIES WE SERVE  -->
-<section class="bam-section bg-cream2">
+<!-- SECTION 7 — PROCESS -->
+<section class="bam-section bg-cream2 process-section" id="how-we-work">
   <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">Industries We Serve</span>
-      <h2 class="section-title">Ecommerce SEO for <em>Every Product Category &amp; Niche</em></h2>
-      <p class="text-muted mx-auto" style="max-width:580px;font-size:0.95rem;">Our <strong>ecommerce SEO company</strong> has experience across a wide range of product categories and online retail niches. We understand the unique keyword landscape, buyer intent, and seasonal patterns for each industry.</p>
-    </div>
-    <div class="row g-3">
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-camera-fill"></i></span>
-          <h3>Fashion &amp; Apparel</h3>
-          <p>Rank for seasonal, trend-driven, and evergreen fashion keywords. We optimize clothing, footwear, and accessories stores for collection pages, product keywords, and style-based buying queries.</p>
-        </div>
+    <div class="process-layout">
+      <div class="process-intro reveal">
+        <span class="section-label process-eyebrow">Our process</span>
+        <h2 class="section-title">Our Ecommerce SEO Process for Organic Growth</h2>
+        <div class="section-divider"></div>
+        <p class="txt-body process-lead">Structured, data-driven and transparent. Every stage is documented and reported monthly, so you always know what's being done, what it's producing and what comes next.</p>
+        <a href="../contact.html" class="btn bam-btn-primary process-cta">Start with a free audit</a>
       </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-phone-fill"></i></span>
-          <h3>Electronics &amp; Gadgets</h3>
-          <p>Electronics SEO requires targeting highly competitive comparison keywords and brand queries. We build the technical foundation and content authority that lets electronics stores compete against giant retailers.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-flower2"></i></span>
-          <h3>Beauty &amp; Skincare</h3>
-          <p>We rank D2C beauty and skincare brands for ingredient-based searches, routine queries, and product comparison keywords - building organic authority in a competitive, high-margin niche.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-house-door-fill"></i></span>
-          <h3>Furniture &amp; Home D&eacute;cor</h3>
-          <p>High-consideration furniture purchases start with Google. We optimize home décor stores for room-based, style-based, and product-specific keywords with strong local and national intent.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-droplet"></i></span>
-          <h3>Health &amp; Wellness</h3>
-          <p>Health product SEO requires careful compliance-aware content strategy. We rank health and supplement brands for high-intent buyer keywords while building genuine topical authority in competitive wellness niches.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-shop"></i></span>
-          <h3>Food, Grocery &amp; FMCG</h3>
-          <p>From organic food brands to local grocery delivery, we optimize FMCG and food ecommerce stores for product-specific, dietary preference, and local delivery keywords that drive consistent repeat purchases.</p>
-        </div>
+      <div class="process-main">
+        <ol class="process-grid">
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+              <span class="process-num" aria-hidden="true">01</span>
+            </div>
+            <p class="process-card-title">Ecommerce SEO audit.</p>
+            <p class="process-card-text">Site architecture, speed, Core Web Vitals, rankings, product and category page quality, and backlinks.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+              <span class="process-num" aria-hidden="true">02</span>
+            </div>
+            <p class="process-card-title">Keyword research and competitor analysis.</p>
+            <p class="process-card-text">Every product, category and buying query mapped to your pages, plus what top competitors do to rank.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></span>
+              <span class="process-num" aria-hidden="true">03</span>
+            </div>
+            <p class="process-card-title">Product and category pages.</p>
+            <p class="process-card-text">Descriptions, meta tags, headings, product schema and internal links on your highest-priority pages first.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg></span>
+              <span class="process-num" aria-hidden="true">04</span>
+            </div>
+            <p class="process-card-title">Technical SEO.</p>
+            <p class="process-card-text">Speed, duplicate content, canonicals, structured data, mobile performance and crawl errors fixed.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span>
+              <span class="process-num" aria-hidden="true">05</span>
+            </div>
+            <p class="process-card-title">Content and link building.</p>
+            <p class="process-card-text">Buying guides and comparison articles, plus white-hat links from relevant, high-authority sources.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5"/><path d="M12 16V7"/><path d="M17 16v-8"/></svg></span>
+              <span class="process-num" aria-hidden="true">06</span>
+            </div>
+            <p class="process-card-title">Monthly reporting.</p>
+            <p class="process-card-text">Rankings, organic traffic and revenue from organic search, with next month's priorities.</p>
+          </li>
+        </ol>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SECTION 10 — WHY CHOOSE BAMBOOST  -->
+<!-- SECTION 8 — INDUSTRIES -->
 <section class="bam-section bg-white-custom">
   <div class="container">
-    <div class="row g-5 align-items-center">
+    <div class="text-center mb-5 reveal">
+      <h2 class="section-title">Ecommerce SEO for Every Product Category &amp; Niche</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Our <strong>ecommerce SEO company</strong> works across many product categories, and we plan around each one's keywords, buyer intent and seasonal patterns.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-handbag-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Fashion and apparel</p>
+          <p>Seasonal, trend-driven and evergreen keywords for clothing, footwear and accessories stores.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-phone-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Electronics and gadgets</p>
+          <p>Competitive comparison and brand keywords, with the technical base to compete against big retailers.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-flower2" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Beauty and skincare</p>
+          <p>Ingredient, routine and product comparison searches for D2C beauty brands.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-house-door-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Furniture and home d&eacute;cor</p>
+          <p>Room-based, style-based and product searches with local and national intent.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Health and wellness</p>
+          <p>Compliance-aware content that ranks health and supplement brands for buyer keywords.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-basket-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Food, grocery and FMCG</p>
+          <p>Product, dietary preference and local delivery keywords that drive repeat purchases.</p>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5 reveal">
+      <a href="../case-studies.html" class="btn bam-btn-outline px-5 py-3">See our case studies →</a>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 9 — WHY BAMBOOST -->
+<section class="bam-section bg-cream2">
+  <div class="container">
+    <div class="row g-5 align-items-start">
       <div class="col-lg-5 reveal">
-        <span class="section-label">Why Bamboost</span>
-        <h2 class="section-title">Why Choose Bamboost as Your <em>Ecommerce SEO Company</em> in Kerala?</h2>
+        <h2 class="section-title">Why Choose Bamboost as Your Ecommerce SEO Company in Kerala?</h2>
         <div class="section-divider"></div>
-        <p class="txt-body">There are many digital marketing agencies in Kerala, but Bamboost is one of the few with deep, dedicated expertise in <strong>ecommerce SEO services</strong>. We understand the technical complexity of ranking online stores, the commercial urgency of ecommerce growth, and the importance of measuring SEO success in revenue, not just rankings.</p>
-        <p class="txt-body mt-3">Every ecommerce SEO campaign we run is built around your specific product niche, your target customer's buying journey, and your revenue goals - with transparent reporting and performance-based accountability at every stage. Our <strong>ecommerce SEO experts</strong> become an extension of your team, not just a vendor sending monthly reports.</p>
-        <div class="mission-box mt-4">
-          <p>"We don't measure our success in rankings. We measure it in your revenue growth. That's the Bamboost difference."</p>
+        <p class="txt-body">Bamboost has dedicated expertise in <strong>ecommerce SEO services</strong>. We understand the technical complexity of ranking online stores and measure SEO success in revenue, not just rankings.</p>
+        <p class="txt-body">Every campaign is built around your product niche, your customer's buying journey and your revenue goals. Our <strong>ecommerce SEO experts</strong> work as an extension of your team, not a vendor sending monthly reports.</p>
+        <div class="box-green-soft seo-ai-item mt-4">
+          <p class="svc-quote">"We don't measure our success in rankings. We measure it in your revenue growth."</p>
         </div>
       </div>
       <div class="col-lg-7">
         <div class="row g-3">
           <div class="col-sm-6 reveal">
             <div class="bam-card">
-              <span class="card-icon"><i class="bi bi-cart-fill"></i></span>
-              <h3>Ecommerce-Specific Expertise</h3>
-              <p>We specialize in the unique challenges of ecommerce SEO - product catalog scale, duplicate content, faceted navigation, seasonal keyword patterns - that generalist agencies handle poorly.</p>
+              <span class="card-icon"><i class="bi bi-cart-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Ecommerce-specific expertise.</p>
+              <p>Catalogue scale, duplicate content, faceted navigation and seasonal keywords, handled properly.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
             <div class="bam-card">
-              <span class="card-icon"><i class="bi bi-bar-chart-line-fill"></i></span>
-              <h3>Data-Driven SEO Strategy</h3>
-              <p>Every keyword, every page, every link is chosen based on real data from Search Console, Analytics, Ahrefs, and SEMrush - not guesswork or generic best practices.</p>
+              <span class="card-icon"><i class="bi bi-bar-chart-line-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Data-driven strategy.</p>
+              <p>Every keyword, page and link chosen from Search Console, Analytics, Ahrefs and SEMrush data.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
             <div class="bam-card">
-              <span class="card-icon"><i class="bi bi-tree-fill"></i></span>
-              <h3>100% White-Hat SEO</h3>
-              <p>We never use black-hat tactics, spammy links, or shortcuts that risk your store's rankings. Every technique we apply follows Google's guidelines and protects your long-term search visibility.</p>
+              <span class="card-icon"><i class="bi bi-shield-check" aria-hidden="true"></i></span>
+              <p class="seo-card-title">White-hat only.</p>
+              <p>No spammy links or shortcuts that put your store's rankings at risk.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
             <div class="bam-card">
-              <span class="card-icon"><i class="bi bi-clipboard-check"></i></span>
-              <h3>Transparent Monthly Reporting</h3>
-              <p>Clear, revenue-focused monthly reports covering keyword rankings, organic traffic growth, conversion data, and ROI - with no jargon and no hiding behind vanity metrics.</p>
+              <span class="card-icon"><i class="bi bi-clipboard-data" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Transparent monthly reports.</p>
+              <p>Rankings, traffic, conversions and ROI, with no jargon and no vanity metrics.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
             <div class="bam-card">
-              <span class="card-icon"><i class="bi bi-people-fill"></i></span>
-              <h3>Dedicated Ecommerce SEO Expert</h3>
-              <p>Your store gets a single dedicated specialist who knows your products, your niche, and your competitors - not a rotating team of junior accounts managers.</p>
+              <span class="card-icon"><i class="bi bi-person-check" aria-hidden="true"></i></span>
+              <p class="seo-card-title">One dedicated specialist.</p>
+              <p>A single expert who knows your products, niche and competitors, not a rotating team.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
             <div class="bam-card">
-              <span class="card-icon"><i class="bi bi-award-fill"></i></span>
-              <h3>Performance-Based Pricing</h3>
-              <p>Our fee is tied to measurable results - traffic growth, ranking improvements, and revenue increases. You pay for outcomes, not hours. No results means no full fee.</p>
+              <span class="card-icon"><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Performance-based pricing.</p>
+              <p>Our fee is tied to traffic growth, ranking improvements and revenue increases.</p>
             </div>
           </div>
         </div>
@@ -733,88 +707,74 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- MICRO CTA 3 -->
-<div class="micro-cta">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <div>
-          <p class="mc-headline">Performance-Based Ecommerce SEO - You Pay for Results, Not Promises</p>
-          <p class="mc-sub">Our fee is tied to measurable outcomes. Ranking improvements, traffic growth, revenue increases. No results, no full fee. That's our commitment.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-gold px-4 py-2">Start My Store Growth &#8594;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 12 — ECOMMERCE SEO FAQ -->
-<section class="bam-section bg-cream2">
-  <div class="container" style="max-width:800px;">
+<!-- SECTION 10 — FAQ -->
+<section class="bam-section bg-white-custom" id="faq">
+  <div class="container gads-faq-wrap">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Common Questions</span>
-      <h2 class="section-title">Frequently Asked Questions About <em>Ecommerce SEO Services</em></h2>
+      <h2 class="section-title">Frequently Asked Questions About Ecommerce SEO Services</h2>
+      <div class="section-divider center"></div>
     </div>
 
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What are ecommerce SEO services and how do they work?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a"><strong>Ecommerce SEO services</strong> are specialized search engine optimization strategies designed for online stores. They work by improving the visibility of your product pages, category pages, and store as a whole in Google and other search engines, so that when potential buyers search for products you sell, your store appears on page one. The process covers keyword research, product page optimization, technical SEO, content strategy, and link building - all designed to increase targeted organic traffic and drive product sales without ongoing ad spend.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">What are ecommerce SEO services and how do they work?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><strong>Ecommerce SEO services</strong> are specialized search engine optimization strategies designed for online stores. They work by improving the visibility of your product pages, category pages, and store as a whole in Google and other search engines, so that when potential buyers search for products you sell, your store appears on page one. The process covers keyword research, product page optimization, technical SEO, content strategy, and link building - all designed to increase targeted organic traffic and drive product sales without ongoing ad spend.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">How long does ecommerce SEO take to show results?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Most ecommerce stores begin seeing measurable improvements in keyword rankings and organic traffic within 3 to 6 months of starting a structured SEO campaign. Technical and on-page improvements can show faster effects in 4 to 8 weeks for lower-competition product keywords. Highly competitive product categories or established niche markets naturally take longer. The exact timeline depends on your store's current SEO health, your product niche's competitiveness, and the pace of execution. From month three onward, our ecommerce SEO clients typically see consistent ranking growth and increasing organic revenue month over month.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">How long does ecommerce SEO take to show results?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">Most ecommerce stores begin seeing measurable improvements in keyword rankings and organic traffic within 3 to 6 months of starting a structured SEO campaign. Technical and on-page improvements can show faster effects in 4 to 8 weeks for lower-competition product keywords. Highly competitive product categories or established niche markets naturally take longer. The exact timeline depends on your store's current SEO health, your product niche's competitiveness, and the pace of execution. From month three onward, our ecommerce SEO clients typically see consistent ranking growth and increasing organic revenue month over month.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">How does SEO increase online store sales?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">SEO increases online store sales by ranking your product and category pages for high-intent buyer keywords - the exact search queries your customers use when they are ready to purchase. This drives targeted, purchase-ready organic traffic to your store that converts at significantly higher rates than paid advertising traffic. Unlike paid ads that stop the moment budgets do, SEO rankings continue generating sales around the clock without ongoing spend. As your store ranks for more keywords, organic revenue compounds: more products ranking means more traffic, more conversions, and lower cost-per-acquisition.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">How does SEO increase online store sales?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">SEO increases online store sales by ranking your product and category pages for high-intent buyer keywords - the exact search queries your customers use when they are ready to purchase. This drives targeted, purchase-ready organic traffic to your store that converts at significantly higher rates than paid advertising traffic. Unlike paid ads that stop the moment budgets do, SEO rankings continue generating sales around the clock without ongoing spend. As your store ranks for more keywords, organic revenue compounds: more products ranking means more traffic, more conversions, and lower cost-per-acquisition.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What makes ecommerce SEO different from regular SEO?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a"><strong>Ecommerce search engine optimization</strong> is significantly more complex than standard business website SEO. Ecommerce stores have unique challenges including hundreds or thousands of product pages that all need individual optimization, duplicate content from product variants and manufacturer descriptions, faceted navigation creating crawl issues, seasonal keyword patterns, product schema markup requirements, and the need to balance SEO with conversion rate optimization simultaneously. An <strong>ecommerce SEO company</strong> with specific ecommerce experience understands these nuances and applies strategies that are designed for retail environments, not generic websites.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">What makes ecommerce SEO different from regular SEO?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><strong>Ecommerce search engine optimization</strong> is significantly more complex than standard business website SEO. Ecommerce stores have unique challenges including hundreds or thousands of product pages that all need individual optimization, duplicate content from product variants and manufacturer descriptions, faceted navigation creating crawl issues, seasonal keyword patterns, product schema markup requirements, and the need to balance SEO with conversion rate optimization simultaneously. An <strong>ecommerce SEO company</strong> with specific ecommerce experience understands these nuances and applies strategies that are designed for retail environments, not generic websites.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Which ecommerce platforms do you provide SEO services for?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Our <strong>ecommerce SEO experts</strong> are experienced across all major ecommerce platforms including Shopify, WooCommerce, Magento, OpenCart, BigCommerce, and custom-built stores. Each platform has its own SEO strengths and weaknesses - for example, Shopify has URL structure limitations that require specific handling, while WooCommerce can create crawl bloat without proper configuration. We understand the platform-specific SEO requirements and optimize your store accordingly, regardless of the underlying technology.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">Which ecommerce platforms do you provide SEO services for?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5">Our <strong>ecommerce SEO experts</strong> are experienced across all major ecommerce platforms including Shopify, WooCommerce, Magento, OpenCart, BigCommerce, and custom-built stores. Each platform has its own SEO strengths and weaknesses - for example, Shopify has URL structure limitations that require specific handling, while WooCommerce can create crawl bloat without proper configuration. We understand the platform-specific SEO requirements and optimize your store accordingly, regardless of the underlying technology.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What is product page SEO and why does it matter?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a"><strong>Product page SEO</strong> is the optimization of individual product pages to rank for specific buyer-intent keywords on Google. It involves writing unique, keyword-targeted product descriptions, optimizing title tags and meta descriptions, implementing Product schema markup for rich search results, optimizing product images with descriptive alt text, building internal links from category and blog pages, and improving page speed and mobile performance. Product page SEO matters because your product pages are the direct entry point between a Google search and a purchase - every unoptimized product page is a missed opportunity to capture organic, high-converting traffic.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">What is product page SEO and why does it matter?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6"><strong>Product page SEO</strong> is the optimization of individual product pages to rank for specific buyer-intent keywords on Google. It involves writing unique, keyword-targeted product descriptions, optimizing title tags and meta descriptions, implementing Product schema markup for rich search results, optimizing product images with descriptive alt text, building internal links from category and blog pages, and improving page speed and mobile performance. Product page SEO matters because your product pages are the direct entry point between a Google search and a purchase - every unoptimized product page is a missed opportunity to capture organic, high-converting traffic.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Do you provide SEO for both small and large ecommerce stores?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Yes. Our <strong>ecommerce SEO services</strong> are designed to scale with your store, whether you have 50 products or 50,000. For smaller stores, we focus on the highest-impact product and category pages first to build early revenue and rankings. For larger stores, we implement systematic bulk optimization processes, crawl architecture planning, and content strategies that work at scale. The foundational approach - data-driven keyword research, technical excellence, and white-hat authority building - applies to stores of every size. We tailor the scope and prioritization to match your catalogue size and budget.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">Do you provide SEO for both small and large ecommerce stores?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7">Yes. Our <strong>ecommerce SEO services</strong> are designed to scale with your store, whether you have 50 products or 50,000. For smaller stores, we focus on the highest-impact product and category pages first to build early revenue and rankings. For larger stores, we implement systematic bulk optimization processes, crawl architecture planning, and content strategies that work at scale. The foundational approach - data-driven keyword research, technical excellence, and white-hat authority building - applies to stores of every size. We tailor the scope and prioritization to match your catalogue size and budget.</div>
     </div>
-
   </div>
 </section>
 
-<!-- FINAL CTA -->
-<section class="bam-cta bam-cta-v2 text-center">
+<!-- SECTION 11 — FINAL CTA -->
+<section class="bam-cta bam-cta-v2 text-center" id="final-cta">
   <div class="container">
     <div class="cta-card">
       <h2>Ready to Grow Your Online Store With Expert <em style="color:var(--g5);font-style:italic;">Ecommerce SEO Services</em>?</h2>
-      <p>Get a free ecommerce SEO audit. We'll analyse your store's current rankings and deliver a clear roadmap to grow product visibility, traffic, and sales.</p>
+      <p>Get a free ecommerce SEO audit. We'll analyse your store's current rankings and deliver a clear roadmap to grow product visibility, traffic and sales.</p>
       <div class="d-flex justify-content-center flex-wrap gap-3">
-        <a href="../contact.html" class="btn bam-btn-green px-5 py-3">Get Free Ecommerce SEO Audit &#8594;</a>
+        <a href="../contact.html" class="btn bam-btn-ghost px-5 py-3">Get my free store audit</a>
+        <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20ecommerce%20SEO%20audit" class="btn bam-btn-outline px-5 py-3" target="_blank" rel="noopener" data-link-location="ecom_final_cta"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp us</a>
       </div>
     </div>
   </div>
 </section>
+
+</main>
+
+<!-- MOBILE STICKY CTA -->
+<div class="gads-sticky-cta seo-sticky-cta" id="seoStickyCta">
+  <a href="tel:+919090209054" class="btn bam-btn-outline" data-link-location="sticky_mobile"><i class="bi bi-telephone" aria-hidden="true"></i> Call</a>
+  <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20ecommerce%20SEO%20audit" class="btn bam-btn-outline" target="_blank" rel="noopener" data-link-location="sticky_mobile"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+  <a href="../contact.html" class="btn bam-btn-green">Free audit</a>
+</div>
 
 <!-- FOOTER -->
 <footer class="bam-footer pt-5 pb-3">
   <div class="container">
     <div class="row g-4 mb-4">
       <div class="col-lg-4 col-md-6">
-        <a class="bam-logo footer-logo d-inline-block mb-3" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784"></a>
+        <a class="bam-logo footer-logo d-inline-block mb-3" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784" loading="lazy"></a>
         <p class="footer-desc">Bamboost LLP: SEO first, with web development and Google Ads, from Kozhikode. We build deep digital roots that drive steady, lasting growth, just like bamboo.</p>
         <div class="d-flex gap-2 mt-3">
          <a href="https://www.facebook.com/profile.php?id=61574353935492" class="social-btn" aria-label="Facebook">f</a>
@@ -826,10 +786,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h6 class="footer-heading">Services</h6>
         <ul class="footer-links">
           <li><a href="../best-seo-company-in-kerala.html">SEO</a></li>
-          <li><a href="../services/local-seo-services.html">Local SEO</a></li>
-          <li><a href="../services/on-page-seo-services.html">On-Page SEO</a></li>
-          <li><a href="../services/off-page-seo-services.html">Off-Page SEO</a></li>
-          <li><a href="../services/technical-seo-services.html">Technical SEO</a></li>
+          <li><a href="local-seo-services.html">Local SEO</a></li>
+          <li><a href="on-page-seo-services.html">On-Page SEO</a></li>
+          <li><a href="off-page-seo-services.html">Off-Page SEO</a></li>
+          <li><a href="technical-seo-services.html">Technical SEO</a></li>
           <li><a href="../best-web-development-company-in-kerala.html">Web Development</a></li>
           <li><a href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
         </ul>
@@ -837,10 +797,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Industries</h6>
         <ul class="footer-links">
-          <li><a href="../services/seo-for-educational-institutes.html">Education</a></li>
-          <li><a href="../services/ecommerce-seo-services.html">Ecommerce</a></li>
-          <li><a href="../services/seo-for-real-estate.html">Real Estate</a></li>
-          <li><a href="../services/seo-for-hotels.html">Hotel</a></li>
+          <li><a href="seo-for-educational-institutes.html">Education</a></li>
+          <li><a href="seo-for-hotels.html">Hotel</a></li>
+          <li><a href="ecommerce-seo-services.html">Ecommerce</a></li>
+          <li><a href="seo-for-real-estate.html">Real Estate</a></li>
         </ul>
       </div>
       <div class="col-lg-2 col-md-3 col-6">
@@ -872,5 +832,44 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <script src="../assets/js/bootstrap.bundle.min.js"></script>
 <script src="../assets/js/main.js"></script>
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+
+  // Conversion-intent tracking (GTM Custom Event triggers)
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('a');
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var location = el.getAttribute('data-link-location') || '';
+    if (href.indexOf('tel:') === 0) {
+      window.dataLayer.push({ event: 'click_call', link_location: location });
+    } else if (href.indexOf('https://wa.me/') === 0) {
+      window.dataLayer.push({ event: 'click_whatsapp', link_location: location });
+    }
+  });
+
+  // Keep aria-expanded in sync with the shared FAQ accordion in main.js
+  document.querySelectorAll('.bam-faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      document.querySelectorAll('.bam-faq-item').forEach(function (item) {
+        var btn = item.querySelector('.bam-faq-q');
+        if (btn) btn.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+      });
+    });
+  });
+
+  // Mobile sticky CTA: show after the hero, hide while the final CTA is on screen
+  var sticky = document.getElementById('seoStickyCta');
+  var heroCtas = document.getElementById('heroCtas');
+  var finalCta = document.getElementById('final-cta');
+  if (sticky && heroCtas && finalCta && 'IntersectionObserver' in window) {
+    var heroVisible = true, ctaVisible = false;
+    var update = function () { sticky.classList.toggle('show', !heroVisible && !ctaVisible); };
+    new IntersectionObserver(function (en) { heroVisible = en[0].isIntersecting; update(); }).observe(heroCtas);
+    new IntersectionObserver(function (en) { ctaVisible = en[0].isIntersecting; update(); }).observe(finalCta);
+  }
+})();
+</script>
 </body>
 </html>

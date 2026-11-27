@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bamboost">
 <meta property="og:title" content="Hotel SEO Services in Kerala | Direct Bookings | Bamboost">
-<meta property="og:description" content="Hotel SEO services for Kerala hotels, resorts and homestays. Rank on Google and Maps and win more direct bookings, not just OTA ones. Free audit."">
+<meta property="og:description" content="Hotel SEO services for Kerala hotels, resorts and homestays. Rank on Google and Maps and win more direct bookings, not just OTA ones. Free audit.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bamboost.in/services/seo-for-hotels.html">
 <meta property="og:image" content="https://bamboost.in/assets/images/bamboost-logo.jpg">
@@ -26,7 +26,7 @@
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Hotel SEO Services in Kerala | Direct Bookings | Bamboost">
-<meta name="twitter:description" content="Hotel SEO services for Kerala hotels, resorts and homestays. Rank on Google and Maps and win more direct bookings, not just OTA ones. Free audit."">
+<meta name="twitter:description" content="Hotel SEO services for Kerala hotels, resorts and homestays. Rank on Google and Maps and win more direct bookings, not just OTA ones. Free audit.">
 <meta name="twitter:image" content="https://bamboost.in/assets/images/bamboost-logo.jpg">
 <meta name="twitter:label1" content="Written by">
 <meta name="twitter:data1" content="Bamboost Team">
@@ -135,16 +135,24 @@ src="https://www.facebook.com/tr?id=3891606284476113&ev=PageView&noscript=1"
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 <link rel="stylesheet" href="../assets/css/style.min.css">
 
+<style>
+/* Hotel SEO page — extends the shared .seo-page design (style.min.css) */
+.hotel-subhead{font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin:0 0 .6rem}
+.hotel-subhead.mt{margin-top:1.4rem}
+.hotel-quote{font-family:var(--serif);font-size:1.05rem;font-style:italic;color:var(--g1);line-height:1.6;margin:0}
+@media(min-width:992px){.seo-sticky-cta{display:none!important}}
+</style>
 </head>
-<body>
+
+<body class="seo-page">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T7ZBWLQ5"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-
+<!-- NAVIGATION -->
 <nav class="navbar navbar-expand-lg fixed-top bam-nav">
   <div class="container">
-    <a class="navbar-brand bam-logo" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></a>
+    <a class="navbar-brand bam-logo" href="/"><picture><source srcset="../assets/images/bamboost-logo-bg-rm.webp" type="image/webp"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></picture></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -153,14 +161,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="../services.html" role="button" data-bs-toggle="dropdown">Services</a>
+          <a class="nav-link dropdown-toggle active" href="../services.html" role="button" data-bs-toggle="dropdown">Services</a>
           <ul class="dropdown-menu bam-dropdown">
-            <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO) </a></li>
+            <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO)</a></li>
+            <li><a class="dropdown-item" href="technical-seo-services.html">Technical SEO</a></li>
+            <li><a class="dropdown-item" href="on-page-seo-services.html">On-Page SEO</a></li>
+            <li><a class="dropdown-item" href="off-page-seo-services.html">Off-Page SEO</a></li>
+            <li><a class="dropdown-item" href="local-seo-services.html">Local SEO</a></li>
             <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="../services/seo-for-educational-institutes.html">Education SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-hotels.html">Hotel SEO</a></li>
-            <li><a class="dropdown-item" href="../services/ecommerce-seo-services.html">Ecommerce SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-real-estate.html">Real Estate SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-educational-institutes.html">Education SEO</a></li>
+            <li><a class="dropdown-item active" href="seo-for-hotels.html">Hotel SEO</a></li>
+            <li><a class="dropdown-item" href="ecommerce-seo-services.html">Ecommerce SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-real-estate.html">Real Estate SEO</a></li>
             <li><hr class="dropdown-divider"></li>
             <li><a class="dropdown-item" href="../best-web-development-company-in-kerala.html">Web Development</a></li>
             <li><a class="dropdown-item" href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
@@ -177,83 +189,92 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </nav>
 
+<main>
+
 <!-- SECTION 1 — HERO -->
-<section class="bam-hero bam-hero-v2">
+<section class="bam-hero bam-hero-v2 seo-hero" id="top">
   <div class="container position-relative">
-    <div class="bam-hero-content">
-      <div class="hero-v2-breadcrumb"><a href="../">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>Hotel SEO Services</span></div>
-      <span class="hero-v2-badge"><span class="hero-v2-badge-dot"></span>Hotel SEO - Kerala</span>
-      <h1><em>SEO for Hotels</em> - Fills More Rooms, Increases Direct Bookings &amp; Cuts OTA Commissions</h1>
-      <p class="lead">Specialist SEO for hotels combined with conversion-optimized web development — building the organic visibility and booking-ready website performance that turns Google Search into a direct booking channel.</p>
-      <div class="hero-v2-cta-row">
-        <a href="../contact.html" class="btn bam-btn-green px-5 py-3">Get Free Hotel SEO Audit <i class="bi bi-arrow-right"></i></a>
-        <a href="../contact.html" class="btn bam-btn-outline px-5 py-3">Book Free Strategy Call</a>
+    <div class="seo-hero-grid">
+      <div class="seo-hero-content">
+        <div class="hero-v2-breadcrumb"><a href="https://bamboost.in/">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>Hotel SEO Services</span></div>
+        <h1>SEO for Hotels That Fills More Rooms, Increases Direct Bookings &amp; Cuts OTA Commissions</h1>
+        <p class="lead">Specialist SEO for hotels combined with conversion-optimized web development — building the organic visibility and booking-ready website performance that turns Google Search into a direct booking channel.</p>
+        <div class="seo-hero-ctas" id="heroCtas">
+          <a href="../contact.html" class="btn bam-btn-primary seo-hero-btn">Get Free Hotel SEO Audit <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20hotel%20SEO%20audit" class="seo-hero-link" target="_blank" rel="noopener" data-link-location="hotel_hero"><span class="seo-hero-link-icon" aria-hidden="true"><i class="bi bi-whatsapp"></i></span>WhatsApp us</a>
+        </div>
       </div>
-      <div class="hero-v2-chip-row">
-        <span class="hero-v2-chip"><i class="bi bi-calendar-check"></i>Direct Bookings</span>
-        <span class="hero-v2-chip"><i class="bi bi-geo-alt"></i>Google Maps Rankings</span>
-        <span class="hero-v2-chip"><i class="bi bi-speedometer2"></i>Website Performance</span>
-        <span class="hero-v2-chip"><i class="bi bi-search"></i>Local Search Visibility</span>
+      <div class="seo-hero-media">
+        <img src="../assets/images/blog-images/10-proven-seo-tips-to-increase-resort-bookings.jpeg" alt="Resort booking website on a laptop with a 'resort near me' Google search and a Book Now button" width="1500" height="844" fetchpriority="high" decoding="async">
       </div>
+      <ul class="seo-hero-benefits" aria-label="What hotel SEO does for your property">
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-calendar-check"></i></span><span class="seo-hero-benefit-label">Direct Bookings</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-geo-alt"></i></span><span class="seo-hero-benefit-label">Google Maps Rankings</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-speedometer2"></i></span><span class="seo-hero-benefit-label">Website Performance</span></li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- SECTION 2 — PROBLEM / PAIN POINTS  -->
-<section class="bam-section bg-white-custom">
-  <div class="container">
-    <div class="row g-5 align-items-start">
-      <div class="col-lg-4 reveal">
-        <span class="section-label">The Challenge</span>
-        <h2 class="section-title">Why Most Hotels in Kerala Lose Bookings Online Every Single Day</h2>
-        <div class="section-divider"></div>
-        <p class="txt-body">Kerala's hospitality market is increasingly competitive online. Travellers are searching Google for hotels, resorts, and homestays and the properties that appear on page one capture the majority of those bookings. Without a structured <strong>hotel SEO strategy</strong>, your property is invisible to the guests you need most.</p>
-        <p class="txt-body mt-3">These are the challenges we hear from hotel owners across Kerala every week:</p>
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2 mt-4">Get a Free Hotel SEO Audit &#8594;</a>
+<!-- SECTION 2 — PROBLEMS -->
+<section class="bam-section seo-problems" aria-labelledby="hotel-problems-title">
+  <div class="container position-relative">
+    <div class="text-center seo-problems-head reveal">
+      <h2 class="section-title seo-problems-title" id="hotel-problems-title">Why Most Hotels in Kerala Lose Bookings Online Every Single Day</h2>
+      <p class="txt-body mx-auto seo-problems-intro">Travellers search Google for hotels, resorts and homestays, and the properties on page one capture most of those bookings. Without a structured <strong>hotel SEO strategy</strong>, your property is invisible to the guests you need most. These are the challenges we hear from hotel owners across Kerala every week:</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-percent"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Too dependent on OTAs.</h3>
+            <p class="seo-pcard-text">MakeMyTrip, Booking.com and Expedia charge 15 to 30% commission per booking. A property doing &#8377;50 lakhs a year loses &#8377;7 to 15 lakhs to OTA fees.</p>
+          </div>
+        </div>
       </div>
-      <div class="col-lg-8">
-        <div class="row g-3">
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-percent"></i> Problem 1</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Too Dependent on OTAs</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">MakeMyTrip, Booking.com, and Expedia charge 15 to 30% commission per booking. A property doing &#8377;50 lakhs in annual revenue loses &#8377;7 to 15 lakhs every year to OTA fees - money that should stay in your business.</p>
-            </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-search"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Low Google rankings.</h3>
+            <p class="seo-pcard-text">Guests search "hotels in Kochi" or "resorts in Munnar" and book with competitors who invested in <strong>hotel SEO services</strong>.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-search"></i> Problem 2</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Low Google Rankings</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">When guests search "hotels in Kochi" or "resorts in Munnar," your property doesn't appear on page one. Those travellers book with competitors who have invested in <strong>hotel SEO services</strong>. Every day you're absent from Google, bookings go elsewhere.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-house-door"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">A website that doesn't convert.</h3>
+            <p class="seo-pcard-text">Slow loading, poor mobile experience and missing booking triggers send visitors away without booking.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-house-door"></i> Problem 3</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Hotel Website Doesn't Convert</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Visitors arrive at your website but leave without booking. Slow loading, poor mobile experience, confusing navigation and missing booking triggers mean your website costs you more guests than it delivers.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-geo-alt"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Invisible on Google Maps.</h3>
+            <p class="seo-pcard-text">If you're not in the local pack for "hotels near [location]", you miss the most valuable local search traffic.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-geo-alt"></i> Problem 4</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Invisible on Google Maps</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Business travellers and tourists rely heavily on Google Maps to find accommodation. If your hotel isn't appearing in the local pack for "hotels near [location]" searches, you're missing the most commercially valuable local search traffic.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-calendar2-week"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">No direct booking strategy.</h3>
+            <p class="seo-pcard-text">Promotions, photography and room descriptions return little without SEO driving visitors to those pages.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-calendar2-week"></i> Problem 5</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">No Direct Booking Strategy</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Running promotions, investing in photography and updating room descriptions - but without SEO to drive organic traffic to those pages, all that effort generates little return. Without visitors, there are no bookings.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-robot"></i> Problem 6</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Missing from AI Travel Recommendations</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Travellers increasingly ask ChatGPT and Gemini "Where should I stay in Kerala?" Without GEO optimization, your property is completely absent from these AI travel recommendations - a fast-growing booking discovery channel.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-robot"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Missing from AI travel answers.</h3>
+            <p class="seo-pcard-text">Travellers ask ChatGPT and Gemini "Where should I stay in Kerala?" Without GEO, your property isn't in the answer.</p>
           </div>
         </div>
       </div>
@@ -261,49 +282,48 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 3 — SOLUTION (POSITIONING) -->
-<section class="bam-section bg-dark-green">
+<!-- SECTION 3 — SOLUTION -->
+<section class="bam-section bg-cream2">
   <div class="container">
-    <div class="row g-5 align-items-center">
-      <div class="col-lg-6 reveal">
-        <span class="section-label">Our Solution</span>
-        <h2 class="section-title light">How Bamboost Turns Google Search Into Your <em>Most Profitable Booking Channel</em></h2>
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-5 reveal">
+        <h2 class="section-title">How Bamboost Turns Google Search Into Your Most Profitable Booking Channel</h2>
         <div class="section-divider"></div>
-        <p class="txt-muted-hero">Bamboost is not a generic SEO agency that happens to take hospitality clients. We are a specialist <strong>hotel SEO</strong> that combines Search Engine Optimization expertise with web development capability - because ranking your hotel on Google is only half the solution. The other half is ensuring your website converts those visitors into confirmed direct bookings at zero commission cost.</p>
-        <p class="txt-muted-hero mt-3">Like all of <a href="../best-seo-company-in-kerala.html" style="color:var(--g5);">our SEO services in Kerala</a>, this integrated approach covers the complete journey: ranking your property for the right guest searches, building a website that loads fast and books easily and optimising your Google Business Profile to dominate local Maps results. Every element works together to reduce your OTA dependency and grow the revenue your hotel keeps.</p>
+        <p class="txt-body">Bamboost is not a generic SEO agency that happens to take hospitality clients. We are a specialist <strong>hotel SEO</strong> team that combines Search Engine Optimization with web development, because ranking your hotel on Google is only half the solution. The other half is making sure your website converts those visitors into direct bookings at zero commission cost.</p>
+        <p class="txt-body">Like all of <a href="../best-seo-company-in-kerala.html" class="seo-inline-link">our SEO services in Kerala</a>, this approach covers the complete journey: ranking your property for the right guest searches, a website that loads fast and books easily, and a Google Business Profile that wins local Maps results.</p>
         <div class="d-flex flex-wrap gap-3 mt-4">
-          <a href="../contact.html" class="btn bam-btn-green px-4 py-2">Start Generating Direct Bookings &#8594;</a>
-          <a href="../best-seo-company-in-kerala.html" class="btn bam-btn-ghost px-4 py-2">See All SEO Services</a>
+          <a href="../contact.html" class="btn bam-btn-primary px-4 py-2">Start Generating Direct Bookings &#8594;</a>
+          <a href="../best-seo-company-in-kerala.html" class="btn bam-btn-outline px-4 py-2">See All SEO Services</a>
         </div>
       </div>
-      <div class="col-lg-6 reveal">
+      <div class="col-lg-7">
         <div class="row g-3">
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-search"></i></span>
-              <h5>Rank on Google Search</h5>
-              <p>Page-one positions for "hotels in [city]", destination, amenity, and event-based guest searches that drive booking-intent traffic directly to your site.</p>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-search" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Rank on Google Search</p>
+              <p>Page-one positions for "hotels in [city]", destination, amenity and event-based searches that bring booking-intent traffic to your site.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-geo-alt-fill"></i></span>
-              <h5>Dominate Google Maps</h5>
-              <p>Local SEO for hotels ensures you appear in the Maps pack for every relevant nearby search - the highest-converting hotel discovery channel for both leisure and business travellers.</p>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Win on Google Maps</p>
+              <p>Local SEO for hotels puts you in the Maps pack for relevant nearby searches, the highest-converting discovery channel for travellers.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-laptop"></i></span>
-              <h5>Website That Converts</h5>
-              <p>Fast-loading, mobile-first hotel websites with clear booking triggers, room showcases, and trust signals that turn organic visitors into direct reservations.</p>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-laptop" aria-hidden="true"></i></span>
+              <p class="seo-card-title">A website that converts</p>
+              <p>Fast, mobile-first hotel websites with clear booking triggers, room showcases and trust signals.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-robot"></i></span>
-              <h5>AI Travel Visibility</h5>
-              <p>GEO optimization ensures your property appears in ChatGPT, Gemini, and Perplexity travel recommendations - capturing the growing segment of guests who plan via AI.</p>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-robot" aria-hidden="true"></i></span>
+              <p class="seo-card-title">AI travel visibility</p>
+              <p>GEO so your property can appear in ChatGPT, Gemini and Perplexity travel recommendations.</p>
             </div>
           </div>
         </div>
@@ -312,65 +332,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- MICRO CTA 1 -->
-<div class="micro-cta">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <span class="mc-icon"><i class="bi bi-building"></i></span>
-        <div>
-          <p class="mc-headline">Is Your Hotel Ranking on Google When Guests Search for Stays in Your Area?</p>
-          <p class="mc-sub">Get a free hotel SEO audit - we'll show you exactly where your property stands in Google Search and Maps, and what it takes to outrank your competitors.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-green px-4 py-2">Get Free SEO Audit &#8594;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 4 — WHAT IS HOTEL SEO (EDUCATIONAL)  -->
-<section class="bam-section bg-cream2">
+<!-- SECTION 4 — WHAT IS HOTEL SEO -->
+<section class="bam-section bg-white-custom">
   <div class="container">
     <div class="row g-5 align-items-start">
       <div class="col-lg-6 reveal">
-        <span class="section-label">Understanding Hotel SEO</span>
-        <h2 class="section-title">What Is <em>SEO for Hotels</em> and How Does It Increase Bookings?</h2>
+        <h2 class="section-title">What Is SEO for Hotels and How Does It Increase Bookings?</h2>
         <div class="section-divider"></div>
-        <h3 style="font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin-bottom:0.6rem;">How Travellers Find Hotels on Google</h3>
-        <p class="txt-body">When a guest types "best resort in Munnar" or "business hotel near Kochi airport" into Google, Search Engine Optimization determines which properties appear on page one and which remain invisible. <strong>SEO for hotels</strong> is the structured process of improving your property's visibility in these searches - combining keyword strategy, on-page optimization, technical website performance, Google Business Profile management, and local SEO to ensure your hotel appears when high-intent guests are actively searching.</p>
-        <p class="txt-body mt-3">Unlike OTAs that show your hotel alongside dozens of competitors with price-matching pressure, organic Google rankings drive guests directly to your website - where you control the booking experience, the pricing, and the conversion. Every direct booking earned through <strong>hotel SEO services</strong> costs zero commission.</p>
-        <h3 style="font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin:1.4rem 0 0.6rem;">The Traffic-to-Booking Journey</h3>
-        <p class="txt-body">Effective <strong>SEO service</strong> covers the full guest journey from first search to confirmed booking. A traveller searches Google. They see your hotel ranked prominently with strong reviews. They click through to your fast, mobile-friendly website. They browse your rooms, amenities, and location. They book directly. Our approach optimises every step of this journey - ensuring more searches lead to your property, more visitors become bookers, and more of your revenue stays in your business.</p>
+        <h3 class="hotel-subhead">How Travellers Find Hotels on Google</h3>
+        <p class="txt-body">When a guest types "best resort in Munnar" or "business hotel near Kochi airport" into Google, Search Engine Optimization decides which properties appear on page one and which stay invisible. <strong>SEO for hotels</strong> is the structured process of improving your property's visibility in these searches, combining keyword strategy, on-page optimization, technical website performance, Google Business Profile management and local SEO.</p>
+        <p class="txt-body">Unlike OTAs that show your hotel alongside dozens of competitors with price-matching pressure, organic Google rankings send guests directly to your website, where you control the booking experience, the pricing and the conversion. Every direct booking earned through <strong>hotel SEO services</strong> costs zero commission.</p>
+        <h3 class="hotel-subhead mt">The Traffic-to-Booking Journey</h3>
+        <p class="txt-body mb-0">Effective <strong>SEO service</strong> covers the full guest journey. A traveller searches Google, sees your hotel ranked with strong reviews, clicks through to your fast, mobile-friendly website, browses rooms, amenities and location, and books directly. We optimise every step, so more searches lead to your property and more visitors become bookers.</p>
       </div>
-      <div class="col-lg-6 reveal">
-        <div class="what-box mb-3">
-          <blockquote>"Every direct booking you earn through organic SEO saves you 15 to 30% in OTA commission. At scale, that's lakhs of rupees staying in your business every year."</blockquote>
+      <div class="col-lg-6">
+        <div class="box-green-soft seo-ai-item mb-3 reveal">
+          <p class="hotel-quote">"Every direct booking you earn through organic SEO saves you 15 to 30% in OTA commission. At scale, that's lakhs of rupees staying in your business every year."</p>
         </div>
-        <div class="row g-3 mt-3">
-          <div class="col-6">
-            <div class="box-green-soft">
-              <h5 style="font-size:0.85rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;"><i class="bi bi-search" style="color:var(--g3);margin-right:0.35rem;"></i>Organic Rankings</h5>
-              <p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">Page-one positions for destination, location, amenity, and event-based searches your guests use when planning their stay.</p>
+        <div class="row g-3">
+          <div class="col-sm-6 reveal">
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Organic rankings</p>
+              <p>Page-one positions for destination, location, amenity and event-based searches your guests use when planning their stay.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="box-green-soft">
-              <h5 style="font-size:0.85rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;"><i class="bi bi-geo-alt" style="color:var(--g3);margin-right:0.35rem;"></i>Google Maps</h5>
-              <p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">Local SEO ensures your property dominates the Maps pack for nearby and location-specific hotel searches.</p>
+          <div class="col-sm-6 reveal">
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Google Maps</p>
+              <p>Local SEO puts your property in the Maps pack for nearby and location-specific hotel searches.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="box-green-soft">
-              <h5 style="font-size:0.85rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;"><i class="bi bi-laptop" style="color:var(--g3);margin-right:0.35rem;"></i>Website Conversion</h5>
-              <p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">Fast, mobile-optimized hotel websites with strong booking triggers convert organic visitors into direct reservations.</p>
+          <div class="col-sm-6 reveal">
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">Website conversion</p>
+              <p>Fast, mobile-optimized hotel websites with strong booking triggers turn organic visitors into direct reservations.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="box-green-soft">
-              <h5 style="font-size:0.85rem;font-weight:700;color:var(--g2);margin-bottom:0.3rem;"><i class="bi bi-robot" style="color:var(--g3);margin-right:0.35rem;"></i>AI Visibility</h5>
-              <p style="font-size:0.78rem;color:var(--text3);margin:0;line-height:1.6;">GEO optimization for ChatGPT, Gemini, and AI travel platforms that increasingly influence guest accommodation decisions.</p>
+          <div class="col-sm-6 reveal">
+            <div class="box-green-soft seo-ai-item">
+              <p class="seo-card-title">AI visibility</p>
+              <p>GEO for ChatGPT, Gemini and AI travel platforms that increasingly influence where guests stay.</p>
             </div>
           </div>
         </div>
@@ -379,124 +380,124 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 5 — KEY BENEFITS  -->
-<section class="bam-section bg-white-custom">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">Business Outcomes</span>
-      <h2 class="section-title">What <em>Hotel SEO Services</em> Actually Deliver for Your Property</h2>
-      <p class="text-muted mx-auto" style="max-width:580px;font-size:0.95rem;">Our company measures success in the outcomes that matter to hotel owners - not traffic numbers or ranking reports alone, but actual bookings, revenue, and occupancy improvements.</p>
-    </div>
-    <div class="row g-4">
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-cash-stack"></i></span>
-          <h3>More Direct Bookings</h3>
-          <p>The primary goal of every hotel SEO campaign we run. Organic Google rankings drive guests directly to your booking engine - paying zero commission. As rankings compound, your direct booking volume grows consistently month over month without increasing ad spend.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-trophy-fill"></i></span>
-          <h3>Higher Search Visibility</h3>
-          <p>Appear prominently for every search a potential guest makes - from broad destination queries to specific amenity searches, event-based searches, and "hotels near me" requests. Comprehensive visibility across all relevant search types ensures you capture guests at every stage of their booking decision.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-graph-up-arrow"></i></span>
-          <h3>Qualified Organic Traffic</h3>
-          <p>Travellers who find your hotel through organic Google Search have higher booking intent than those arriving from paid ads. <strong>SEO for hotels</strong> attracts guests who are actively planning their stay - making them significantly more likely to complete a booking when they reach your website.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-cart-fill"></i></span>
-          <h3>Reduced OTA Commissions</h3>
-          <p>Every direct booking you earn through organic hotel SEO replaces an OTA booking that would have cost 15 to 30% in commission. For a hotel generating &#8377;1 crore annually, reducing OTA dependency by 30% saves &#8377;4.5 to 9 lakhs in commission fees every year - pure profit improvement.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-stars"></i></span>
-          <h3>Stronger Brand Authority</h3>
-          <p>Hotels that consistently appear on page one of Google for destination searches are perceived as the leading properties in their category. This visibility builds credibility, earns more reviews, and creates a self-reinforcing cycle of higher rankings and higher occupancy.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-clipboard-check"></i></span>
-          <h3>Better Long-Term ROI</h3>
-          <p>Unlike Google Ads that stop delivering the moment your budget runs out, hotel SEO rankings continue generating bookings 24 hours a day, 365 days a year. The investment compounds over time - making it the highest long-term ROI marketing channel available to hospitality businesses.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 6 — HOTEL SEO SERVICES (CORE) -->
+<!-- SECTION 5 — KEY BENEFITS -->
 <section class="bam-section bg-cream2">
   <div class="container">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Our Hotel SEO Services</span>
-      <h2 class="section-title">Complete <em>Hotel SEO Services</em> - Every Element That Drives Bookings</h2>
-      <p class="text-muted mx-auto" style="max-width:640px;font-size:0.95rem;">Our <strong>hotel SEO services</strong> cover every factor that influences your property's visibility in Google Search and Maps - from technical website performance to content strategy and authority building.</p>
+      <h2 class="section-title">What Hotel SEO Services Actually Deliver for Your Property</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">We measure success in the outcomes that matter to hotel owners: not traffic numbers or ranking reports alone, but bookings, revenue and occupancy.</p>
     </div>
-    <div class="row g-4">
+    <div class="row g-4 justify-content-center">
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-geo-alt-fill"></i></span>
-          <h3>Local SEO for Hotels</h3>
-          <p>The highest-converting hotel SEO service we offer. <strong>Local SEO for hotels</strong> ensures your property dominates Google Maps and the local pack for every relevant nearby search - "hotels in [city]", "resorts near [landmark]", "hotels with [amenity] in [location]" - reaching guests with immediate booking intent at the exact moment they are ready to reserve.</p>
-          <a href="../services/local-seo-services.html" class="card-link">Explore Local SEO &#8594;</a>
+          <span class="card-icon"><i class="bi bi-cash-stack" aria-hidden="true"></i></span>
+          <h3>More direct bookings</h3>
+          <p>Organic Google rankings send guests straight to your booking engine at zero commission. As rankings compound, direct bookings grow month over month without more ad spend.</p>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-lock-fill"></i></span>
-          <h3>Google Business Profile Optimization</h3>
-          <p>A fully optimized Google Business Profile is the single most impactful action a hotel can take for local search visibility. We optimize your profile with high-quality property photos, keyword-rich descriptions, amenity listings, review management strategy, Q&amp;A optimization, and regular Google Posts to maximize your Maps ranking and click-through rate.</p>
-          <a href="../blog.html" class="card-link">See Local SEO &#8594;</a>
+          <span class="card-icon"><i class="bi bi-trophy-fill" aria-hidden="true"></i></span>
+          <h3>Higher search visibility</h3>
+          <p>Appear for every search a potential guest makes, from broad destination queries to amenity, event-based and "hotels near me" searches.</p>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-file-earmark-text"></i></span>
-          <h3>On-Page Hotel Website SEO</h3>
-          <p>We optimize every page of your hotel website - room category pages, amenities, location, event spaces - with proper keyword targeting, heading structures, meta tags, schema markup for hotels, and internal linking. Well-optimized room pages rank for the exact search queries your ideal guests use when choosing accommodation.</p>
-          <a href="../services/on-page-seo-services.html" class="card-link">Explore On-Page SEO &#8594;</a>
+          <span class="card-icon"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></span>
+          <h3>Qualified organic traffic</h3>
+          <p>Travellers who find you through organic search are actively planning their stay, so <strong>SEO for hotels</strong> attracts guests who are more likely to book.</p>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-gear-fill"></i></span>
-          <h3>Technical SEO for Hotels</h3>
-          <p>Hotel websites with slow loading times, poor mobile performance, and broken booking flows lose both rankings and reservations. We fix every technical barrier - page speed, Core Web Vitals, mobile responsiveness, crawl errors, duplicate content, and URL structure - ensuring Google can rank your property confidently and guests can book without friction.</p>
-          <a href="../services/technical-seo-services.html" class="card-link">Explore Technical SEO &#8594;</a>
+          <span class="card-icon"><i class="bi bi-piggy-bank-fill" aria-hidden="true"></i></span>
+          <h3>Reduced OTA commissions</h3>
+          <p>Every direct booking replaces one that would have cost 15 to 30% in commission. For a hotel doing &#8377;1 crore a year, cutting OTA dependency by 30% saves &#8377;4.5 to 9 lakhs.</p>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-pencil-square"></i></span>
-          <h3>Content Strategy</h3>
-          <p>We create destination guides, area attraction content, experience-focused blog articles, and event landing pages that rank for informational travel searches and attract guests at the research stage of their planning. Well-structured content builds your property's topical authority in your destination market and captures guests months before they confirm their booking.</p>
-          <a href="../blog.html" class="card-link">See Our Blog &#8594;</a>
+          <span class="card-icon"><i class="bi bi-stars" aria-hidden="true"></i></span>
+          <h3>Stronger brand authority</h3>
+          <p>Hotels that consistently appear on page one are seen as the leading properties in their category, which earns more reviews and higher occupancy.</p>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-link-45deg"></i></span>
-          <h3>Hotel Link Building</h3>
-          <p>We build authoritative backlinks for your hotel through travel media, destination tourism websites, hospitality industry publications, local business directories, and experience-based content partnerships - growing the domain authority that lets your property outrank established OTA listings and competing hotels in your destination market.</p>
-          <a href="../services/off-page-seo-services.html" class="card-link">Explore Off-Page SEO &#8594;</a>
+          <span class="card-icon"><i class="bi bi-clipboard-check" aria-hidden="true"></i></span>
+          <h3>Better long-term ROI</h3>
+          <p>Unlike Google Ads, which stop when the budget runs out, hotel SEO rankings keep generating bookings 24 hours a day, 365 days a year.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 6 — HOTEL SEO SERVICES -->
+<section class="bam-section bg-white-custom">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <h2 class="section-title">Complete Hotel SEO Services: Every Element That Drives Bookings</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Our <strong>hotel SEO services</strong> cover every factor that affects your property's visibility in Google Search and Maps, from technical performance to content and authority building.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span>
+          <h3>Local SEO for hotels</h3>
+          <p>Our highest-converting service. <strong>Local SEO for hotels</strong> puts your property in Google Maps and the local pack for "hotels in [city]", "resorts near [landmark]" and amenity searches.</p>
+          <a href="local-seo-services.html" class="card-link">local SEO services →</a>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
-          <span class="card-icon"><i class="bi bi-robot"></i></span>
-          <h3>GEO - AI Travel Optimization</h3>
-          <p>We optimize your property's content and structured data to appear inside ChatGPT travel recommendations, Gemini trip planning suggestions, and Google AI Overviews - capturing the growing segment of travellers who use AI assistants to discover and evaluate accommodation options before booking.</p>
-          <a href="../blog.html" class="card-link">Learn About GEO &#8594;</a>
+          <span class="card-icon"><i class="bi bi-shop" aria-hidden="true"></i></span>
+          <h3>Google Business Profile optimization</h3>
+          <p>Property photos, keyword-rich descriptions, amenity listings, review strategy, Q&amp;A and regular Google Posts to lift your Maps ranking and click-through rate.</p>
+          <a href="../blogs/rank-higher-on-google-maps.html" class="card-link">Google Maps ranking guide →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-file-earmark-text" aria-hidden="true"></i></span>
+          <h3>On-page hotel website SEO</h3>
+          <p>Room, amenity, location and event pages optimized with keyword targeting, headings, meta tags, hotel schema and internal links.</p>
+          <a href="on-page-seo-services.html" class="card-link">on-page SEO services →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-gear-fill" aria-hidden="true"></i></span>
+          <h3>Technical SEO for hotels</h3>
+          <p>Page speed, Core Web Vitals, mobile responsiveness, crawl errors, duplicate content and URL structure fixed, so Google can rank you and guests can book without friction.</p>
+          <a href="technical-seo-services.html" class="card-link">technical SEO services →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-pencil-square" aria-hidden="true"></i></span>
+          <h3>Content strategy</h3>
+          <p>Destination guides, attraction content, experience articles and event pages that reach guests months before they book.</p>
+          <a href="../blogs/seo-tips-increase-hotel-bookings-kerala.html" class="card-link">hotel SEO tips →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-link-45deg" aria-hidden="true"></i></span>
+          <h3>Hotel link building</h3>
+          <p>Links from travel media, destination tourism sites, hospitality publications and local directories that help you outrank OTA listings.</p>
+          <a href="off-page-seo-services.html" class="card-link">off-page SEO services →</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 reveal">
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-robot" aria-hidden="true"></i></span>
+          <h3>GEO: AI travel optimization</h3>
+          <p>Content and structured data that help your property appear in ChatGPT travel recommendations, Gemini trip planning and Google AI Overviews.</p>
+          <a href="../blogs/what-is-generative-engine-optimization.html" class="card-link">what is GEO? →</a>
         </div>
       </div>
     </div>
@@ -504,120 +505,59 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- SECTION 7 — SEO + WEB DEVELOPMENT ADVANTAGE -->
-<section class="bam-section bg-dark-green">
-  <div class="container">
-    <div class="row g-5 align-items-center">
-      <div class="col-lg-5 reveal">
-        <span class="section-label">Our Unique Advantage</span>
-        <h2 class="section-title light">Why a <em>Hotel SEO + Web Development</em> Company Gets Better Results</h2>
-        <div class="section-divider"></div>
-        <p class="txt-muted-hero">Most SEO agencies for hotels rank your property on Google and stop there. The traffic arrives - and then leaves without booking, because the website is slow, hard to navigate on mobile, or missing the booking triggers that turn interest into reservations. Bamboost solves the complete problem: we are an SEO and web development company that ensures your website earns both the traffic and the bookings.</p>
-        <p class="txt-muted-hero mt-3">When the same team manages your SEO and builds or optimises your hotel website, every technical decision is made in service of both ranking and conversion. The result is a property that ranks prominently on Google and converts visitors into confirmed guests at a consistently higher rate than competitors using separate vendors for each discipline.</p>
-        <a href="../best-web-development-company-in-kerala.html" class="btn bam-btn-green px-4 py-2 mt-4">Explore Web Development &#8594;</a>
-      </div>
-      <div class="col-lg-7">
-        <div class="row g-3">
-          <div class="col-sm-6 reveal">
-            <div class="bam-card-dark">
-              <span class="card-icon"><i class="bi bi-lightning-charge-fill"></i></span>
-              <h4>Fast-Loading Hotel Websites</h4>
-              <p>Google rewards fast websites with higher rankings. We build and optimize hotel sites for sub-2-second load times - improving both search position and booking conversion simultaneously.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 reveal">
-            <div class="bam-card-dark">
-              <span class="card-icon"><i class="bi bi-phone-fill"></i></span>
-              <h4>Mobile-First Booking Experience</h4>
-              <p>Over 65% of hotel searches happen on mobile. We build mobile-first websites with streamlined booking flows that remove every friction point between a guest's search and their confirmed reservation.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 reveal">
-            <div class="bam-card-dark">
-              <span class="card-icon"><i class="bi bi-flower1"></i></span>
-              <h4>SEO-Friendly Website Architecture</h4>
-              <p>Hotel websites built with clean URL structures, proper internal linking, schema markup, and optimised page hierarchies - giving Google every signal needed to rank your rooms and amenities for the right searches.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 reveal">
-            <div class="bam-card-dark">
-              <span class="card-icon"><i class="bi bi-graph-up-arrow"></i></span>
-              <h4>Conversion Rate Optimization</h4>
-              <p>Strategic CTA placement, trust signal integration, room showcase optimization, and booking form design that maximizes the percentage of organic visitors who complete a direct reservation.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 reveal">
-            <div class="bam-card-dark">
-              <span class="card-icon"><i class="bi bi-clipboard-check"></i></span>
-              <h4>Hotel Schema Markup</h4>
-              <p>Structured data implementation for Hotel, LodgingBusiness, and Room schema types - helping Google display rich results including star ratings, price ranges, and amenities directly in search results.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 reveal">
-            <div class="bam-card-dark">
-              <span class="card-icon"><i class="bi bi-link-45deg"></i></span>
-              <h4>Direct Booking Integration</h4>
-              <p>We ensure your booking engine is properly integrated, technically sound, and optimised for conversion - removing every barrier between organic traffic and a completed reservation.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTION 8 — OUR PROCESS -->
 <section class="bam-section bg-cream2">
   <div class="container">
     <div class="row g-5 align-items-start">
-      <div class="col-lg-4 reveal">
-        <span class="section-label">How We Work</span>
-        <h2 class="section-title">Our <em>Hotel SEO</em> Process - From Audit to Bookings</h2>
+      <div class="col-lg-5 reveal">
+        <h2 class="section-title">Why a Hotel SEO + Web Development Company Gets Better Results</h2>
         <div class="section-divider"></div>
-        <p class="txt-body">Our hotel SEO methodology is structured, transparent, and built around one goal: generating more direct bookings for your property at a lower cost per acquisition than any OTA channel. Every stage is documented, every decision is data-backed, and every month's work builds on the last.</p>
-        <p class="txt-body mt-3">We work with hotels, resorts, boutique properties, and homestays across Kerala - and we tailor every campaign to your specific property type, destination, target guest profile, and seasonal booking patterns.</p>
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2 mt-3">Start My Campaign &#8594;</a>
+        <p class="txt-body">Most SEO agencies for hotels rank your property and stop there. The traffic arrives, then leaves without booking, because the website is slow, hard to use on mobile or missing booking triggers. Bamboost is an SEO and web development company, so your website earns both the traffic and the bookings.</p>
+        <p class="txt-body">When the same team manages your SEO and your hotel website, every technical decision serves both ranking and conversion.</p>
+        <a href="../best-web-development-company-in-kerala.html" class="btn bam-btn-primary px-4 py-2 mt-2">Explore Web Development &#8594;</a>
       </div>
-      <div class="col-lg-8">
-        <div class="process-step reveal">
-          <div class="step-num-box">01</div>
-          <div>
-            <h5>Hotel SEO Audit &amp; Competitor Analysis</h5>
-            <p>A comprehensive audit of your hotel's current Google Search and Maps performance - analysing keyword rankings, Google Business Profile health, website technical issues, content gaps, backlink profile, and how you compare against the top-ranking hotels in your destination. This gives us a precise picture of every opportunity your property is currently missing.</p>
+      <div class="col-lg-7">
+        <div class="row g-3">
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-lightning-charge-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Fast-loading hotel websites</p>
+              <p>Sites built for sub-2-second load times, improving both search position and booking conversion.</p>
+            </div>
           </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">02</div>
-          <div>
-            <h5>Keyword Research &amp; Guest Intent Mapping</h5>
-            <p>We research every search query a potential guest uses when looking for accommodation in your destination - destination searches, location searches, amenity searches, event-based searches, and competitive property comparison queries. We map these to your existing and planned pages, ensuring every valuable search leads to your property.</p>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-phone-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Mobile-first booking</p>
+              <p>Over 65% of hotel searches happen on mobile. Streamlined booking flows remove friction between search and reservation.</p>
+            </div>
           </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">03</div>
-          <div>
-            <h5>Website Optimization &amp; Technical SEO</h5>
-            <p>We implement all technical and on-page improvements identified in the audit - fixing site speed issues, optimizing room and amenity pages with targeted keyword content, implementing hotel schema markup, improving mobile booking flows, fixing crawl errors, and building the internal linking structure that distributes SEO authority efficiently across your property's website.</p>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-diagram-3-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">SEO-friendly architecture</p>
+              <p>Clean URLs, internal linking, schema markup and page hierarchies that help Google rank your rooms and amenities.</p>
+            </div>
           </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">04</div>
-          <div>
-            <h5>Google Business Profile &amp; Local SEO</h5>
-            <p>Complete optimization of your Google Business Profile - professional property photography guidance, keyword-optimized description, amenity and service listings, review management strategy, Q&amp;A optimization, and regular posting schedule. For multi-location hotel groups, we manage separate profiles for each property with location-specific optimization strategies.</p>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Conversion rate optimization</p>
+              <p>CTA placement, trust signals, room showcases and booking forms designed to turn more visitors into reservations.</p>
+            </div>
           </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">05</div>
-          <div>
-            <h5>Content Creation &amp; Link Building</h5>
-            <p>We create destination content, experience guides, and location attraction articles that rank for informational guest searches and build topical authority for your hotel's website. Simultaneously, we build hospitality-relevant backlinks from travel publications, destination tourism boards, and local business directories - strengthening your domain authority against competing OTA listings.</p>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-code-square" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Hotel schema markup</p>
+              <p>Hotel, LodgingBusiness and Room structured data that helps Google show ratings, price ranges and amenities.</p>
+            </div>
           </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">06</div>
-          <div>
-            <h5>Monthly Monitoring, Reporting &amp; Optimisation</h5>
-            <p>Every month you receive a performance report covering keyword ranking changes for all tracked hotel searches, organic traffic growth, Google Business Profile insights (views, clicks, direction requests, calls), and direct booking attribution from organic search. We include clear commentary on what changed, what improved, and our priorities for the following month - complete transparency at every stage.</p>
+          <div class="col-sm-6 reveal">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-calendar2-check-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Direct booking integration</p>
+              <p>Your booking engine properly integrated and optimised, with no barriers between organic traffic and a completed reservation.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -625,94 +565,61 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 9 — CASE STUDIES POINTER -->
+<!-- SECTION 8 — WHY BAMBOOST -->
 <section class="bam-section bg-white-custom">
   <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">Real Results</span>
-      <h2 class="section-title">See What Our <em>Hotel SEO Services</em> Deliver</h2>
-      <p class="text-muted mx-auto" style="max-width:560px;font-size:0.95rem;">Every hotel SEO engagement is tracked against direct bookings and Maps visibility, and reported to you monthly. Browse our case studies to see this in action.</p>
-    </div>
-    <div class="text-center">
-      <a href="../case-studies.html" class="btn bam-btn-primary px-5 py-3">View Case Studies &#8594;</a>
-    </div>
-  </div>
-</section>
-
-<!-- MICRO CTA 2 -->
-<div class="micro-cta mc-cream">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <span class="mc-icon"><i class="bi bi-graph-up-arrow"></i></span>
-        <div>
-          <p class="mc-headline">Want More Direct Bookings and Less OTA Dependency for Your Property?</p>
-          <p class="mc-sub">Talk to our hotel SEO specialists today and get a custom strategy built around your property type, destination, and booking goals.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2">Get My Booking Strategy &#8594;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 10 — WHY CHOOSE BAMBOOST -->
-<section class="bam-section bg-cream2">
-  <div class="container">
-    <div class="row g-5 align-items-center">
+    <div class="row g-5 align-items-start">
       <div class="col-lg-5 reveal">
-        <span class="section-label">Why Bamboost</span>
-        <h2 class="section-title">Why Choose Bamboost as Your <em>Hotel SEO Company</em> in Kerala?</h2>  
+        <h2 class="section-title">Why Choose Bamboost as Your Hotel SEO Company in Kerala?</h2>
         <div class="section-divider"></div>
-        <p class="txt-body">There are many digital marketing agencies in Kerala that will take hospitality clients. Bamboost is different because we are not a generalist agency that occasionally works with hotels - we are SEO Experts with specific expertise in the hospitality industry's search landscape, guest booking psychology, and the competitive dynamics of Kerala's tourism market.</p>
-        <p class="txt-body mt-3">We understand that for a hotel owner, results are not measured in keyword rankings or organic traffic sessions. They are measured in occupancy rates, direct booking percentages, and revenue per available room. Every hotel SEO strategy we build is designed to improve these specific outcomes - and our performance-based pricing model ties our fee directly to producing them.</p>
-        <div class="mission-box mt-4">
-          <p>"We help hotels earn the direct bookings that belong to them - not the commissions that belong to OTAs."</p>
+        <p class="txt-body">Many agencies in Kerala take hospitality clients. Bamboost is an SEO specialist with experience in the hospitality search landscape, guest booking behaviour and the competitive dynamics of Kerala's tourism market.</p>
+        <p class="txt-body">For a hotel owner, results are measured in occupancy, direct booking share and revenue per available room. Every hotel SEO strategy we build is designed to improve those outcomes.</p>
+        <div class="box-green-soft seo-ai-item mt-4">
+          <p class="hotel-quote">"We help hotels earn the direct bookings that belong to them, not the commissions that belong to OTAs."</p>
         </div>
       </div>
       <div class="col-lg-7">
         <div class="row g-3">
           <div class="col-sm-6 reveal">
             <div class="bam-card">
-              <span class="card-icon"><i class="bi bi-bank"></i></span>
-              <h3>Hospitality Industry Expertise</h3>
-              <p>We understand how hotel guests search, how OTA algorithms work, and what it takes to outrank established booking platforms for destination hotel searches in Kerala's competitive hospitality market.</p>
+              <span class="card-icon"><i class="bi bi-building" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Hospitality expertise.</p>
+              <p>We know how guests search, how OTAs rank and what it takes to outrank booking platforms in Kerala.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
             <div class="bam-card">
-              <span class="card-icon"><i class="bi bi-bar-chart-line-fill"></i></span>
-              <h3>Data-Driven Strategy</h3>
-              <p>Every keyword, every page optimization, and every link we build is chosen based on real search data - ensuring your budget is focused on the searches that drive the most valuable guests to your property.</p>
+              <span class="card-icon"><i class="bi bi-bar-chart-line-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Data-driven strategy.</p>
+              <p>Every keyword, page and link is chosen from real search data, focused on the guests worth the most.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
             <div class="bam-card">
-              <span class="card-icon"><i class="bi bi-laptop"></i></span>
-              <h3>SEO + Web Development</h3>
-              <p>Unlike SEO-only agencies, we also build and optimize hotel websites - ensuring your traffic converts into direct bookings, not just visits. This integrated approach consistently produces better results.</p>
+              <span class="card-icon"><i class="bi bi-tools" aria-hidden="true"></i></span>
+              <p class="seo-card-title">SEO + web development.</p>
+              <p>We also build and optimize hotel websites, so traffic turns into direct bookings, not just visits.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
             <div class="bam-card">
-              <span class="card-icon"><i class="bi bi-clipboard-check"></i></span>
-              <h3>Transparent Monthly Reporting</h3>
-              <p>Clear monthly reports covering keyword rankings, organic traffic, Google Business Profile performance, and direct booking attribution - with plain-English explanations of what is happening and why.</p>
+              <span class="card-icon"><i class="bi bi-clipboard-data" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Transparent monthly reports.</p>
+              <p>Rankings, traffic, Google Business Profile performance and bookings, explained in plain English.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
             <div class="bam-card">
-              <span class="card-icon"><i class="bi bi-tree-fill"></i></span>
-              <h3>100% White-Hat SEO</h3>
-              <p>We only use ethical, Google-compliant SEO techniques. No spammy links, no review manipulation, no shortcuts that could damage your property's reputation or trigger penalties that hurt your rankings.</p>
+              <span class="card-icon"><i class="bi bi-shield-check" aria-hidden="true"></i></span>
+              <p class="seo-card-title">White-hat only.</p>
+              <p>No spammy links, no review manipulation, no shortcuts that risk penalties or your reputation.</p>
             </div>
           </div>
           <div class="col-sm-6 reveal">
             <div class="bam-card">
-              <span class="card-icon"><i class="bi bi-award-fill"></i></span>
-              <h3>Performance-Based Pricing</h3>
-              <p>Our fee is tied to measurable outcomes. Ranking improvements, traffic growth, booking increases. You pay for results, not hours. our success is directly aligned with yours.</p>
+              <span class="card-icon"><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+              <p class="seo-card-title">Performance-based pricing.</p>
+              <p>Our fee is tied to measurable outcomes: ranking improvements, traffic growth and booking increases.</p>
             </div>
           </div>
         </div>
@@ -721,142 +628,205 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 11 — HOTEL TYPES WE SERVE -->
-<section class="bam-section bg-dark-green">
+<!-- SECTION 9 — PROCESS -->
+<section class="bam-section bg-cream2 process-section" id="how-we-work">
+  <div class="container">
+    <div class="process-layout">
+      <div class="process-intro reveal">
+        <span class="section-label process-eyebrow">Our process</span>
+        <h2 class="section-title">Our Hotel SEO Process, From Audit to Bookings</h2>
+        <div class="section-divider"></div>
+        <p class="txt-body process-lead">A structured, transparent process built around one goal: more direct bookings at a lower cost than any OTA. We work with hotels, resorts, boutique properties and homestays across Kerala.</p>
+        <a href="../contact.html" class="btn bam-btn-primary process-cta">Start with a free audit</a>
+      </div>
+      <div class="process-main">
+        <ol class="process-grid">
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+              <span class="process-num" aria-hidden="true">01</span>
+            </div>
+            <p class="process-card-title">Hotel SEO audit and competitor analysis.</p>
+            <p class="process-card-text">Rankings, Google Business Profile, technical issues, content gaps and backlinks, compared against the top hotels in your destination.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+              <span class="process-num" aria-hidden="true">02</span>
+            </div>
+            <p class="process-card-title">Keyword research and guest intent.</p>
+            <p class="process-card-text">Destination, location, amenity and event searches mapped to the right pages on your site.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg></span>
+              <span class="process-num" aria-hidden="true">03</span>
+            </div>
+            <p class="process-card-title">Website and technical SEO.</p>
+            <p class="process-card-text">Speed fixes, optimized room and amenity pages, hotel schema, mobile booking flows and internal linking.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+              <span class="process-num" aria-hidden="true">04</span>
+            </div>
+            <p class="process-card-title">Google Business Profile and local SEO.</p>
+            <p class="process-card-text">Photos, description, amenities, reviews, Q&amp;A and posts, with separate profiles for each property in a group.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></span>
+              <span class="process-num" aria-hidden="true">05</span>
+            </div>
+            <p class="process-card-title">Content and link building.</p>
+            <p class="process-card-text">Destination and experience guides, plus links from travel publications, tourism boards and local directories.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5"/><path d="M12 16V7"/><path d="M17 16v-8"/></svg></span>
+              <span class="process-num" aria-hidden="true">06</span>
+            </div>
+            <p class="process-card-title">Monthly reporting.</p>
+            <p class="process-card-text">Rankings, organic traffic, Google Business Profile insights and direct bookings from search, with next month's priorities.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 10 — PROPERTY TYPES -->
+<section class="bam-section bg-white-custom">
   <div class="container">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Properties We Help</span>
-      <h2 class="section-title light"><em>SEO for Hotels</em> - Every Property Type in Kerala's Hospitality Industry</h2>
-      <p style="color:rgba(255,255,255,0.6);font-size:0.93rem;max-width:580px;margin:0.5rem auto 0;">Our servicess are tailored to the specific search behaviour, guest profile, and booking patterns of every property category - from luxury resorts to budget homestays.</p>
+      <h2 class="section-title">SEO for Every Property Type in Kerala's Hospitality Industry</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Our services are tailored to the search behaviour, guest profile and booking patterns of each property category, from luxury resorts to budget homestays.</p>
     </div>
-    <div class="row g-3">
+    <div class="row g-4 justify-content-center">
       <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card-dark">
-          <span class="card-icon"><i class="bi bi-star-fill"></i></span>
-          <h3>Luxury Hotels &amp; 5-Star Resorts</h3>
-          <p>High-value guest targeting for luxury properties - ranking for premium stay searches, experience-based queries, and destination-specific luxury accommodation keywords that attract high-net-worth guests seeking direct booking exclusivity.</p>
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-star-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Luxury hotels and 5-star resorts</p>
+          <p>Premium stay, experience and destination-specific luxury searches that attract high-value guests.</p>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card-dark">
-          <span class="card-icon"><i class="bi bi-house-door-fill"></i></span>
-          <h3>Boutique Hotels</h3>
-          <p>SEO for boutique properties that compete on character and experience - ranking for unique stay searches, design hotel queries, and neighbourhood-based searches where personality and distinctiveness drive booking decisions.</p>
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-house-heart-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Boutique hotels</p>
+          <p>Unique stay, design hotel and neighbourhood searches where character drives the booking decision.</p>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card-dark">
-          <span class="card-icon"><i class="bi bi-building"></i></span>
-          <h3>Business Hotels</h3>
-          <p>Corporate travel SEO targeting business travellers, conference venue searches, extended stay queries, and proximity-to-office-park keywords that drive weekday occupancy and corporate account development.</p>
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-briefcase-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Business hotels</p>
+          <p>Corporate travel, conference venue and extended stay searches that drive weekday occupancy.</p>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card-dark">
-          <span class="card-icon"><i class="bi bi-brightness-high"></i></span>
-          <h3>Resorts &amp; Nature Properties</h3>
-          <p><strong>SEO for resorts</strong> in Kerala's hill stations, backwaters, and nature destinations - ranking for experience-based searches like "eco resort in Wayanad" or "houseboat stay in Alleppey" that attract high-intent leisure travellers.</p>
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-brightness-high-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Resorts and nature properties</p>
+          <p><strong>SEO for resorts</strong> in hill stations and backwaters, for searches like "eco resort in Wayanad" or "houseboat stay in Alleppey".</p>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card-dark">
-          <span class="card-icon"><i class="bi bi-cup-straw"></i></span>
-          <h3>Homestays &amp; Villas</h3>
-          <p>SEO for independent homestays, heritage homes, and private villas - ranking for authentic experience searches and local culture queries that attract the growing segment of travellers seeking alternatives to standard hotel accommodation.</p>
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-house-door-fill" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Homestays and villas</p>
+          <p>Authentic experience and local culture searches from travellers looking beyond standard hotels.</p>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card-dark">
-          <span class="card-icon"><i class="bi bi-building"></i></span>
-          <h3>Budget Hotels &amp; Guesthouses</h3>
-          <p>Competitive SEO for budget properties targeting price-conscious travellers, backpackers, and domestic tourists - ranking for value accommodation searches while building the review profile and local visibility that drives consistent occupancy.</p>
+        <div class="bam-card">
+          <span class="card-icon"><i class="bi bi-building" aria-hidden="true"></i></span>
+          <p class="seo-card-title">Budget hotels and guesthouses</p>
+          <p>Value accommodation searches from domestic tourists and backpackers, backed by reviews and local visibility.</p>
         </div>
       </div>
+    </div>
+    <div class="text-center mt-5 reveal">
+      <a href="../case-studies.html" class="btn bam-btn-outline px-5 py-3">See our case studies →</a>
     </div>
   </div>
 </section>
 
-<!-- MICRO CTA 3 — Gold -->
-<div class="micro-cta">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <div>
-          <p class="mc-headline">Performance-Based Hotel SEO - Pay for Results, Not Promises</p>
-          <p class="mc-sub">Our fee is tied to ranking improvements, organic traffic growth, and direct booking increases.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-gold px-4 py-2">Start My Hotel SEO &#8594;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 12 — FAQ -->
-<section class="bam-section bg-cream2">
-  <div class="container" style="max-width:800px;">
+<!-- SECTION 11 — FAQ -->
+<section class="bam-section bg-cream2" id="faq">
+  <div class="container gads-faq-wrap">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Common Questions</span>
-      <h2 class="section-title">Frequently Asked Questions About <em>SEO for Hotels</em></h2>
+      <h2 class="section-title">Frequently Asked Questions About SEO for Hotels</h2>
+      <div class="section-divider center"></div>
     </div>
 
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Why is SEO important for hotels?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a"><strong>SEO for hotels</strong> is critical because over 70% of accommodation searches start on Google. When travellers search for "hotels in [city]", "resorts near [destination]", or "boutique hotel with [amenity] in Kerala", the properties that appear on page one capture the vast majority of those bookings. Without hotel SEO, your property is invisible to this high-intent audience and entirely dependent on OTAs - which charge 15 to 30% commission on every booking they deliver. Hotel SEO services build the organic visibility that drives direct bookings at zero commission cost, significantly improving your revenue per booking over time.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">Why is SEO important for hotels?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><strong>SEO for hotels</strong> is critical because over 70% of accommodation searches start on Google. When travellers search for "hotels in [city]", "resorts near [destination]", or "boutique hotel with [amenity] in Kerala", the properties that appear on page one capture the vast majority of those bookings. Without hotel SEO, your property is invisible to this high-intent audience and entirely dependent on OTAs - which charge 15 to 30% commission on every booking they deliver. Hotel SEO services build the organic visibility that drives direct bookings at zero commission cost, significantly improving your revenue per booking over time.</div>
     </div>
 
     <div class="bam-faq-item">
-      <button class="bam-faq-q">How long does hotel SEO take to show results?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Most hotels see initial Google Maps and local search ranking improvements within 2 to 3 months of starting a structured hotel SEO campaign. Meaningful increases in organic website traffic and measurable direct booking growth typically follow within 4 to 6 months. The exact timeline depends on your property's current SEO health, the competitiveness of your destination market, and the pace of execution. Our hotel SEO specialists will provide a realistic, data-backed timeline for your specific property during the free audit call.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">How long does hotel SEO take to show results?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">Most hotels see initial Google Maps and local search ranking improvements within 2 to 3 months of starting a structured hotel SEO campaign. Meaningful increases in organic website traffic and measurable direct booking growth typically follow within 4 to 6 months. The exact timeline depends on your property's current SEO health, the competitiveness of your destination market, and the pace of execution. Our hotel SEO specialists will provide a realistic, data-backed timeline for your specific property during the free audit call.</div>
     </div>
 
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Can hotel SEO actually increase direct bookings?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Yes - and this is the primary commercial goal of every hotel SEO campaign we run. When your hotel ranks prominently on Google for destination and experience-based searches, qualified travellers arrive directly at your website rather than discovering you through an OTA. A well-optimized hotel website then converts those organic visitors into direct reservations at zero commission cost. Our hotel SEO clients typically see direct bookings increase by 30 to 180% within 6 to 12 months of a structured campaign, with OTA dependency falling proportionally as organic direct booking volume grows.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">Can hotel SEO actually increase direct bookings?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">Yes - and this is the primary commercial goal of every hotel SEO campaign we run. When your hotel ranks prominently on Google for destination and experience-based searches, qualified travellers arrive directly at your website rather than discovering you through an OTA. A well-optimized hotel website then converts those organic visitors into direct reservations at zero commission cost. Our hotel SEO clients typically see direct bookings increase by 30 to 180% within 6 to 12 months of a structured campaign, with OTA dependency falling proportionally as organic direct booking volume grows.</div>
     </div>
 
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What is the cost of hotel SEO services?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Hotel SEO service cost depends on your property's size, current SEO health, the competitiveness of your destination market, and the scope of services required. A boutique hotel in a less competitive location requires a different investment than a resort competing against established OTA listings in a major tourist destination. Bamboost operates on a performance-based pricing model - meaning our fee is tied to measurable results rather than a fixed monthly retainer regardless of outcomes. Contact us for a free audit and a customised proposal with transparent pricing based on your specific property and goals.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">What is the cost of hotel SEO services?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">Hotel SEO service cost depends on your property's size, current SEO health, the competitiveness of your destination market, and the scope of services required. A boutique hotel in a less competitive location requires a different investment than a resort competing against established OTA listings in a major tourist destination. Bamboost operates on a performance-based pricing model - meaning our fee is tied to measurable results rather than a fixed monthly retainer regardless of outcomes. Contact us for a free audit and a customised proposal with transparent pricing based on your specific property and goals.</div>
     </div>
 
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What makes your hotel SEO different from general SEO?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">General SEO agencies apply the same strategy regardless of industry. Hotel SEO requires specific expertise in how travellers search, how the hospitality industry's competitive search landscape is structured, how Google Hotel Search and Google Business Profile factor into ranking, and how to optimize for the seasonal booking patterns and event-driven demand cycles that hotels experience. Our <strong>hotel SEO company</strong> combines this hospitality-specific knowledge with web development capability - ensuring we optimize both the ranking side and the conversion side of your direct booking strategy simultaneously.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">What makes your hotel SEO different from general SEO?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5">General SEO agencies apply the same strategy regardless of industry. Hotel SEO requires specific expertise in how travellers search, how the hospitality industry's competitive search landscape is structured, how Google Hotel Search and Google Business Profile factor into ranking, and how to optimize for the seasonal booking patterns and event-driven demand cycles that hotels experience. Our <strong>hotel SEO company</strong> combines this hospitality-specific knowledge with web development capability - ensuring we optimize both the ranking side and the conversion side of your direct booking strategy simultaneously.</div>
     </div>
 
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Do you provide hotel SEO for resorts and multi-location hotel groups?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Yes. We provide <strong>SEO for resorts</strong>, boutique hotel groups, and multi-location hotel chains across Kerala. Each property in a group gets a location-specific SEO strategy that targets the unique search queries relevant to its destination, property type, and guest profile. For hotel chains, we manage separate Google Business Profiles for each location while maintaining brand consistency and sharing SEO learnings across the portfolio. We also ensure no two properties within the same group compete against each other for the same keywords - maximizing the total organic booking volume across the entire portfolio.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">Do you provide hotel SEO for resorts and multi-location hotel groups?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">Yes. We provide <strong>SEO for resorts</strong>, boutique hotel groups, and multi-location hotel chains across Kerala. Each property in a group gets a location-specific SEO strategy that targets the unique search queries relevant to its destination, property type, and guest profile. For hotel chains, we manage separate Google Business Profiles for each location while maintaining brand consistency and sharing SEO learnings across the portfolio. We also ensure no two properties within the same group compete against each other for the same keywords - maximizing the total organic booking volume across the entire portfolio.</div>
     </div>
 
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Will hotel SEO help during off-season periods?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Yes - and this is one of the most valuable applications of hotel SEO. During peak season, most hotels fill rooms regardless of their Google visibility. The real ROI of hotel SEO is in the shoulder and off-season periods, where organic visibility for destination experiences, special interest travel, and domestic tourism searches keeps occupancy above base levels that would otherwise require expensive paid advertising to maintain. Our hotel content strategy specifically targets the year-round search queries that generate consistent bookings across every season - not just the high-demand periods where rooms fill themselves.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">Will hotel SEO help during off-season periods?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7">Yes - and this is one of the most valuable applications of hotel SEO. During peak season, most hotels fill rooms regardless of their Google visibility. The real ROI of hotel SEO is in the shoulder and off-season periods, where organic visibility for destination experiences, special interest travel, and domestic tourism searches keeps occupancy above base levels that would otherwise require expensive paid advertising to maintain. Our hotel content strategy specifically targets the year-round search queries that generate consistent bookings across every season - not just the high-demand periods where rooms fill themselves.</div>
     </div>
-
   </div>
 </section>
 
-<!-- FINAL CTA BANNER -->
-<section class="bam-cta bam-cta-v2 text-center">
+<!-- SECTION 12 — FINAL CTA -->
+<section class="bam-cta bam-cta-v2 text-center" id="final-cta">
   <div class="container">
     <div class="cta-card">
       <h2>Ready to Grow Your Hotel With Expert <em style="color:var(--g5);font-style:italic;">SEO for Hotels</em>?</h2>
-      <p>Let's build the organic engine that ranks you higher, fills more rooms, and reduces your dependency on OTA commissions.</p>
+      <p>Let's build the organic engine that ranks you higher, fills more rooms and reduces your dependency on OTA commissions. Start with a free hotel SEO audit.</p>
       <div class="d-flex justify-content-center flex-wrap gap-3">
-        <a href="../contact.html" class="btn bam-btn-green px-5 py-3">Book Free Strategy Call &#8594;</a>
+        <a href="../contact.html" class="btn bam-btn-ghost px-5 py-3">Get my free hotel SEO audit</a>
+        <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20hotel%20SEO%20audit" class="btn bam-btn-outline px-5 py-3" target="_blank" rel="noopener" data-link-location="hotel_final_cta"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp us</a>
       </div>
     </div>
   </div>
 </section>
 
+</main>
+
+<!-- MOBILE STICKY CTA -->
+<div class="gads-sticky-cta seo-sticky-cta" id="seoStickyCta">
+  <a href="tel:+919090209054" class="btn bam-btn-outline" data-link-location="sticky_mobile"><i class="bi bi-telephone" aria-hidden="true"></i> Call</a>
+  <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20hotel%20SEO%20audit" class="btn bam-btn-outline" target="_blank" rel="noopener" data-link-location="sticky_mobile"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+  <a href="../contact.html" class="btn bam-btn-green">Free audit</a>
+</div>
+
+<!-- FOOTER -->
 <footer class="bam-footer pt-5 pb-3">
   <div class="container">
     <div class="row g-4 mb-4">
       <div class="col-lg-4 col-md-6">
-        <a class="bam-logo footer-logo d-inline-block mb-3" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784"></a>
+        <a class="bam-logo footer-logo d-inline-block mb-3" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784" loading="lazy"></a>
         <p class="footer-desc">Bamboost LLP: SEO first, with web development and Google Ads, from Kozhikode. We build deep digital roots that drive steady, lasting growth, just like bamboo.</p>
         <div class="d-flex gap-2 mt-3">
          <a href="https://www.facebook.com/profile.php?id=61574353935492" class="social-btn" aria-label="Facebook">f</a>
@@ -868,10 +838,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h6 class="footer-heading">Services</h6>
         <ul class="footer-links">
           <li><a href="../best-seo-company-in-kerala.html">SEO</a></li>
-          <li><a href="../services/local-seo-services.html">Local SEO</a></li>
-          <li><a href="../services/on-page-seo-services.html">On-Page SEO</a></li>
-          <li><a href="../services/off-page-seo-services.html">Off-Page SEO</a></li>
-          <li><a href="../services/technical-seo-services.html">Technical SEO</a></li>
+          <li><a href="local-seo-services.html">Local SEO</a></li>
+          <li><a href="on-page-seo-services.html">On-Page SEO</a></li>
+          <li><a href="off-page-seo-services.html">Off-Page SEO</a></li>
+          <li><a href="technical-seo-services.html">Technical SEO</a></li>
           <li><a href="../best-web-development-company-in-kerala.html">Web Development</a></li>
           <li><a href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
         </ul>
@@ -879,16 +849,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Industries</h6>
         <ul class="footer-links">
-          <li><a href="../services/seo-for-educational-institutes.html">Education</a></li>
-          <li><a href="../services/ecommerce-seo-services.html">Ecommerce</a></li>
-          <li><a href="../services/seo-for-real-estate.html">Real Estate</a></li>
-          <li><a href="../services/seo-for-hotels.html">Hotel</a></li>
+          <li><a href="seo-for-educational-institutes.html">Education</a></li>
+          <li><a href="seo-for-hotels.html">Hotel</a></li>
+          <li><a href="ecommerce-seo-services.html">Ecommerce</a></li>
+          <li><a href="seo-for-real-estate.html">Real Estate</a></li>
         </ul>
       </div>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Company</h6>
         <ul class="footer-links">
-           <li><a href="../about.html">About Us</a></li>
+          <li><a href="../about.html">About Us</a></li>
           <li><a href="../case-studies.html">Case Studies</a></li>
           <li><a href="../blog.html">Blog</a></li>
           <li><a href="../frequently-asked-questions.html">FAQ's</a></li>
@@ -911,7 +881,47 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 </footer>
+
 <script src="../assets/js/bootstrap.bundle.min.js"></script>
 <script src="../assets/js/main.js"></script>
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+
+  // Conversion-intent tracking (GTM Custom Event triggers)
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('a');
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var location = el.getAttribute('data-link-location') || '';
+    if (href.indexOf('tel:') === 0) {
+      window.dataLayer.push({ event: 'click_call', link_location: location });
+    } else if (href.indexOf('https://wa.me/') === 0) {
+      window.dataLayer.push({ event: 'click_whatsapp', link_location: location });
+    }
+  });
+
+  // Keep aria-expanded in sync with the shared FAQ accordion in main.js
+  document.querySelectorAll('.bam-faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      document.querySelectorAll('.bam-faq-item').forEach(function (item) {
+        var btn = item.querySelector('.bam-faq-q');
+        if (btn) btn.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+      });
+    });
+  });
+
+  // Mobile sticky CTA: show after the hero, hide while the final CTA is on screen
+  var sticky = document.getElementById('seoStickyCta');
+  var heroCtas = document.getElementById('heroCtas');
+  var finalCta = document.getElementById('final-cta');
+  if (sticky && heroCtas && finalCta && 'IntersectionObserver' in window) {
+    var heroVisible = true, ctaVisible = false;
+    var update = function () { sticky.classList.toggle('show', !heroVisible && !ctaVisible); };
+    new IntersectionObserver(function (en) { heroVisible = en[0].isIntersecting; update(); }).observe(heroCtas);
+    new IntersectionObserver(function (en) { ctaVisible = en[0].isIntersecting; update(); }).observe(finalCta);
+  }
+})();
+</script>
 </body>
 </html>
