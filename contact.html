@@ -140,7 +140,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <label class="form-label" for="business">Business Name *</label>
               <div class="form-field-icon">
                 <i class="bi bi-building"></i>
-                <input type="text" class="form-control" id="business" name="entry.40326543" placeholder="Enter your company name">
+                <input type="text" class="form-control" id="business" name="entry.40326543" placeholder="Enter your company name" required>
               </div>
             </div>
             <div class="col-12">
@@ -149,7 +149,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <i class="bi bi-layers"></i>
                 <select class="form-select" id="service" name="entry.1702953462">
                   <option value="">— Select a Service —</option>
-                  <option>SEO</option><option>Web Development</option><option>SEO + Web Development</option><option>Not Sure Yet</option>
+                  <!-- values must match the Google Form's Service options exactly, or Google drops the submission -->
+                  <option value="SEO (Search Engine Optimization)">SEO</option><option value="Web Development">Web Development</option><option value="Google Ads">Google Ads</option><option value="All">All Services</option><option value="">Not Sure Yet</option>
                 </select>
               </div>
             </div>
@@ -260,18 +261,21 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
   formData.append("entry.1702953462", document.getElementById("service").value);
   formData.append("entry.1531124645", document.getElementById("msg").value);
 
+  // no-cors hides Google's reply, so a rejected submission still resolves;
+  // keep the fields above in step with the Google Form (required fields, Service options)
   fetch("https://docs.google.com/forms/d/e/1FAIpQLScsItvNV2zVcysWJI5PHCMkiM7Zk1Xe2k6PW7_BrQjR6oLKAw/formResponse", {
     method: "POST",
     mode: "no-cors",
     body: formData
-  });
-
-  // Force success after small delay
-  setTimeout(() => {
+  }).then(() => {
     document.getElementById("successMsg").style.display = "block";
     document.getElementById("contactForm").reset();
-    submitBtn.innerText = "";
-  }, 800);
+  }).catch(() => {
+    alert("Sorry, your request could not be sent. Please call or WhatsApp us instead.");
+  }).finally(() => {
+    submitBtn.innerHTML = "Book My Free Consultation &#8594;";
+    submitBtn.disabled = false;
+  });
 });
 </script>
 <script src="assets/js/bootstrap.bundle.min.js"></script>

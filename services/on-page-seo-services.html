@@ -126,16 +126,27 @@ src="https://www.facebook.com/tr?id=3891606284476113&ev=PageView&noscript=1"
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 <link rel="stylesheet" href="../assets/css/style.min.css">
 
+<style>
+/* Extends the shared .seo-page design (style.min.css) */
+.svc-subhead{font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin:0 0 .6rem}
+.svc-subhead.mt{margin-top:1.4rem}
+.svc-stat{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.4rem 1rem;text-align:center;height:100%}
+.svc-stat .stat-num-dark{font-size:2rem}
+.svc-stat .stat-label{display:block;margin-top:.3rem}
+.svc-quote{font-family:var(--serif);font-size:1.05rem;font-style:italic;color:var(--g1);line-height:1.6;margin:0}
+@media(min-width:992px){.seo-sticky-cta{display:none!important}}
+</style>
 </head>
-<body>
+
+<body class="seo-page">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T7ZBWLQ5"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
- 
+<!-- NAVIGATION -->
 <nav class="navbar navbar-expand-lg fixed-top bam-nav">
   <div class="container">
-    <a class="navbar-brand bam-logo" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></a>
+    <a class="navbar-brand bam-logo" href="/"><picture><source srcset="../assets/images/bamboost-logo-bg-rm.webp" type="image/webp"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></picture></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -144,14 +155,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown">Services</a>
+          <a class="nav-link dropdown-toggle active" href="../services.html" role="button" data-bs-toggle="dropdown">Services</a>
           <ul class="dropdown-menu bam-dropdown">
-            <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO) </a></li>
+            <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO)</a></li>
+            <li><a class="dropdown-item" href="technical-seo-services.html">Technical SEO</a></li>
+            <li><a class="dropdown-item active" href="on-page-seo-services.html">On-Page SEO</a></li>
+            <li><a class="dropdown-item" href="off-page-seo-services.html">Off-Page SEO</a></li>
+            <li><a class="dropdown-item" href="local-seo-services.html">Local SEO</a></li>
             <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="../services/seo-for-educational-institutes.html">Education SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-hotels.html">Hotel SEO</a></li>
-            <li><a class="dropdown-item" href="../services/ecommerce-seo-services.html">Ecommerce SEO</a></li>
-            <li><a class="dropdown-item" href="../services/seo-for-real-estate.html">Real Estate SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-educational-institutes.html">Education SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-hotels.html">Hotel SEO</a></li>
+            <li><a class="dropdown-item" href="ecommerce-seo-services.html">Ecommerce SEO</a></li>
+            <li><a class="dropdown-item" href="seo-for-real-estate.html">Real Estate SEO</a></li>
             <li><hr class="dropdown-divider"></li>
             <li><a class="dropdown-item" href="../best-web-development-company-in-kerala.html">Web Development</a></li>
             <li><a class="dropdown-item" href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
@@ -168,83 +183,92 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </nav>
 
-<!-- SECTION 1 — HERO -->
-<section class="bam-hero bam-hero-v2">
+<main>
+
+<!-- HERO -->
+<section class="bam-hero bam-hero-v2 seo-hero" id="top">
   <div class="container position-relative">
-    <div class="bam-hero-content">
-      <div class="hero-v2-breadcrumb"><a href="../">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>On-Page SEO Services</span></div>
-      <span class="hero-v2-badge"><span class="hero-v2-badge-dot"></span>On-Page SEO - Kerala</span>
-      <h1>Expert <em>On-Page SEO Services</em> - Improve Rankings, Performance &amp; Conversions</h1>
-      <p class="lead">We optimize every on-page element Google evaluates — content, metadata, and internal linking — turning underperforming pages into consistent sources of organic traffic.</p>
-      <div class="hero-v2-cta-row">
-        <a href="../contact.html" class="btn bam-btn-green px-5 py-3">Get Free On-Page SEO Audit <i class="bi bi-arrow-right"></i></a>
-        <a href="../contact.html" class="btn bam-btn-outline px-5 py-3">Book Free Strategy Call</a>
+    <div class="seo-hero-grid">
+      <div class="seo-hero-content">
+        <div class="hero-v2-breadcrumb"><a href="https://bamboost.in/">Home</a><span>›</span><a href="../services.html">Services</a><span>›</span><span>On-Page SEO Services</span></div>
+        <h1>Expert On-Page SEO Services to Improve Rankings, Performance &amp; Conversions</h1>
+        <p class="lead">We optimize every on-page element Google evaluates — content, metadata, and internal linking — turning underperforming pages into consistent sources of organic traffic.</p>
+        <div class="seo-hero-ctas" id="heroCtas">
+          <a href="../contact.html" class="btn bam-btn-primary seo-hero-btn">Get Free On-Page SEO Audit <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20SEO%20audit" class="seo-hero-link" target="_blank" rel="noopener" data-link-location="onpage_hero"><span class="seo-hero-link-icon" aria-hidden="true"><i class="bi bi-whatsapp"></i></span>WhatsApp us</a>
+        </div>
       </div>
-      <div class="hero-v2-chip-row">
-        <span class="hero-v2-chip"><i class="bi bi-file-text"></i>Content Optimization</span>
-        <span class="hero-v2-chip"><i class="bi bi-tags"></i>Meta Tag Optimization</span>
-        <span class="hero-v2-chip"><i class="bi bi-link-45deg"></i>Internal Linking</span>
-        <span class="hero-v2-chip"><i class="bi bi-bullseye"></i>Search Intent</span>
+      <div class="seo-hero-media">
+        <img src="../assets/images/on-page-seo-service-kerala.webp" alt="On-page SEO checklist on a laptop covering title and meta tags, content optimisation, internal linking, heading structure and image optimisation" width="1448" height="1086" fetchpriority="high" decoding="async">
       </div>
+      <ul class="seo-hero-benefits" aria-label="What this service does for your business">
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-file-text"></i></span><span class="seo-hero-benefit-label">Content Optimization</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-tags"></i></span><span class="seo-hero-benefit-label">Meta Tag Optimization</span></li>
+        <li><span class="seo-hero-benefit-icon" aria-hidden="true"><i class="bi bi-link-45deg"></i></span><span class="seo-hero-benefit-label">Internal Linking</span></li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- SECTION 2 — PROBLEM / PAIN POINTS -->
-<section class="bam-section bg-white-custom">
-  <div class="container">
-    <div class="row g-5 align-items-start">
-      <div class="col-lg-4 reveal">
-        <span class="section-label">The Problem</span>
-        <h2 class="section-title">Why Your Website Isn't Ranking on Google - and What's Stopping It</h2>
-        <div class="section-divider"></div>
-        <p class="txt-body">Most businesses in Kerala have websites that look professional on the surface but are fundamentally invisible to Google. The problem isn't always competition - it's often the basic on-page structure that hasn't been set up correctly and a lack of <strong>SEO on page optimization</strong> that makes every other marketing effort less effective.</p>
-        <p class="txt-body mt-3">These are the most common issues we uncover when conducting an on-page SEO audit for new clients:</p>
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2 mt-4">Get a Free Audit &#8594;</a>
+<!-- PROBLEMS -->
+<section class="bam-section seo-problems" aria-labelledby="problems-title">
+  <div class="container position-relative">
+    <div class="text-center seo-problems-head reveal">
+      <h2 class="section-title seo-problems-title" id="problems-title">Why Your Website Isn't Ranking on Google - and What's Stopping It</h2>
+      <p class="txt-body mx-auto seo-problems-intro">Most businesses in Kerala have websites that look professional on the surface but are fundamentally invisible to Google. The problem isn't always competition - it's often the basic on-page structure that hasn't been set up correctly and a lack of <strong>SEO on page optimization</strong> that makes every other marketing effort less effective. These are the most common issues we uncover when conducting an on-page SEO audit for new clients:</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-search"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Wrong Keywords Targeting the Wrong Pages</h3>
+            <p class="seo-pcard-text">Pages targeting broad keywords they can't compete for, or targeting the wrong keyword entirely - meaning Google ranks your pages for searches that never convert into customers or enquiries.</p>
+          </div>
+        </div>
       </div>
-      <div class="col-lg-8">
-        <div class="row g-3">
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-search"></i> Problem 1</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Wrong Keywords Targeting the Wrong Pages</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Pages targeting broad keywords they can't compete for, or targeting the wrong keyword entirely - meaning Google ranks your pages for searches that never convert into customers or enquiries.</p>
-            </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-file-earmark-text"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Thin or Duplicate Content</h3>
+            <p class="seo-pcard-text">Pages with too little content, copy-pasted text, or multiple pages targeting the same keywords confuse Google and prevent any individual page from ranking well for competitive search queries.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-file-earmark-text"></i> Problem 2</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Thin or Duplicate Content</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Pages with too little content, copy-pasted text, or multiple pages targeting the same keywords confuse Google and prevent any individual page from ranking well for competitive search queries.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-tags"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Missing or Poorly Written Meta Tags</h3>
+            <p class="seo-pcard-text">Title tags that are too long, too short, or missing keywords entirely. Meta descriptions that don't entice clicks. These directly affect both your Google Search ranking and the click-through rate of every listing you do appear for.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-tags"></i> Problem 3</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Missing or Poorly Written Meta Tags</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Title tags that are too long, too short, or missing keywords entirely. Meta descriptions that don't entice clicks. These directly affect both your Google Search ranking and the click-through rate of every listing you do appear for.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-lightning-charge"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">Slow Page Speed &amp; Poor User Experience</h3>
+            <p class="seo-pcard-text">Pages that take more than 3 seconds to load lose 53% of mobile visitors before they even see your content. Google uses Core Web Vitals as a direct ranking signal, meaning slow pages are penalized in Search results.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-lightning-charge"></i> Problem 4</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">Slow Page Speed &amp; Poor User Experience</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Pages that take more than 3 seconds to load lose 53% of mobile visitors before they even see your content. Google uses Core Web Vitals as a direct ranking signal, meaning slow pages are penalized in Search results.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-link-45deg"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">No Internal Linking Structure</h3>
+            <p class="seo-pcard-text">Websites with pages that link to nothing and are linked from nowhere waste the authority your homepage and popular pages accumulate. Without intelligent internal linking, your most important pages receive no ranking signals from the rest of your site.</p>
           </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-link-45deg"></i> Problem 5</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">No Internal Linking Structure</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Websites with pages that link to nothing and are linked from nowhere waste the authority your homepage and popular pages accumulate. Without intelligent internal linking, your most important pages receive no ranking signals from the rest of your site.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 reveal">
-            <div class="box-warn">
-              <span class="txt-warn-label"><i class="bi bi-graph-down"></i> Problem 6</span>
-              <h4 style="font-size:0.95rem;font-weight:700;color:#1a1a1a;margin:0.4rem 0 0.3rem;">High Bounce Rate, Low Conversions</h4>
-              <p style="font-size:0.82rem;color:#555;margin:0;line-height:1.65;">Traffic that arrives and immediately leaves signals to Google that your page doesn't satisfy search intent - which pushes rankings down further. Pages that rank but don't convert waste every organic visitor you do attract.</p>
-            </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="seo-pcard">
+          <span class="seo-pcard-icon" aria-hidden="true"><i class="bi bi-graph-down"></i></span>
+          <div>
+            <h3 class="seo-pcard-title">High Bounce Rate, Low Conversions</h3>
+            <p class="seo-pcard-text">Traffic that arrives and immediately leaves signals to Google that your page doesn't satisfy search intent - which pushes rankings down further. Pages that rank but don't convert waste every organic visitor you do attract.</p>
           </div>
         </div>
       </div>
@@ -252,47 +276,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 3 — SOLUTION / POSITIONING  -->
-<section class="bam-section bg-dark-green">
+<section class="bam-section bg-cream2">
   <div class="container">
     <div class="row g-5 align-items-center">
       <div class="col-lg-5 reveal">
-        <span class="section-label">Our Solution</span>
-        <h2 class="section-title light">How <em>On-Page SEO</em> Fixes Your Rankings</h2>
+        
+        <h2 class="section-title">How On-Page SEO Fixes Your Rankings</h2>
         <div class="section-divider"></div>
-        <p class="txt-muted-hero">Bamboost is not a generic SEO agency. We are positioned as an on-page SEO company that combines Search Engine Optimization expertise with web development capability - because the most common reason websites fail to rank is that their on-page structure, content quality, and technical performance haven't been properly engineered for Google Search.</p>
-        <p class="txt-muted-hero mt-3">Our <strong>on-page SEO services</strong> go beyond simple meta tag tweaks. We conduct a full <strong>on-page SEO audit</strong> of your website, fix every structural and content issue identified, and ensure that every page signals its relevance and value clearly to both Google and your visitors - improving rankings, reducing bounce rate, and increasing the percentage of visitors who become enquiries or customers.</p>
+        <p class="txt-body">Bamboost is not a generic SEO agency. We are positioned as an on-page SEO company that combines Search Engine Optimization expertise with web development capability - because the most common reason websites fail to rank is that their on-page structure, content quality, and technical performance haven't been properly engineered for Google Search.</p>
+        <p class="txt-body mt-3">Our <strong>on-page SEO services</strong> go beyond simple meta tag tweaks. We conduct a full <strong>on-page SEO audit</strong> of your website, fix every structural and content issue identified, and ensure that every page signals its relevance and value clearly to both Google and your visitors - improving rankings, reducing bounce rate, and increasing the percentage of visitors who become enquiries or customers.</p>
         <div class="d-flex flex-wrap gap-3 mt-4">
-          <a href="../best-seo-company-in-kerala.html" class="btn bam-btn-ghost px-4 py-2">See All SEO Services</a>
+          <a href="../best-seo-company-in-kerala.html" class="btn bam-btn-outline px-4 py-2">See All SEO Services</a>
         </div>
       </div>
       <div class="col-lg-7 reveal">
-        <div class="row g-3">
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-search"></i></span>
-              <h5>Audit Every Page</h5>
+        <div class="row g-3 justify-content-center">
+          <div class="col-sm-6">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-search"></i></span>
+              <p class="seo-card-title">Audit Every Page</p>
               <p>A full on-page SEO audit identifies every ranking barrier across your entire website - keyword gaps, content issues, meta tag problems, and structural weaknesses.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-pencil-square"></i></span>
-              <h5>Optimize Content &amp; Keywords</h5>
+          <div class="col-sm-6">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-pencil-square"></i></span>
+              <p class="seo-card-title">Optimize Content &amp; Keywords</p>
               <p>We align every page's content with the exact search intent of your target audience, improving relevance signals that directly lift keyword rankings in Google Search.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-lightning-charge-fill"></i></span>
-              <h5>Improve Performance</h5>
+          <div class="col-sm-6">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-lightning-charge-fill"></i></span>
+              <p class="seo-card-title">Improve Performance</p>
               <p>Page speed, Core Web Vitals, and user experience improvements that simultaneously boost rankings and reduce the bounce rate that costs you conversions.</p>
             </div>
           </div>
-          <div class="col-6">
-            <div class="why-point">
-              <span class="wi"><i class="bi bi-graph-up-arrow"></i></span>
-              <h5>Increase Conversions</h5>
+          <div class="col-sm-6">
+            <div class="bam-card">
+              <span class="card-icon"><i class="bi bi-graph-up-arrow"></i></span>
+              <p class="seo-card-title">Increase Conversions</p>
               <p>Optimized content structure, clear calls-to-action, and improved user experience that turns more of your organic visitors into qualified leads and customers.</p>
             </div>
           </div>
@@ -302,41 +325,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- MICRO CTA 1 -->
-<div class="micro-cta">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <span class="mc-icon"><i class="bi bi-clipboard-check"></i></span>
-        <div>
-          <p class="mc-headline">Find Out Exactly What's Preventing Your Website from Ranking on Google</p>
-          <p class="mc-sub">Get a free on-page SEO audit - we'll identify every issue on your website that is costing you rankings, traffic, and conversions.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-green px-4 py-2">Get Free Audit &#8594;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 4 — WHAT IS ON-PAGE SEO -->
-<section class="bam-section bg-cream2">
+<section class="bam-section bg-white-custom">
   <div class="container">
     <div class="row g-5 align-items-start">
       <div class="col-lg-6 reveal">
-        <span class="section-label">Understanding On-Page SEO</span>
-        <h2 class="section-title">What Are <em>On-Page SEO Services</em> and Why Do They Determine Your Rankings?</h2>
+        
+        <h2 class="section-title">What Are On-Page SEO Services and Why Do They Determine Your Rankings?</h2>
         <div class="section-divider"></div>
-        <h3 style="font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin-bottom:0.6rem;">What On-Page SEO Actually Is</h3>
+        <h3 class="svc-subhead">What On-Page SEO Actually Is</h3>
         <p class="txt-body">On-page SEO includes all optimizations made directly on your website, unlike off-page SEO which focuses on external factors. Google evaluates multiple on-page signals such as content relevance, quality, headings, meta tags, page speed, and mobile performance to decide rankings. When optimized properly, these elements help search engines clearly understand your page and rank it for the right queries without them, even strong backlinks may not deliver results.</p>
-        <h3 style="font-family:var(--serif);font-size:1.15rem;color:var(--g2);font-weight:700;margin:1.4rem 0 0.6rem;">Why It Matters for Your Business</h3>
+        <h3 class="svc-subhead mt">Why It Matters for Your Business</h3>
         <p class="txt-body">On-page SEO is crucial for turning your website into a consistent source of organic traffic and leads. As part of a <a href="../services.html">full SEO service</a>, it strengthens overall SEO performance by improving how pages rank and convert. Well-optimized pages not only perform better in search results but also enhance the effectiveness of backlinks and paid campaigns like Google Ads.</p>
       </div>
       <div class="col-lg-6 reveal">
-        <div class="what-box mb-3">
-          <blockquote>On-page SEO is the foundation that everything else is built on. Get it right, and every other investment in your website compounds in value.</blockquote>
-        </div>
+        <div class="box-green-soft seo-ai-item mb-3"><p class="svc-quote">On-page SEO is the foundation that everything else is built on. Get it right, and every other investment in your website compounds in value.</p></div>
         <!-- On-page factors visual breakdown -->
         <div style="background:var(--cream2);border:1px solid rgba(45,106,79,0.1);border-radius:18px;padding:1.6rem;">
           <h5 style="font-family:var(--serif);font-size:1rem;color:var(--g2);font-weight:700;margin-bottom:1rem;">&#128269; What Google Evaluates On Your Pages</h5>
@@ -355,15 +357,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 5 — KEY BENEFITS -->
-<section class="bam-section bg-white-custom">
+<section class="bam-section bg-cream2">
   <div class="container">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Business Outcomes</span>
-      <h2 class="section-title">What <em>On-Page SEO Optimization</em> Delivers for Your Business</h2>
-      <p class="text-muted mx-auto" style="max-width:580px;font-size:0.95rem;">Our <strong><a href="../best-seo-company-in-kerala.html">SEO company</a></strong> measures success in business outcomes, not just technical improvements - higher rankings, more qualified traffic, and more customers from your existing website.</p>
+      
+      <h2 class="section-title">What On-Page SEO Optimization Delivers for Your Business</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Our <strong><a href="../best-seo-company-in-kerala.html">SEO company</a></strong> measures success in business outcomes, not just technical improvements - higher rankings, more qualified traffic, and more customers from your existing website.</p>
     </div>
-    <div class="row g-4">
+    <div class="row g-4 justify-content-center">
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
           <span class="card-icon"><i class="bi bi-trophy-fill"></i></span>
@@ -410,15 +412,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 6 — ON-PAGE SEO SERVICES (CORE) -->
-<section class="bam-section bg-cream2">
+<section class="bam-section bg-white-custom">
   <div class="container">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Our On-Page SEO Services</span>
-      <h2 class="section-title">Complete <em>On-Page SEO Services</em> - Every Element That Affects Your Rankings</h2>
-      <p class="text-muted mx-auto" style="max-width:640px;font-size:0.95rem;">Our <strong>website optimization SEO</strong> approach covers every on-page factor that Google evaluates when ranking your website - from the technical signals search engines use to the content quality signals that determine whether your pages deserve top positions.</p>
+      
+      <h2 class="section-title">Complete On-Page SEO Services - Every Element That Affects Your Rankings</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Our <strong>website optimization SEO</strong> approach covers every on-page factor that Google evaluates when ranking your website - from the technical signals search engines use to the content quality signals that determine whether your pages deserve top positions.</p>
     </div>
-    <div class="row g-4">
+    <div class="row g-4 justify-content-center">
       <div class="col-sm-6 col-lg-4 reveal">
         <div class="bam-card">
           <span class="card-icon"><i class="bi bi-search"></i></span>
@@ -487,20 +489,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 7 — SEO + WEB DEVELOPMENT ADVANTAGE -->
-<section class="bam-section bg-white-custom">
+<section class="bam-section bg-cream2">
   <div class="container">
     <div class="row g-5 align-items-start">
       <div class="col-lg-5 reveal">
-        <span class="section-label">Our Unique Advantage</span>
-        <h2 class="section-title">Why an <em>On-Page SEO + Web Development</em> Gets Better Results</h2>
+        
+        <h2 class="section-title">Why an On-Page SEO + Web Development Gets Better Results</h2>
         <div class="section-divider"></div>
         <p class="txt-body">Most SEO agencies optimize what they can see on a page - the content and meta tags - and stop there. But the most impactful on-page SEO improvements are often technical: page load speed, code efficiency, mobile rendering, and Core Web Vitals. These require web development expertise that most SEO-only agencies simply don't have in-house.</p>
         <p class="txt-body mt-3">Bamboost combines SEO with web development capability under one team. When we identify a page speed issue during your <strong>on-page SEO audit</strong>, we fix it at the code level - not just recommend someone else fix it. When we need to restructure a page's layout for better user experience and conversion optimization, we do it. This integrated capability consistently produces better ranking and conversion outcomes than SEO and development managed through separate vendors.</p>
         <a href="../best-web-development-company-in-kerala.html" class="btn bam-btn-primary px-5 py-3 mt-3">Explore Web Development &#8594;</a>
       </div>
       <div class="col-lg-7">
-        <div class="row g-3">
+        <div class="row g-3 justify-content-center">
           <div class="col-sm-6 reveal">
             <div class="bam-card">
               <span class="card-icon"><i class="bi bi-lightning-charge-fill"></i></span>
@@ -535,107 +536,78 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SECTION 8 — OUR PROCESS  -->
-<section class="bam-section bg-dark-green">
+<!-- PROCESS -->
+<section class="bam-section bg-white-custom process-section" id="how-we-work">
   <div class="container">
-    <div class="row g-5 align-items-start">
-      <div class="col-lg-4 reveal">
-        <span class="section-label">How We Work</span>
-        <h2 class="section-title light">Our <em>On-Page SEO</em> Process - Systematic, Transparent, Results-Driven</h2>
+    <div class="process-layout">
+      <div class="process-intro reveal">
+        <span class="section-label process-eyebrow">Our process</span>
+        <h2 class="section-title">Our On-Page SEO Process - Systematic, Transparent, Results-Driven</h2>
         <div class="section-divider"></div>
-        <p class="txt-muted-hero">Our on-page SEO methodology follows a structured, five-stage process that ensures every optimization decision is backed by data and every improvement is implemented with precision. Each stage builds on the previous one - creating a compounding effect where rankings, traffic, and conversions all improve together.</p>
-        <p class="txt-muted-hero mt-3">Every client receives full transparency at every stage: a detailed audit report before work begins, progress updates during implementation, and monthly performance tracking in Google Search Console and Google Analytics after launch.</p>
-        <a href="../contact.html" class="btn bam-btn-green px-4 py-2 mt-3">Start My On-Page SEO &#8594;</a>
+        <p class="txt-body process-lead">Our on-page SEO methodology follows a structured, five-stage process that ensures every optimization decision is backed by data and every improvement is implemented with precision. Each stage builds on the previous one - creating a compounding effect where rankings, traffic, and conversions all improve together.</p>
+        <a href="../contact.html" class="btn bam-btn-primary process-cta">Start with a free audit</a>
       </div>
-      <div class="col-lg-8">
-        <div class="process-step reveal">
-          <div class="step-num-box">01</div>
-          <div>
-            <h5>Comprehensive On-Page SEO Audit</h5>
-            <p>We start with a thorough <strong>on-page SEO audit</strong> using Google Search Console, Google Analytics, Ahrefs, and Screaming Frog to map every page on your website against its current keyword rankings, content quality, meta tag health, internal linking structure, page speed scores, and mobile usability. The audit report becomes the blueprint for every optimization that follows.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">02</div>
-          <div>
-            <h5>Keyword Research &amp; Intent Mapping</h5>
-            <p>We research every relevant keyword for your business, classify each by search intent (informational, navigational, or commercial), and map them to the most appropriate page on your website. Where no suitable page exists, we identify content creation opportunities. This mapping document ensures no valuable search query is left without an optimized page competing for it.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">03</div>
-          <div>
-            <h5>On-Page Optimization Execution</h5>
-            <p>We implement all identified optimizations systematically: rewriting or enhancing content to match search intent and keyword strategy, optimizing title tags and meta descriptions, fixing heading hierarchy, implementing schema markup, improving image alt text and compression, and optimizing URL structures with proper redirects where needed.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">04</div>
-          <div>
-            <h5>Technical &amp; Performance Improvements</h5>
-            <p>We address all technical on-page issues identified in the audit - improving page speed, Core Web Vitals scores, mobile performance, crawl depth, and internal linking architecture. Where issues require code-level changes, our web development team implements them directly - no dependency on separate vendors or slow implementation timelines.</p>
-          </div>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num-box">05</div>
-          <div>
-            <h5>Monitoring, Reporting &amp; Ongoing Optimization</h5>
-            <p>After implementation, we monitor keyword ranking changes in Google Search Console, track organic traffic improvements in Google Analytics, and measure conversion rate changes across optimized pages. Monthly reports show exactly which keywords improved, which pages are driving more traffic, and what optimizations we will focus on in the following month.</p>
-          </div>
-        </div>
+      <div class="process-main">
+        <ol class="process-grid">
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+              <span class="process-num" aria-hidden="true">01</span>
+            </div>
+            <p class="process-card-title">Comprehensive On-Page SEO Audit</p>
+            <p class="process-card-text">We start with a thorough <strong>on-page SEO audit</strong> using Google Search Console, Google Analytics, Ahrefs, and Screaming Frog to map every page on your website against its current keyword rankings, content quality, meta tag health, internal linking structure, page speed scores, and mobile usability. The audit report becomes the blueprint for every optimization that follows.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+              <span class="process-num" aria-hidden="true">02</span>
+            </div>
+            <p class="process-card-title">Keyword Research &amp; Intent Mapping</p>
+            <p class="process-card-text">We research every relevant keyword for your business, classify each by search intent (informational, navigational, or commercial), and map them to the most appropriate page on your website. Where no suitable page exists, we identify content creation opportunities. This mapping document ensures no valuable search query is left without an optimized page competing for it.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></span>
+              <span class="process-num" aria-hidden="true">03</span>
+            </div>
+            <p class="process-card-title">On-Page Optimization Execution</p>
+            <p class="process-card-text">We implement all identified optimizations systematically: rewriting or enhancing content to match search intent and keyword strategy, optimizing title tags and meta descriptions, fixing heading hierarchy, implementing schema markup, improving image alt text and compression, and optimizing URL structures with proper redirects where needed.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg></span>
+              <span class="process-num" aria-hidden="true">04</span>
+            </div>
+            <p class="process-card-title">Technical &amp; Performance Improvements</p>
+            <p class="process-card-text">We address all technical on-page issues identified in the audit - improving page speed, Core Web Vitals scores, mobile performance, crawl depth, and internal linking architecture. Where issues require code-level changes, our web development team implements them directly - no dependency on separate vendors or slow implementation timelines.</p>
+          </li>
+          <li class="process-card reveal">
+            <div class="process-card-top">
+              <span class="process-icon"><svg class="process-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5"/><path d="M12 16V7"/><path d="M17 16v-8"/></svg></span>
+              <span class="process-num" aria-hidden="true">05</span>
+            </div>
+            <p class="process-card-title">Monitoring, Reporting &amp; Ongoing Optimization</p>
+            <p class="process-card-text">After implementation, we monitor keyword ranking changes in Google Search Console, track organic traffic improvements in Google Analytics, and measure conversion rate changes across optimized pages. Monthly reports show exactly which keywords improved, which pages are driving more traffic, and what optimizations we will focus on in the following month.</p>
+          </li>
+        </ol>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SECTION 9 — CASE STUDIES POINTER -->
 <section class="bam-section bg-cream2">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="section-label">Real Results</span>
-      <h2 class="section-title">See What Our <em>On-Page SEO Services</em> Deliver</h2>
-      <p class="text-muted mx-auto" style="max-width:560px;font-size:0.95rem;">Every on-page SEO engagement is tracked via Google Search Console and Analytics, and reported to you monthly. Browse our case studies to see this in action.</p>
-    </div>
-    <div class="text-center">
-      <a href="../case-studies.html" class="btn bam-btn-primary px-5 py-3">View Case Studies &#8594;</a>
-    </div>
-  </div>
-</section>
-
-<!-- MICRO CTA 2 -->
-<div class="micro-cta mc-cream">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <span class="mc-icon"><i class="bi bi-graph-up-arrow"></i></span>
-        <div>
-          <p class="mc-headline">Want Rankings, Traffic, and Conversion Improvements Like These?</p>
-          <p class="mc-sub">Talk to our on-page SEO specialists today - get a custom strategy for your website and a clear timeline for results.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-primary px-4 py-2">Get My SEO Strategy &#8594;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 10 — WHY CHOOSE BAMBOOST -->
-<section class="bam-section bg-white-custom">
   <div class="container">
     <div class="row g-5 align-items-center">
       <div class="col-lg-5 reveal">
-        <span class="section-label">Why Bamboost</span>
-        <h2 class="section-title">Why Choose Bamboost as Your <em>On-Page SEO Company</em> in Kerala?</h2>
+        
+        <h2 class="section-title">Why Choose Bamboost as Your On-Page SEO Company in Kerala?</h2>
         <div class="section-divider"></div>
         <p class="txt-body">Most businesses that come to us have already tried on-page SEO through another agency or a freelancer. The common experience: some meta tags were updated, a few heading changes were made, and a report was delivered with little impact on actual rankings or traffic. Effective <strong>on page optimization</strong> requires significantly more depth than surface-level adjustments - and it requires web development capability to fix the technical issues that meta tags alone cannot address.</p>
         <p class="txt-body mt-3">Bamboost brings both disciplines under one team, backed by a performance-based pricing model that ties our success directly to yours. We don't just optimize pages - we optimize businesses' ability to be found on Google and convert that traffic into revenue.</p>
-        <div class="mission-box mt-4">
-          <p>"We optimize every element of your website that affects rankings, traffic, and conversions - then we track every improvement and report it transparently every month."</p>
-        </div>
+        <div class="box-green-soft seo-ai-item mt-4"><p class="svc-quote">"We optimize every element of your website that affects rankings, traffic, and conversions - then we track every improvement and report it transparently every month."</p></div>
       </div>
       <div class="col-lg-7">
-        <div class="row g-3">
+        <div class="row g-3 justify-content-center">
           <div class="col-sm-6 reveal">
             <div class="bam-card">
               <span class="card-icon"><i class="bi bi-bar-chart-line-fill"></i></span>
@@ -674,138 +646,130 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
     </div>
+  
+    <div class="text-center mt-5 reveal">
+      <a href="../case-studies.html" class="btn bam-btn-outline px-5 py-3">See our case studies →</a>
+    </div>
   </div>
 </section>
 
-<!-- SECTION 11 — INDUSTRIES WE SERVE  -->
-<section class="bam-section bg-dark-green">
+<section class="bam-section bg-white-custom">
   <div class="container">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Industries We Serve</span>
-      <h2 class="section-title light">On-Page SEO Services for <em>Every Business Type in Kerala</em></h2>
-      <p style="color:rgba(255,255,255,0.6);font-size:0.93rem;max-width:580px;margin:0.5rem auto 0;">Our <strong>on-page SEO services</strong> are tailored to the specific search landscape, buyer intent, and content requirements of your industry - not a generic checklist applied to every website regardless of context.</p>
+      
+      <h2 class="section-title">On-Page SEO Services for Every Business Type in Kerala</h2>
+      <div class="section-divider center"></div>
+      <p class="txt-body mx-auto seo-intro">Our <strong>on-page SEO services</strong> are tailored to the specific search landscape, buyer intent, and content requirements of your industry - not a generic checklist applied to every website regardless of context.</p>
     </div>
-    <div class="row g-3">
+    <div class="row g-3 justify-content-center">
       <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card-dark">
+        <div class="bam-card">
           <span class="card-icon"><i class="bi bi-cart-fill"></i></span>
           <h3>Ecommerce &amp; Online Stores</h3>
           <p>Product page optimization, category page SEO, product schema markup, and conversion optimization for ecommerce sites looking to rank product keywords and increase online sales from organic traffic.</p>
-          <a href="../services/ecommerce-seo-services.html" class="card-link-light">Ecommerce SEO &#8594;</a>
+          <a href="../services/ecommerce-seo-services.html" class="card-link">Ecommerce SEO &#8594;</a>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card-dark">
+        <div class="bam-card">
           <span class="card-icon"><i class="bi bi-geo-alt-fill"></i></span>
           <h3>Local Businesses &amp; Services</h3>
           <p>On-page optimization combined with local SEO for businesses serving specific geographic areas - ensuring you rank for "service in [city]" queries and capture local buyer traffic across Kerala.</p>
-          <a href="../services/local-seo-services.html" class="card-link-light">Local SEO &#8594;</a>
+          <a href="../services/local-seo-services.html" class="card-link">Local SEO &#8594;</a>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card-dark">
+        <div class="bam-card">
           <span class="card-icon"><i class="bi bi-mortarboard-fill"></i></span>
           <h3>Education &amp; EdTech</h3>
           <p>Course and admission page optimization, keyword mapping for student search queries, and content strategy that ranks your institution for the exact academic and vocational searches prospective students use.</p>
-          <a href="../services/seo-for-educational-institutes.html" class="card-link-light">Education SEO &#8594;</a>
+          <a href="../services/seo-for-educational-institutes.html" class="card-link">Education SEO &#8594;</a>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card-dark">
+        <div class="bam-card">
           <span class="card-icon"><i class="bi bi-house-door-fill"></i></span>
           <h3>Real Estate</h3>
           <p>Property listing page optimization, location-based keyword targeting, and schema markup for real estate websites - ensuring your properties rank for the exact search queries buyers and investors use when researching the Kerala property market.</p>
-          <a href="../services/seo-for-real-estate.html" class="card-link-light">Real Estate SEO &#8594;</a>
+          <a href="../services/seo-for-real-estate.html" class="card-link">Real Estate SEO &#8594;</a>
         </div>
       </div>
       <div class="col-sm-6 col-lg-4 reveal">
-        <div class="bam-card-dark">
+        <div class="bam-card">
           <span class="card-icon"><i class="bi bi-briefcase-fill"></i></span>
           <h3>Startups &amp; Tech Companies</h3>
           <p>On-page SEO for early-stage businesses that need to build organic visibility efficiently - focusing optimization effort on the highest-impact pages, targeting achievable keywords first, and building ranking momentum systematically.</p>
-          <a href="../contact.html" class="card-link-light">Startup SEO &#8594;</a>
+          <a href="../contact.html" class="card-link">Startup SEO &#8594;</a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- MICRO CTA 3 — Gold -->
-<div class="micro-cta">
-  <div class="container">
-    <div class="mc-inner">
-      <div class="mc-text">
-        <div>
-          <p class="mc-headline">Performance-Based On-Page SEO - Pay for Rankings, Not Reports</p>
-          <p class="mc-sub">Our fee is tied to measurable keyword ranking improvements and organic traffic growth.</p>
-        </div>
-      </div>
-      <div class="mc-actions">
-        <a href="../contact.html" class="btn bam-btn-gold px-4 py-2">Start My On-Page SEO &#8594;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- SECTION 12 — FAQ  -->
-<section class="bam-section bg-cream2">
-  <div class="container" style="max-width:800px;">
+<!-- FAQ -->
+<section class="bam-section bg-cream2" id="faq">
+  <div class="container gads-faq-wrap">
     <div class="text-center mb-5 reveal">
-      <span class="section-label">Common Questions</span>
-      <h2 class="section-title">Frequently Asked Questions About <em>On-Page SEO Services</em></h2>
+      <h2 class="section-title">Frequently Asked Questions About On-Page SEO Services</h2>
+      <div class="section-divider center"></div>
     </div>
 
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What are on-page SEO services?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a"><strong>On-page SEO services</strong> are the process of optimizing every element within your website pages so that Google can clearly understand, index, and rank them for relevant search queries. This covers content optimization, keyword mapping, meta title and description optimization, heading structure, internal linking, URL optimization, image alt text and compression, page speed, Core Web Vitals, schema markup, and mobile usability. Unlike off-page SEO which focuses on external backlinks and authority, on-page SEO optimizes everything directly within your control on your own website. A thorough <strong>on-page SEO audit</strong> typically reveals multiple structural and content issues that, once fixed, produce measurable ranking improvements within 4 to 8 weeks.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">What are on-page SEO services?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><strong>On-page SEO services</strong> are the process of optimizing every element within your website pages so that Google can clearly understand, index, and rank them for relevant search queries. This covers content optimization, keyword mapping, meta title and description optimization, heading structure, internal linking, URL optimization, image alt text and compression, page speed, Core Web Vitals, schema markup, and mobile usability. Unlike off-page SEO which focuses on external backlinks and authority, on-page SEO optimizes everything directly within your control on your own website. A thorough <strong>on-page SEO audit</strong> typically reveals multiple structural and content issues that, once fixed, produce measurable ranking improvements within 4 to 8 weeks.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">How long does on-page SEO take to improve rankings?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Most websites see measurable keyword ranking improvements within 4 to 8 weeks of completing a full on-page SEO implementation. Pages targeting lower-competition keywords with strong content can move into the top 10 faster, while highly competitive queries take longer. The timeline depends on your website's current SEO health, the competitiveness of your target keywords, and how quickly Google recrawls updated pages after implementation. Google Search Console typically shows ranking changes within 2 to 4 weeks of a page being recrawled and reindexed. Our team monitors ranking changes and reports every movement in your monthly performance report.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">How long does on-page SEO take to improve rankings?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">Most websites see measurable keyword ranking improvements within 4 to 8 weeks of completing a full on-page SEO implementation. Pages targeting lower-competition keywords with strong content can move into the top 10 faster, while highly competitive queries take longer. The timeline depends on your website's current SEO health, the competitiveness of your target keywords, and how quickly Google recrawls updated pages after implementation. Google Search Console typically shows ranking changes within 2 to 4 weeks of a page being recrawled and reindexed. Our team monitors ranking changes and reports every movement in your monthly performance report.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What is included in an on-page SEO audit?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">A comprehensive <strong>on-page SEO audit</strong> from Bamboost covers: keyword alignment analysis across all key pages, meta title and description review and optimization recommendations, heading hierarchy (H1-H6) assessment, content quality and depth evaluation against top-ranking competitors, internal linking structure map, URL structure review, image optimization assessment (alt text, file size, format), page speed and Core Web Vitals scoring, mobile usability report, schema markup opportunities, duplicate content identification, and crawlability/indexation status. The audit report includes a prioritized list of fixes ranked by expected ranking impact - so we address the highest-value improvements first.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">What is included in an on-page SEO audit?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">A comprehensive <strong>on-page SEO audit</strong> from Bamboost covers: keyword alignment analysis across all key pages, meta title and description review and optimization recommendations, heading hierarchy (H1-H6) assessment, content quality and depth evaluation against top-ranking competitors, internal linking structure map, URL structure review, image optimization assessment (alt text, file size, format), page speed and Core Web Vitals scoring, mobile usability report, schema markup opportunities, duplicate content identification, and crawlability/indexation status. The audit report includes a prioritized list of fixes ranked by expected ranking impact - so we address the highest-value improvements first.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Does on-page SEO actually improve rankings?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Yes - and it is often the fastest route to measurable ranking improvement for websites that haven't had structured <strong>SEO on page optimization</strong> previously. Many websites rank poorly not because they lack backlinks or domain authority, but because their on-page signals are misaligned - wrong keywords, thin content, missing meta tags, poor internal linking. Fixing these issues gives Google the clear signals it needs to rank pages appropriately, and the improvements are often visible within weeks of implementation. We track all ranking changes in Google Search Console so improvements are documented, verified, and reported to you monthly.</div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">Does on-page SEO actually improve rankings?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">Yes - and it is often the fastest route to measurable ranking improvement for websites that haven't had structured <strong>SEO on page optimization</strong> previously. Many websites rank poorly not because they lack backlinks or domain authority, but because their on-page signals are misaligned - wrong keywords, thin content, missing meta tags, poor internal linking. Fixing these issues gives Google the clear signals it needs to rank pages appropriately, and the improvements are often visible within weeks of implementation. We track all ranking changes in Google Search Console so improvements are documented, verified, and reported to you monthly.</div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">What is the difference between on-page and technical SEO?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">On-page SEO focuses on the visible, content-level elements of your web pages - what is written, how it is structured, and how keywords are used. Technical SEO focuses on the underlying infrastructure - site crawlability, indexation, server performance, and structural issues that affect how Google accesses your website. In practice, the two overlap significantly: page speed, Core Web Vitals, and schema markup are often considered both on-page and technical. Bamboost handles both under one team, which is why our on-page SEO service includes technical fixes that most SEO-only agencies can only recommend rather than implement. <a href="../services/technical-seo-services.html" style="color:var(--g3);font-weight:600;">Learn about our Technical SEO services &#8594;</a></div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">What is the difference between on-page and technical SEO?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5">On-page SEO focuses on the visible, content-level elements of your web pages - what is written, how it is structured, and how keywords are used. Technical SEO focuses on the underlying infrastructure - site crawlability, indexation, server performance, and structural issues that affect how Google accesses your website. In practice, the two overlap significantly: page speed, Core Web Vitals, and schema markup are often considered both on-page and technical. Bamboost handles both under one team, which is why our on-page SEO service includes technical fixes that most SEO-only agencies can only recommend rather than implement. <a href="../services/technical-seo-services.html" style="color:var(--g3);font-weight:600;">Learn about our Technical SEO services &#8594;</a></div>
     </div>
-
     <div class="bam-faq-item">
-      <button class="bam-faq-q">Do you offer on-page SEO for ecommerce websites?<span class="faq-toggle">+</span></button>
-      <div class="bam-faq-a">Yes. Ecommerce on-page SEO is one of our most in-demand services. Online stores have unique challenges: hundreds or thousands of product pages all needing individual optimization, category page SEO, product schema markup for rich results, duplicate content from product variants, and conversion optimization to turn organic visitors into buyers. Our ecommerce on-page SEO process prioritizes the highest-traffic, highest-revenue product and category pages first, delivering measurable ranking improvements and conversion rate gains. We work across Shopify, WooCommerce, Magento, and custom ecommerce platforms. <a href="../services/ecommerce-seo-services.html" style="color:var(--g3);font-weight:600;">See our ecommerce SEO services &#8594;</a></div>
+      <h3 class="gads-faq-h"><button type="button" class="bam-faq-q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">Do you offer on-page SEO for ecommerce websites?<span class="faq-toggle" aria-hidden="true">+</span></button></h3>
+      <div class="bam-faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">Yes. Ecommerce on-page SEO is one of our most in-demand services. Online stores have unique challenges: hundreds or thousands of product pages all needing individual optimization, category page SEO, product schema markup for rich results, duplicate content from product variants, and conversion optimization to turn organic visitors into buyers. Our ecommerce on-page SEO process prioritizes the highest-traffic, highest-revenue product and category pages first, delivering measurable ranking improvements and conversion rate gains. We work across Shopify, WooCommerce, Magento, and custom ecommerce platforms. <a href="../services/ecommerce-seo-services.html" style="color:var(--g3);font-weight:600;">See our ecommerce SEO services &#8594;</a></div>
     </div>
-
   </div>
 </section>
 
-<!-- FINAL CTA BANNER -->
-<section class="bam-cta bam-cta-v2 text-center">
+<!-- FINAL CTA -->
+<section class="bam-cta bam-cta-v2 text-center" id="final-cta">
   <div class="container">
     <div class="cta-card">
       <h2>Ready to Fix What's Holding Your <em style="color:var(--g5);font-style:italic;">Pages</em> Back?</h2>
       <p>Your website already has more ranking potential than you're using. Our on-page SEO audit will find it — and our team will unlock it.</p>
       <div class="d-flex justify-content-center flex-wrap gap-3">
         <a href="../contact.html" class="btn bam-btn-ghost px-5 py-3">Book Free Strategy Call</a>
+        <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20SEO%20audit" class="btn bam-btn-outline px-5 py-3" target="_blank" rel="noopener" data-link-location="onpage_final_cta"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp us</a>
       </div>
     </div>
   </div>
 </section>
 
+</main>
+
+<!-- MOBILE STICKY CTA -->
+<div class="gads-sticky-cta seo-sticky-cta" id="seoStickyCta">
+  <a href="tel:+919090209054" class="btn bam-btn-outline" data-link-location="sticky_mobile"><i class="bi bi-telephone" aria-hidden="true"></i> Call</a>
+  <a href="https://wa.me/919090209054?text=Hi%20Bamboost%2C%20I%27d%20like%20a%20free%20SEO%20audit" class="btn bam-btn-outline" target="_blank" rel="noopener" data-link-location="sticky_mobile"><i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+  <a href="../contact.html" class="btn bam-btn-green">Free audit</a>
+</div>
+
+<!-- FOOTER -->
 <footer class="bam-footer pt-5 pb-3">
   <div class="container">
     <div class="row g-4 mb-4">
       <div class="col-lg-4 col-md-6">
-        <a class="bam-logo footer-logo d-inline-block mb-3" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784"></a>
+        <a class="bam-logo footer-logo d-inline-block mb-3" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784" loading="lazy"></a>
         <p class="footer-desc">Bamboost LLP: SEO first, with web development and Google Ads, from Kozhikode. We build deep digital roots that drive steady, lasting growth, just like bamboo.</p>
         <div class="d-flex gap-2 mt-3">
          <a href="https://www.facebook.com/profile.php?id=61574353935492" class="social-btn" aria-label="Facebook">f</a>
@@ -817,10 +781,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h6 class="footer-heading">Services</h6>
         <ul class="footer-links">
           <li><a href="../best-seo-company-in-kerala.html">SEO</a></li>
-          <li><a href="../services/local-seo-services.html">Local SEO</a></li>
-          <li><a href="../services/on-page-seo-services.html">On-Page SEO</a></li>
-          <li><a href="../services/off-page-seo-services.html">Off-Page SEO</a></li>
-          <li><a href="../services/technical-seo-services.html">Technical SEO</a></li>
+          <li><a href="local-seo-services.html">Local SEO</a></li>
+          <li><a href="on-page-seo-services.html">On-Page SEO</a></li>
+          <li><a href="off-page-seo-services.html">Off-Page SEO</a></li>
+          <li><a href="technical-seo-services.html">Technical SEO</a></li>
           <li><a href="../best-web-development-company-in-kerala.html">Web Development</a></li>
           <li><a href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
         </ul>
@@ -828,16 +792,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Industries</h6>
         <ul class="footer-links">
-          <li><a href="../services/seo-for-educational-institutes.html">Education</a></li>
-          <li><a href="../services/ecommerce-seo-services.html">Ecommerce</a></li>
-          <li><a href="../services/seo-for-real-estate.html">Real Estate</a></li>
-          <li><a href="../services/seo-for-hotels.html">Hotel</a></li>
+          <li><a href="seo-for-educational-institutes.html">Education</a></li>
+          <li><a href="seo-for-hotels.html">Hotel</a></li>
+          <li><a href="ecommerce-seo-services.html">Ecommerce</a></li>
+          <li><a href="seo-for-real-estate.html">Real Estate</a></li>
         </ul>
       </div>
       <div class="col-lg-2 col-md-3 col-6">
         <h6 class="footer-heading">Company</h6>
         <ul class="footer-links">
-           <li><a href="../about.html">About Us</a></li>
+          <li><a href="../about.html">About Us</a></li>
           <li><a href="../case-studies.html">Case Studies</a></li>
           <li><a href="../blog.html">Blog</a></li>
           <li><a href="../frequently-asked-questions.html">FAQ's</a></li>
@@ -860,7 +824,47 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 </footer>
+
 <script src="../assets/js/bootstrap.bundle.min.js"></script>
 <script src="../assets/js/main.js"></script>
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+
+  // Conversion-intent tracking (GTM Custom Event triggers)
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('a');
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var location = el.getAttribute('data-link-location') || '';
+    if (href.indexOf('tel:') === 0) {
+      window.dataLayer.push({ event: 'click_call', link_location: location });
+    } else if (href.indexOf('https://wa.me/') === 0) {
+      window.dataLayer.push({ event: 'click_whatsapp', link_location: location });
+    }
+  });
+
+  // Keep aria-expanded in sync with the shared FAQ accordion in main.js
+  document.querySelectorAll('.bam-faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      document.querySelectorAll('.bam-faq-item').forEach(function (item) {
+        var btn = item.querySelector('.bam-faq-q');
+        if (btn) btn.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+      });
+    });
+  });
+
+  // Mobile sticky CTA: show after the hero, hide while the final CTA is on screen
+  var sticky = document.getElementById('seoStickyCta');
+  var heroCtas = document.getElementById('heroCtas');
+  var finalCta = document.getElementById('final-cta');
+  if (sticky && heroCtas && finalCta && 'IntersectionObserver' in window) {
+    var heroVisible = true, ctaVisible = false;
+    var update = function () { sticky.classList.toggle('show', !heroVisible && !ctaVisible); };
+    new IntersectionObserver(function (en) { heroVisible = en[0].isIntersecting; update(); }).observe(heroCtas);
+    new IntersectionObserver(function (en) { ctaVisible = en[0].isIntersecting; update(); }).observe(finalCta);
+  }
+})();
+</script>
 </body>
 </html>

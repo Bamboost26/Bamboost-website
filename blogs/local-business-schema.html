@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Local Business Schema: Guide + Free JSON-LD Template</title>
+  <meta name="description" content="Local business schema helps Google understand your name, address, hours and services. Copy our JSON-LD example, add it to your site and test it in minutes.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://bamboost.in/blogs/local-business-schema.html">
+
+  <!-- Open Graph -->
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Bamboost">
+  <meta property="og:title" content="Local Business Schema Guide: How to Add It (With Examples)">
+  <meta property="og:description" content="A copy-ready LocalBusiness JSON-LD template with an Indian address, +91 phone and opening hours, plus templates for clinics, hotels and coaching centres.">
+  <meta property="og:url" content="https://bamboost.in/blogs/local-business-schema.html">
+  <meta property="og:image" content="https://bamboost.in/assets/images/blog-images/local-business-schema-guide.webp">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta property="og:image:alt" content="Local business schema matching Google Business Profile details">
+  <meta property="article:published_time" content="2026-11-28">
+  <meta property="article:modified_time" content="2026-11-28">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Local Business Schema Guide: How to Add It (With Examples)">
+  <meta name="twitter:description" content="A copy-ready LocalBusiness JSON-LD template with an Indian address, +91 phone and opening hours, plus templates for clinics, hotels and coaching centres.">
+  <meta name="twitter:image" content="https://bamboost.in/assets/images/blog-images/local-business-schema-guide.webp">
+  <meta name="twitter:label1" content="Written by">
+  <meta name="twitter:data1" content="Antony Benny">
+
+  <link href="../assets/css/bootstrapv5.3.3.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="../assets/css/blogs-style.min.css" rel="stylesheet"/>
+
+  <!-- Schema: BlogPosting (no LocalBusiness markup here: the example business in this post isn't real) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BlogPosting",
+    "headline":"Local Business Schema Guide: How to Add It (With Examples)",
+    "description":"Local business schema helps Google understand your name, address, hours and services. Copy our JSON-LD example, add it to your site and test it in minutes.",
+    "image":"https://bamboost.in/assets/images/blog-images/local-business-schema-guide.webp",
+    "author":{
+        "@type":"Person",
+        "@id":"https://bamboost.in/about.html#antony-benny",
+        "name":"Antony Benny",
+        "jobTitle":"SEO Expert",
+        "url":"https://bamboost.in/about.html",
+        "worksFor":{"@id":"https://bamboost.in/#organization"}
+    },
+    "publisher":{
+        "@type":"Organization",
+        "@id":"https://bamboost.in/#organization",
+        "name":"Bamboost",
+        "url":"https://bamboost.in/",
+        "logo":{
+            "@type":"ImageObject",
+            "url":"https://bamboost.in/assets/images/bamboost-logo.jpg"
+        }
+    },
+    "datePublished":"2026-11-28",
+    "dateModified":"2026-11-28",
+    "mainEntityOfPage":{
+        "@type":"WebPage",
+        "@id":"https://bamboost.in/blogs/local-business-schema.html"
+    },
+    "about":[
+        {"@type":"Thing","name":"LocalBusiness schema"},
+        {"@type":"Thing","name":"Structured data"},
+        {"@type":"Thing","name":"Local SEO"}
+    ],
+    "mentions":[
+        {"@type":"Thing","name":"JSON-LD"},
+        {"@type":"Organization","name":"schema.org"},
+        {"@type":"Thing","name":"Google Business Profile"},
+        {"@type":"Thing","name":"Google Search Console"},
+        {"@type":"Thing","name":"Rich Results Test"},
+        {"@type":"Thing","name":"Google AI Overviews"},
+        {"@type":"Place","name":"Kozhikode"},
+        {"@type":"Place","name":"Kerala"}
+    ],
+    "keywords":[
+        "local business schema",
+        "local business schema example",
+        "local business schema generator",
+        "localbusiness schema",
+        "local business schema markup",
+        "local schema markup"
+    ]
+  }
+  </script>
+
+  <!-- Schema: BreadcrumbList -->
+  <script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"BreadcrumbList",
+ "itemListElement":[
+ {"@type":"ListItem","position":1,"name":"Home","item":"https://bamboost.in/"},
+ {"@type":"ListItem","position":2,"name":"Blog","item":"https://bamboost.in/blog.html"},
+ {"@type":"ListItem","position":3,"name":"Local Business Schema Guide"}
+ ]
+}
+</script>
+
+<!-- Schema: FAQPage (must match the visible FAQ word for word) -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {
+      "@type":"Question",
+      "name":"What is local business schema?",
+      "acceptedAnswer":{"@type":"Answer","text":"It's structured data, usually written in JSON-LD, that tells search engines your business name, address, phone, hours and type. It uses the LocalBusiness vocabulary from schema.org."}
+    },
+    {
+      "@type":"Question",
+      "name":"Does local business schema improve rankings?",
+      "acceptedAnswer":{"@type":"Answer","text":"Not directly. It helps Google understand and trust your business details, and it can make your pages eligible for rich results. Rankings still depend on content, relevance, reviews and links."}
+    },
+    {
+      "@type":"Question",
+      "name":"Where should I add local business schema?",
+      "acceptedAnswer":{"@type":"Answer","text":"On your homepage, or on each location's page if you have several branches. Put it in a JSON-LD script in the page's <head>, and make sure every detail matches what's visible on that page."}
+    },
+    {
+      "@type":"Question",
+      "name":"Is local business schema the same as Google Business Profile?",
+      "acceptedAnswer":{"@type":"Answer","text":"No. Google Business Profile is your listing on Google Maps. Schema is code on your own website. Keep the name, address, phone and hours identical in both."}
+    },
+    {
+      "@type":"Question",
+      "name":"Can I add star ratings with local business schema?",
+      "acceptedAnswer":{"@type":"Answer","text":"Only in limited cases. Google uses review and aggregateRating markup only on sites that review other businesses, so your own ratings won't show as stars for your business."}
+    },
+    {
+      "@type":"Question",
+      "name":"Which schema type should a small business use?",
+      "acceptedAnswer":{"@type":"Answer","text":"The most specific one that fits, such as Dentist, Restaurant, Hotel or RealEstateAgent. Use plain LocalBusiness only if no subtype matches your business."}
+    },
+    {
+      "@type":"Question",
+      "name":"Is a local business schema generator safe to use?",
+      "acceptedAnswer":{"@type":"Answer","text":"Yes, as a starting point. Generators save time, but check that the type, address, phone format (+91) and hours are correct before you publish."}
+    },
+    {
+      "@type":"Question",
+      "name":"How do I check if my schema is working?",
+      "acceptedAnswer":{"@type":"Answer","text":"Test the page in Google's Rich Results Test and the Schema Markup Validator. After publishing, use URL Inspection in Search Console to confirm Google can read it."}
+    }
+  ]
+}
+</script>
+
+</head>
+<body class="post-local-business-schema">
+
+<!-- ── NAV ── -->
+<nav class="navbar navbar-expand-lg fixed-top bam-nav">
+  <div class="container">
+    <a class="navbar-brand bam-logo" href="/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="bam-logo-img" width="3024" height="784"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown">Services</a>
+          <ul class="dropdown-menu bam-dropdown">
+            <li><a class="dropdown-item" href="../best-seo-company-in-kerala.html">Search Engine Optimization (SEO)</a></li>
+            <li><a class="dropdown-item" href="../services/technical-seo-services.html">Technical SEO</a></li>
+            <li><a class="dropdown-item" href="../services/on-page-seo-services.html">On-Page SEO</a></li>
+            <li><a class="dropdown-item" href="../services/off-page-seo-services.html">Off-Page SEO</a></li>
+            <li><a class="dropdown-item" href="../services/local-seo-services.html">Local SEO</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../services/seo-for-educational-institutes.html">Education SEO</a></li>
+            <li><a class="dropdown-item" href="../services/seo-for-hotels.html">Hotel SEO</a></li>
+            <li><a class="dropdown-item" href="../services/ecommerce-seo-services.html">Ecommerce SEO</a></li>
+            <li><a class="dropdown-item" href="../services/seo-for-real-estate.html">Real Estate SEO</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../best-web-development-company-in-kerala.html">Web Development</a></li>
+            <li><a class="dropdown-item" href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../case-studies.html">Case Studies</a></li>
+        <li class="nav-item"><a class="nav-link" href="../blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-2">
+          <a class="btn bam-btn-primary btn-sm px-4" href="../contact.html">Free Consultation</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="blog-hero">
+  <div class="container">
+    <div class="breadcrumb-bar">
+      <a href="/">Home</a> &rsaquo; <a href="../blog.html">Blog</a> &rsaquo; <span>Local Business Schema Guide</span>
+    </div>
+    <div class="hero-tag">Local SEO</div>
+    <h1 class="hero-title">
+      <em>Local Business Schema</em> Guide: How to Add It (With Examples)
+    </h1>
+    <div class="hero-meta">
+      <span><i class="bi bi-person-fill"></i> By <a href="../about.html">Antony Benny</a>, SEO Expert</span>
+      <span><i class="bi bi-calendar3"></i> Published <time datetime="2026-11-28">November 28, 2026</time></span>
+      <span><i class="bi bi-clock"></i> 11 min read</span>
+      <span><i class="bi bi-tag-fill"></i> Local SEO</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── MAIN ── -->
+<section class="blog-layout">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- ARTICLE -->
+      <div class="col-lg-8">
+        <article class="article-body">
+          <img src="../assets/images/blog-images/local-business-schema-guide.webp" alt="Local business schema matching Google Business Profile details" width="1672" height="941" fetchpriority="high" decoding="async" class="img-fluid article-img">
+
+          <p>Local business schema is code you add to your website that tells Google your business name, address, phone number, opening hours and what you do, in a format machines read without guessing. It takes about fifteen minutes to add, and most small business sites in Kerala still don't have it.</p>
+          <p>This guide is for owners and marketers of local businesses (clinics, hotels, coaching centres, shops and builders) and for the developers who build their sites. You'll get a copy-ready JSON-LD template with an Indian address and +91 phone number, short versions for three common industries, and the exact steps to add and test it. Every rule here comes from Google's own documentation, and we link to it as we go.</p>
+
+          <h2 id="what-is">What Is Local Business Schema?</h2>
+          <div class="takeaway-box">
+            <div class="takeaway-label">Quick Answer</div>
+            <p>Local business schema is structured data from schema.org, usually written in JSON-LD, that describes a business with a physical location: its name, address, phone, hours and type. Search engines and AI tools read it as facts rather than guessing them from your page.</p>
+          </div>
+          <p>Schema.org is a shared vocabulary that Google, Bing and others agreed on. <strong>LocalBusiness</strong> is one of its types, and it sits under <strong>Organization</strong>, so a local business is an organization that also has a place customers can visit or call. JSON-LD is the format Google recommends: a small script block that sits in your page's code and doesn't change how the page looks. If you're new to this side of SEO, start with <a href="../blogs/what-is-technical-seo.html">what technical SEO is</a>; schema is one part of it.</p>
+
+          <h3>Local business schema vs Google Business Profile</h3>
+          <p>They're different things that should say the same thing. Your Google Business Profile is your listing on Google Maps, managed in Google's dashboard. Local business schema is code on your own website. Google compares the two, along with directories like Justdial, so the name, address, phone and hours should match exactly. A profile that matches your site is also one of the basics if you want to <a href="../blogs/rank-higher-on-google-maps.html">rank higher on Google Maps</a>.</p>
+
+          <h2 id="why">Why Local Business Schema Matters for Local SEO and AI Search</h2>
+          <p><strong>Schema doesn't push you up the rankings by itself; it removes doubt about who you are and where you are.</strong> That matters in three ways.</p>
+          <ul>
+            <li><strong>It connects your website to your business.</strong> Google can link your site to your Maps listing and location with more confidence when the facts are stated plainly.</li>
+            <li><strong>It makes you eligible for rich results.</strong> Business details can appear in richer formats in search. Eligible isn't guaranteed: Google's documentation says it "does not guarantee" that features using structured data will show.</li>
+            <li><strong>It gives AI tools clean facts.</strong> When ChatGPT or Google AI Overviews describe your business, clear and consistent data lowers the chance they get your hours or address wrong.</li>
+          </ul>
+          <p>You'll see pages claiming schema raises clicks by 30% or 40%. We haven't found a reliable source for those numbers, so we don't repeat them. Treat schema as basic hygiene, alongside the profile, reviews and pages our <a href="../services/local-seo-services.html">local SEO services</a> work on.</p>
+
+          <h2 id="type">Choose the Right Schema Type for Your Business</h2>
+          <p><strong>Use the most specific type that describes your business; Google's documentation asks for exactly that.</strong> Plain <code>LocalBusiness</code> works, but <code>Dentist</code> tells Google far more than "a business".</p>
+          <div class="compare-table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr><th>Your business</th><th>Schema type to use</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Clinic or hospital outpatient centre</td><td><code>MedicalClinic</code></td></tr>
+                <tr><td>Dental clinic</td><td><code>Dentist</code></td></tr>
+                <tr><td>Hotel or resort</td><td><code>Hotel</code> or <code>Resort</code></td></tr>
+                <tr><td>Homestay</td><td><code>BedAndBreakfast</code> or <code>LodgingBusiness</code></td></tr>
+                <tr><td>Restaurant</td><td><code>Restaurant</code></td></tr>
+                <tr><td>Shop</td><td><code>Store</code>, or a specific type such as <code>ClothingStore</code> or <code>HardwareStore</code></td></tr>
+                <tr><td>Real estate agency or builder's sales office</td><td><code>RealEstateAgent</code></td></tr>
+                <tr><td>Coaching centre or tuition institute</td><td><code>["EducationalOrganization", "LocalBusiness"]</code></td></tr>
+                <tr><td>Accountant, lawyer, consultant</td><td>A specific type (<code>AccountingService</code>, <code>Attorney</code>), else <code>LocalBusiness</code></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Two of those rows need a note. <code>EducationalOrganization</code> isn't a LocalBusiness subtype on schema.org, so a coaching centre lists both types in an array to get the local properties too. And we'd skip <code>ProfessionalService</code>, which many generators still suggest: schema.org now marks it as deprecated.</p>
+          <p>If your business really is two things, Google allows several types in an array, such as <code>["Restaurant", "BedAndBreakfast"]</code>. Don't use <code>additionalType</code> for this; Google says it isn't supported.</p>
+
+          <h2 id="properties">Required and Recommended Properties</h2>
+          <p><strong>Google requires only two properties, <code>name</code> and <code>address</code>, but a useful local business schema includes about ten.</strong> Here's what each one does and the rule Google sets for it.</p>
+          <div class="compare-table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr><th>Property</th><th>Status</th><th>What to put, and Google's rule</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><code>name</code></td><td>Required</td><td>Your business name exactly as on your signboard and Google Business Profile</td></tr>
+                <tr><td><code>address</code></td><td>Required</td><td>A <code>PostalAddress</code> with street, locality, region, PIN code and country <code>IN</code></td></tr>
+                <tr><td><code>telephone</code></td><td>Recommended</td><td>Include the country code and area code: +91 and the STD code for landlines</td></tr>
+                <tr><td><code>url</code></td><td>Recommended</td><td>The working URL of this business location</td></tr>
+                <tr><td><code>geo</code></td><td>Recommended</td><td>Latitude and longitude with at least 5 decimal places</td></tr>
+                <tr><td><code>openingHoursSpecification</code></td><td>Recommended</td><td>Days, plus <code>opens</code> and <code>closes</code> in hh:mm:ss</td></tr>
+                <tr><td><code>priceRange</code></td><td>Recommended</td><td>Such as ₹₹ or ₹500–2,000; must be under 100 characters</td></tr>
+                <tr><td><code>image</code></td><td>Recommended</td><td>A real photo of the business, such as the shopfront</td></tr>
+                <tr><td><code>department</code></td><td>Recommended</td><td>Separate units with their own hours, like a hospital pharmacy</td></tr>
+                <tr><td><code>menu</code>, <code>servesCuisine</code></td><td>Food businesses</td><td>Menu URL and cuisine, such as "Malabar"</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Because LocalBusiness is a type of Organization, Google also suggests adding Organization fields. The useful ones are <code>@id</code> (a fixed identifier, usually your URL plus <code>#business</code>), <code>logo</code> and <code>sameAs</code>, which lists your Facebook, Instagram and LinkedIn pages. GST-registered businesses can add their GSTIN as <code>taxID</code>; Google's Organization documentation supports it and asks that it match the country in your address.</p>
+          <p>Two hours rules catch people out. For 24-hour businesses, Google says to set <code>opens</code> to 00:00 and <code>closes</code> to 23:59. For a day you're closed, set both to 00:00.</p>
+
+          <h2 id="example">Local Business Schema Example (Copy and Edit)</h2>
+          <p><strong>Here's a complete LocalBusiness schema for a made-up dental clinic in Kozhikode.</strong> Replace every value with your own, and keep the structure.</p>
+
+<pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "@id": "https://www.example.in/#business",
+  "name": "Example Dental Clinic",
+  "url": "https://www.example.in/",
+  "logo": "https://www.example.in/logo.png",
+  "image": "https://www.example.in/clinic-front.jpg",
+  "telephone": "+91-495-XXXXXXX",
+  "priceRange": "₹₹",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Building, Street",
+    "addressLocality": "Kozhikode",
+    "addressRegion": "Kerala",
+    "postalCode": "673001",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 11.25883,
+    "longitude": 75.78041
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "09:00:00",
+    "closes": "19:00:00"
+  }],
+  "sameAs": [
+    "https://www.facebook.com/example",
+    "https://www.instagram.com/example"
+  ]
+}
+&lt;/script&gt;</code></pre>
+
+          <p>What to change in each field:</p>
+          <ul>
+            <li><strong>@type:</strong> your type from the table above.</li>
+            <li><strong>@id:</strong> your homepage URL plus <code>#business</code>. Use the same value everywhere you refer to this business.</li>
+            <li><strong>name:</strong> exactly as on your Google Business Profile. If your profile uses a Malayalam name with an English one, copy the profile, don't translate it.</li>
+            <li><strong>telephone:</strong> 495 is Kozhikode's STD code. For a mobile, use <code>+91-98XXXXXXXX</code>.</li>
+            <li><strong>address:</strong> the full address shown on your website, with the six-digit PIN code.</li>
+            <li><strong>geo:</strong> these coordinates are placeholders. Right-click your location in Google Maps to copy your own, and keep 5 decimal places.</li>
+            <li><strong>priceRange:</strong> optional. Leave it out if ₹ signs don't fit your business.</li>
+            <li><strong>openingHoursSpecification:</strong> add a second block for days with different hours, such as Sunday 10:00:00 to 13:00:00.</li>
+          </ul>
+
+          <h3>Clinic version</h3>
+          <p>Change the type and add your departments if they keep separate hours:</p>
+<pre><code>"@type": "MedicalClinic",
+"name": "Example Family Clinic",
+"telephone": "+91-98XXXXXXXX",</code></pre>
+
+          <h3>Hotel or resort version</h3>
+          <p>Use <code>Resort</code> or <code>Hotel</code>, and point <code>image</code> to a real photo of the property. Our <a href="../services/seo-for-hotels.html">hotel SEO</a> page covers what else a resort site needs.</p>
+<pre><code>"@type": "Resort",
+"name": "Example Backwater Resort",
+"priceRange": "₹4,000–12,000 per night",
+"address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Kumarakom",
+  "addressRegion": "Kerala",
+  "postalCode": "686563",
+  "addressCountry": "IN"
+},</code></pre>
+
+          <h3>Coaching centre version</h3>
+<pre><code>"@type": ["EducationalOrganization", "LocalBusiness"],
+"name": "Example Entrance Coaching Centre",
+"openingHoursSpecification": [{
+  "@type": "OpeningHoursSpecification",
+  "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+  "opens": "07:00:00",
+  "closes": "20:00:00"
+}],</code></pre>
+
+          <h2 id="generator">How to Create It: By Hand or With a Generator</h2>
+          <p><strong>A local business schema generator is a fine way to start, as long as you check what it gives you.</strong> Free LocalBusiness schema generators turn a form into JSON-LD in a minute, which saves typing.</p>
+          <p>The trouble is what they add. In our audits, generator output often has the wrong type (plain LocalBusiness, or the deprecated ProfessionalService), a phone number without +91, hours in the wrong format, or fields filled with guesses. Some add review stars that Google won't use. So use the generator for the first draft, then compare every field with the table above and with your Google Business Profile. Editing the template on this page by hand is just as quick for a single location.</p>
+
+          <h2 id="add">How to Add Local Business Schema to Your Website</h2>
+          <p><strong>Put the JSON-LD script on the page that represents the business, usually your homepage, and make sure every detail is also visible on that page.</strong> How you do that depends on how your site is built.</p>
+
+          <h3>On an HTML site</h3>
+          <ol>
+            <li>Open your homepage file, or the location page if you have one per branch.</li>
+            <li>Paste the full script, including the <code>&lt;script&gt;</code> tags, inside the <code>&lt;head&gt;</code> section.</li>
+            <li>Check that the same name, address, phone and hours appear in the visible page, usually the footer or contact section.</li>
+            <li>Upload the file and test it (next section).</li>
+          </ol>
+
+          <h3>On WordPress (Rank Math or Yoast)</h3>
+          <p>For local business schema on WordPress, you don't need to paste code. Rank Math has a Local SEO setting where you choose your business type and fill in the address, phone and hours. Yoast does the same through its Local SEO add-on, which is paid. Either way, check the output in a test afterwards, because the plugin can only be as accurate as the form you filled in. Don't add a hand-written block as well, or you'll have two versions of your business on one page.</p>
+
+          <h3>If you have several locations</h3>
+          <p>Give each branch its own page and its own URL, such as /kozhikode and /kannur. Each page gets its own schema with that branch's address, phone, hours and a unique <code>@id</code>. Don't stack every branch onto your homepage.</p>
+
+          <h2 id="test">How to Test Local Business Schema</h2>
+          <p><strong>Use two free checkers before publishing and one after.</strong> There's no separate "local business schema checker"; these are the tools Google points to.</p>
+          <ol>
+            <li><strong><a href="https://search.google.com/test/rich-results">Rich Results Test</a>:</strong> paste your URL or code. It shows whether Google can read the markup and lists errors and warnings.</li>
+            <li><strong><a href="https://validator.schema.org/">Schema Markup Validator</a>:</strong> checks your code against the full schema.org vocabulary, without Google's own rules. Useful for spotting typos in property names.</li>
+            <li><strong>URL Inspection in Google Search Console:</strong> after publishing, inspect the live page to confirm Google can crawl it and sees the structured data. Then request indexing.</li>
+          </ol>
+          <p>Fix errors first: they can stop Google using the markup at all. Warnings are optional fields you've left out; add them if the information is true and useful.</p>
+          <!-- TODO: Rich Results Test screenshot of a page Bamboost marked up (WebP, under 100 KB, owner approval needed). Alt: "Testing local business schema in Google's Rich Results Test" -->
+
+          <h2 id="mistakes">7 Common Local Business Schema Mistakes</h2>
+          <p><strong>Most broken local schema we see fails on consistency, not code.</strong> Check yours for these seven.</p>
+          <ol>
+            <li><strong>Details that don't match.</strong> The schema says one phone number, the footer another and the Google Business Profile a third. Inconsistent details are a common reason a <a href="../blogs/business-not-showing-on-google.html">business is not showing on Google</a>.</li>
+            <li><strong>Self-serving review stars.</strong> Google uses <code>review</code> and <code>aggregateRating</code> only on sites that review other businesses. Marking up your own testimonials won't earn you stars.</li>
+            <li><strong>The wrong type.</strong> A dental clinic marked as plain <code>LocalBusiness</code> or <code>Organization</code> throws away the most useful fact.</li>
+            <li><strong>Different data on every page.</strong> Some plugins add schema site-wide with old details on some pages. One business, one set of facts.</li>
+            <li><strong>Old hours.</strong> You changed your timings after Onam but not your schema. Update both on the same day.</li>
+            <li><strong>Keyword-stuffed names.</strong> "Best Dental Clinic Kozhikode Calicut" isn't your name. Use your real business name.</li>
+            <li><strong>No country code.</strong> "0495 XXXXXXX" or a bare mobile number. Google asks for the country code, so start with +91.</li>
+          </ol>
+
+          <!-- Mid-article CTA -->
+          <div class="inline-cta">
+            <div>
+              <h4>Not Sure Your Schema Is Right?</h4>
+              <p>Get a free SEO audit and we'll check it, along with your Google Business Profile and NAP details.</p>
+            </div>
+            <a href="../contact.html?source=blog-local-schema" class="btn-cta-white">Get a Free SEO Audit &rarr;</a>
+          </div>
+
+          <h2 id="ai-search">Does Schema Help You Show Up in AI Search?</h2>
+          <p><strong>It helps AI tools read your facts correctly, but it isn't a shortcut into AI answers.</strong> Google AI Overviews draw on Google's normal index, and Google says there's no special markup for appearing in them. ChatGPT and Perplexity lean on pages and listings that are consistent and mentioned across the web. So schema works best as one part of the picture: accurate data on your site, a complete Google Business Profile, matching directory listings and useful pages. Our guide on how to <a href="../blogs/how-to-appear-in-chatgpt-results.html">show up in ChatGPT</a> covers the rest.</p>
+
+          <!-- FAQ -->
+          <h2 id="faq">FAQ: Local Business Schema</h2>
+
+          <div class="faq-accordion">
+
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                What is local business schema?
+                <span class="faq-icon"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="faq-answer">
+                It's structured data, usually written in JSON-LD, that tells search engines your business name, address, phone, hours and type. It uses the LocalBusiness vocabulary from schema.org.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                Does local business schema improve rankings?
+                <span class="faq-icon"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="faq-answer">
+                Not directly. It helps Google understand and trust your business details, and it can make your pages eligible for rich results. Rankings still depend on content, relevance, reviews and links.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                Where should I add local business schema?
+                <span class="faq-icon"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="faq-answer">
+                On your homepage, or on each location's page if you have several branches. Put it in a JSON-LD script in the page's &lt;head&gt;, and make sure every detail matches what's visible on that page.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                Is local business schema the same as Google Business Profile?
+                <span class="faq-icon"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="faq-answer">
+                No. Google Business Profile is your listing on Google Maps. Schema is code on your own website. Keep the name, address, phone and hours identical in both.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                Can I add star ratings with local business schema?
+                <span class="faq-icon"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="faq-answer">
+                Only in limited cases. Google uses review and aggregateRating markup only on sites that review other businesses, so your own ratings won't show as stars for your business.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                Which schema type should a small business use?
+                <span class="faq-icon"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="faq-answer">
+                The most specific one that fits, such as Dentist, Restaurant, Hotel or RealEstateAgent. Use plain LocalBusiness only if no subtype matches your business.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                Is a local business schema generator safe to use?
+                <span class="faq-icon"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="faq-answer">
+                Yes, as a starting point. Generators save time, but check that the type, address, phone format (+91) and hours are correct before you publish.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">
+                How do I check if my schema is working?
+                <span class="faq-icon"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="faq-answer">
+                Test the page in Google's Rich Results Test and the Schema Markup Validator. After publishing, use URL Inspection in Search Console to confirm Google can read it.
+              </div>
+            </div>
+
+          </div>
+
+          <h2 id="next-step">Your Next Step</h2>
+          <p>Copy the template, swap in your details, check them against your Google Business Profile and run the Rich Results Test. That's a solid afternoon's work for any local business. If you'd rather have it done, or you have several branches, our <a href="../services/technical-seo-services.html">technical SEO services</a> include schema setup and testing. For the full Google rules, see the official <a href="https://developers.google.com/search/docs/appearance/structured-data/local-business">LocalBusiness structured data documentation</a> and the <a href="https://schema.org/LocalBusiness">schema.org LocalBusiness</a> type list.</p>
+
+        </article>
+
+        <!-- Author card -->
+        <div class="author-card">
+          <div class="author-avatar"><i class="bi bi-person-fill"></i></div>
+          <div>
+            <div class="author-name">Antony Benny</div>
+            <div class="author-role">SEO Expert, Bamboost</div>
+            <p class="author-role mb-0 mt-1">Antony leads SEO at Bamboost in Kozhikode. He works on technical, on-page and local SEO, and sets up and tests structured data for Kerala businesses.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <div class="col-lg-4">
+        <aside class="sidebar">
+
+          <!-- Sidebar CTA -->
+          <div class="audit-card">
+            <h4>Is Your Schema Set Up Right?</h4>
+            <p>Get a free SEO audit. We'll check your schema, Google Business Profile and NAP details and send you the fixes.</p>
+            <a href="../contact.html?source=blog-local-schema" class="btn-audit">Get a Free Audit</a>
+          </div>
+
+          <!-- TOC -->
+          <div class="toc-card">
+            <h6>In This Article</h6>
+            <ul class="toc-list">
+              <li><a href="#what-is">What Is Local Business Schema?</a></li>
+              <li><a href="#why">Why It Matters</a></li>
+              <li><a href="#type">Choose the Right Type</a></li>
+              <li><a href="#properties">Required &amp; Recommended Properties</a></li>
+              <li><a href="#example">Example (Copy and Edit)</a></li>
+              <li><a href="#generator">By Hand or With a Generator</a></li>
+              <li><a href="#add">How to Add It</a></li>
+              <li><a href="#test">How to Test It</a></li>
+              <li><a href="#mistakes">7 Common Mistakes</a></li>
+              <li><a href="#ai-search">Schema and AI Search</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+
+          <!-- Related posts -->
+          <div class="related-card">
+            <h6>Related Articles</h6>
+            <div class="related-list">
+              <a class="related-item" href="../blogs/rank-higher-on-google-maps.html">
+                <div class="related-thumb"><i class="bi bi-geo-alt-fill"></i></div>
+                <div>
+                  <div class="related-title">Rank Higher on Google Maps</div>
+                  <div class="related-tag">Local SEO</div>
+                </div>
+              </a>
+              <a class="related-item" href="../blogs/what-is-technical-seo.html">
+                <div class="related-thumb"><i class="bi bi-gear-fill"></i></div>
+                <div>
+                  <div class="related-title">What Is Technical SEO?</div>
+                  <div class="related-tag">Technical SEO</div>
+                </div>
+              </a>
+              <a class="related-item" href="../blogs/business-not-showing-on-google.html">
+                <div class="related-thumb"><i class="bi bi-search"></i></div>
+                <div>
+                  <div class="related-title">Business Not Showing on Google?</div>
+                  <div class="related-tag">Local SEO</div>
+                </div>
+              </a>
+              <a class="related-item" href="../blogs/how-to-appear-in-chatgpt-results.html">
+                <div class="related-thumb"><i class="bi bi-robot"></i></div>
+                <div>
+                  <div class="related-title">How to Appear in ChatGPT Results</div>
+                  <div class="related-tag">AI Search</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+        </aside>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── BOTTOM CTA ── -->
+<section class="bottom-cta">
+  <div class="container position-relative">
+    <h2>Not Sure Your Schema <em>Is Right</em>?</h2>
+    <p>Bamboost is an SEO company in Kozhikode, Kerala. Get a free SEO audit and we'll check your local business schema, Google Business Profile and listings, and tell you what to fix.</p>
+    <a href="../contact.html?source=blog-local-schema" class="btn-cta-lg">Get a Free SEO Audit</a>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="bam-footer pt-5 pb-3">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-lg-4 col-md-6">
+        <a class="footer-logo d-inline-block mb-3" href="https://bamboost.in/"><img src="../assets/images/bamboost-logo-bg-rm.webp" alt="Bamboost logo" class="footer-logo-img" width="3024" height="784" loading="lazy"></a>
+        <p class="footer-desc">Bamboost LLP: SEO first, with web development and Google Ads, from Kozhikode. We build deep digital roots that drive steady, lasting growth, just like bamboo.</p>
+        <div class="d-flex gap-2 mt-3">
+         <a href="https://www.facebook.com/profile.php?id=61574353935492" class="social-btn" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/bamboost.in/" class="social-btn" aria-label="Instagram">ig</a>
+          <a href="https://www.linkedin.com/posts/bamboost-llp_bamboost-digitalgrowth-seo-activity-7516360656191688705-RjxE?utm_source=share&utm_medium=member_android&rcm=ACoAAECn1OgBwQf1ctn8sk0MhUyUT-V8D39G630" class="social-btn" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Services</h6>
+        <ul class="footer-links">
+          <li><a href="../best-seo-company-in-kerala.html">SEO</a></li>
+          <li><a href="../services/local-seo-services.html">Local SEO</a></li>
+          <li><a href="../services/on-page-seo-services.html">On-Page SEO</a></li>
+          <li><a href="../services/off-page-seo-services.html">Off-Page SEO</a></li>
+          <li><a href="../services/technical-seo-services.html">Technical SEO</a></li>
+          <li><a href="../best-web-development-company-in-kerala.html">Web Development</a></li>
+          <li><a href="../best-google-ads-company-in-kerala.html">Google Ads</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Industries</h6>
+        <ul class="footer-links">
+          <li><a href="../services/seo-for-educational-institutes.html">Education</a></li>
+          <li><a href="../services/ecommerce-seo-services.html">Ecommerce</a></li>
+          <li><a href="../services/seo-for-real-estate.html">Real Estate</a></li>
+          <li><a href="../services/seo-for-hotels.html">Hotel</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Company</h6>
+        <ul class="footer-links">
+          <li><a href="../about.html">About Us</a></li>
+          <li><a href="../case-studies.html">Case Studies</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../frequently-asked-questions.html">FAQ's</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Contact</h6>
+        <ul class="footer-links">
+         <li><span>C.M. Mathew Brothers Arcade, 5th Floor, Kannur Road, Chakkorathukulam, Kozhikode, Kerala 673006</span></li>
+          <li><span>connect@bamboost.in</span></li>
+          <li><span>+91 90902 09054</span></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="footer-hr">
+    <div class="d-flex flex-wrap justify-content-between align-items-center pt-2 gap-2">
+      <p class="footer-copy mb-0">© 2026 Bamboost LLP. All rights reserved.</p>
+      <p class="footer-copy mb-0">Privacy Policy</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
