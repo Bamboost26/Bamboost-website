@@ -32,6 +32,7 @@ The company name and philosophy are inspired by bamboo: a plant that spends year
 - [All Services](https://bamboost.in/services.html): Overview of SEO, local SEO, industry SEO, web development and Google Ads services.
 - [About Us](https://bamboost.in/about.html): Company philosophy, team model, tools used, and vision.
 - [Case Studies](https://bamboost.in/case-studies.html): Documented client results across SEO, web development, and Google Ads.
+- [Education SEO Case Study](https://bamboost.in/casestudy/robotics-education-seo-case-study.html): How a children's robotics and STEM provider in Tennessee, USA, grew from 21 to 98 enrolments and $10,500 to $49,000 enrolment revenue in six months with local SEO and clearer programme pages.
 - [Blog](https://bamboost.in/blog.html): Expert guides on SEO, Google Ads, and web development for business owners.
 - [FAQ](https://bamboost.in/frequently-asked-questions.html): Common questions about services, pricing, and processes.
 - [Contact / Free Consultation](https://bamboost.in/contact.html): Book a free consultation or get a free SEO audit.
