@@ -11,29 +11,47 @@
         if (!isOpen) item.classList.add('open');
       });
     });
-    // Scroll reveal
+    var hasIO = 'IntersectionObserver' in window;
+    var reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    // Scroll reveal (without IntersectionObserver, show everything)
     var reveals = document.querySelectorAll('.reveal');
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e, i){
-        if(e.isIntersecting){ setTimeout(function(){ e.target.classList.add('up'); }, i * 80); io.unobserve(e.target); }
-      });
-    }, {threshold: 0.07});
-    reveals.forEach(function(el){ io.observe(el); });
-    // Counter animation
+    if (hasIO) {
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e, i){
+          if(e.isIntersecting){ setTimeout(function(){ e.target.classList.add('up'); }, i * 80); io.unobserve(e.target); }
+        });
+      }, {threshold: 0.07});
+      reveals.forEach(function(el){ io.observe(el); });
+    } else {
+      reveals.forEach(function(el){ el.classList.add('up'); });
+    }
+    // Counter animation. The HTML must already contain the final value
+    // (e.g. data-count="98" data-prefix="21 → " → "21 → 98"), so crawlers, no-JS
+    // and reduced-motion users always see the real number. The animation only
+    // starts once the counter is on screen and always ends on the exact value.
+    function countText(el, value){
+      var target = parseFloat(el.dataset.count);
+      var decimals = (String(el.dataset.count).split('.')[1] || '').length;
+      var n = decimals ? value.toFixed(decimals) : String(value === target ? target : Math.floor(value));
+      return (el.dataset.prefix || '') + n + (el.dataset.suffix || '');
+    }
     function animCount(el){
       var target = parseFloat(el.dataset.count);
-      var suffix = el.dataset.suffix || '';
-      var dur = 1800, start = performance.now();
+      if (isNaN(target)) return;
+      var dur = 1600, start = performance.now();
       (function tick(t){
-        var p = Math.min((t-start)/dur,1), e = 1-Math.pow(1-p,3);
-        el.textContent = (target%1===0?Math.floor(e*target):( e*target).toFixed(1)) + suffix;
+        var p = Math.min(Math.max((t-start)/dur,0),1), e = 1-Math.pow(1-p,3);
+        el.textContent = p < 1 ? countText(el, e*target) : countText(el, target);
         if(p<1) requestAnimationFrame(tick);
       })(start);
     }
-    var cio = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if(e.isIntersecting){ animCount(e.target); cio.unobserve(e.target); } });
-    },{threshold:0.5});
-    document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+    var counters = document.querySelectorAll('[data-count]');
+    if (hasIO && !reduceMotion && window.requestAnimationFrame) {
+      var cio = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){ if(e.isIntersecting){ animCount(e.target); cio.unobserve(e.target); } });
+      },{threshold:0.5});
+      counters.forEach(function(el){ cio.observe(el); });
+    }
 
 
 
