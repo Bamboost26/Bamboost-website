@@ -7,3 +7,5 @@
 # Local reference files — do not commit
 /reference/
 /design/
+# Local design-tool settings and cache (Impeccable) — do not commit
+/.impeccable/
