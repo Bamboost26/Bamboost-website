@@ -37,6 +37,18 @@
   </url>
 
   <url>
+    <loc>https://bamboost.in/casestudy/ecommerce-seo-case-study.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bamboost.in/casestudy/real-estate-seo-case-study.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://bamboost.in/casestudy/hotel-seo-case-study.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
@@ -121,7 +133,7 @@
 
   <url>
     <loc>https://bamboost.in/services/seo-for-hotels.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -143,7 +155,7 @@
   <!-- Blog -->
   <url>
     <loc>https://bamboost.in/blog.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -332,6 +344,20 @@
   <url>
     <loc>https://bamboost.in/blogs/real-estate-seo-strategy-kerala-builders.html</loc>
     <lastmod>2026-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://bamboost.in/blogs/hotel-not-showing-on-google.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://bamboost.in/blogs/hotel-ai-search-recommendations.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
