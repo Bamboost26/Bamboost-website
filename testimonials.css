@@ -1,0 +1,256 @@
+/* Section 08, Client stories (js/testimonials.js).
+   A centred heading, then the clients as portrait cards on the inside of a
+   ring: the chosen one faces you in the middle, its neighbours curve in from
+   either side, and the ring turns to bring the next one round, every 0.8s. Under it, the chosen
+   client's words. It holds while the pointer or focus is on it, and answers
+   a click on a side card, the arrow keys and a drag. Without JavaScript the stories sit in a row that scrolls
+   sideways, each card with its words beneath. */
+.testimonials {
+  --ts-forest: #123b22;
+  --ts-green: #24492d;
+  --ts-olive: #5a7f3a;
+  --ts-paper: #f7f7f2;
+  --ts-sage: #b6d6a5;
+  --ts-muted: #52664c;
+  --ts-card: clamp(10.5rem, min(19vw, 30vh), 17rem); /* a card's width */
+  position: relative;
+  z-index: 6;
+  overflow-x: clip;
+  background: var(--ts-paper);
+  color: var(--ts-forest);
+}
+
+.ts-inner {
+  width: min(100% - 2 * var(--pad), 76rem);
+  margin-inline: auto;
+  padding-block: clamp(5rem, 13vh, 9rem);
+}
+
+/* Heading ---------------------------------------------------------------- */
+.ts-head { text-align: center; }
+.ts-eyebrow {
+  margin: 0 0 clamp(0.8rem, 2vh, 1.1rem);
+  color: var(--ts-muted);
+  font-size: clamp(0.6875rem, 1.2vw, 0.8125rem);
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+.ts-title {
+  max-width: 13ch;
+  margin: 0 auto;
+  font-size: clamp(2.4rem, 5vw, 4.75rem);
+  font-weight: 500;
+  line-height: 1.06;
+  letter-spacing: 0;
+  text-wrap: balance;
+  isolation: isolate;
+}
+/* A soft sage wash behind the last words, like a highlighter stroke. */
+.ts-hl { position: relative; white-space: nowrap; }
+.ts-hl::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 42% -0.12em 4% 0.3em;
+  border-radius: 50%;
+  background: var(--ts-sage);
+  opacity: 0.7;
+  filter: blur(2px);
+}
+
+.ts-carousel { margin-top: clamp(2.5rem, 7vh, 4.5rem); }
+
+/* A card ------------------------------------------------------------------- */
+.ts-ring { margin: 0; padding: 0; list-style: none; }
+.ts-card {
+  position: relative;
+  display: block;
+  width: var(--ts-card);
+  aspect-ratio: 4 / 5;
+  padding: 0;
+  border: 0;
+  border-radius: clamp(0.9rem, 1.4vw, 1.35rem);
+  overflow: hidden;
+  background: var(--ts-forest);
+  color: var(--ts-paper);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 24px 50px -30px rgb(18 59 34 / 55%);
+}
+.ts-card:focus-visible { outline: 2px solid var(--ts-forest); outline-offset: 4px; }
+.ts-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+/* No photo: the client's initials, large, on the green. */
+.ts-initials {
+  position: absolute;
+  inset: 0 0 28%;
+  display: grid;
+  place-items: center;
+  color: var(--ts-sage);
+  font-size: calc(var(--ts-card) * 0.34);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0;
+}
+/* Name and business along the foot, over a soft shade. */
+.ts-card::after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(180deg, rgb(18 59 34 / 0%), rgb(18 59 34 / 78%));
+  pointer-events: none;
+}
+.ts-card-cap {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  gap: 0.2rem;
+  padding: clamp(0.85rem, 1.4vw, 1.2rem);
+}
+.ts-card-name {
+  font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+.ts-card-role {
+  color: rgb(247 247 242 / 78%);
+  font-size: clamp(0.75rem, 0.9vw, 0.85rem);
+  line-height: 1.3;
+}
+/* Depth: cards turned away from you are shaded a little (js sets --ts-dim). */
+.ts-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: var(--ts-paper);
+  opacity: var(--ts-dim, 0);
+  pointer-events: none;
+}
+
+/* A story ------------------------------------------------------------------ */
+.ts-story,
+.ts-now { text-align: center; }
+.ts-stars {
+  margin: 0 0 0.9rem;
+  color: var(--ts-olive);
+  font-size: 0.95rem;
+  letter-spacing: 0.18em;
+}
+.ts-quote { margin: 0; }
+.ts-quote p {
+  max-width: 34em;
+  margin: 0 auto;
+  font-size: clamp(1.15rem, 1.8vw, 1.55rem);
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: 0;
+  text-wrap: balance;
+  color: var(--ts-forest);
+}
+.ts-name {
+  margin: 1.1rem 0 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ts-forest);
+}
+.ts-role {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--ts-muted);
+}
+
+/* The words under the ring, shown once it is live. */
+.ts-now { display: none; }
+
+/* Without JavaScript: a row that scrolls sideways. ------------------------ */
+.testimonials:not([data-ts-live]) .ts-ring {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 1rem;
+}
+.testimonials:not([data-ts-live]) .ts-item {
+  flex: none;
+  width: min(22rem, 80vw);
+  scroll-snap-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 1.25rem;
+}
+.testimonials:not([data-ts-live]) .ts-card { cursor: default; }
+.testimonials:not([data-ts-live]) .ts-quote p { font-size: 1.05rem; }
+
+/* Live: the ring. ------------------------------------------------------------ */
+/* js/testimonials.js places each card from its angle on the ring (--ts-p is
+   the perspective, the camera's distance from the ring's middle). */
+[data-ts-live] .ts-ring {
+  position: relative;
+  height: calc(var(--ts-card) * 1.25 * 1.22);
+  perspective: var(--ts-p, 900px);
+  perspective-origin: 50% 50%;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+[data-ts-live] .ts-item {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--ts-card);
+  margin: calc(var(--ts-card) * -0.625) 0 0 calc(var(--ts-card) / -2);
+  transform-origin: 50% 50%;
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+[data-ts-live] .ts-item[hidden] { display: none; }
+[data-ts-live] .ts-item .ts-story { display: none; }
+[data-ts-live] .ts-item[data-ts-front] .ts-card { cursor: default; }
+[data-ts-live] .ts-card img { -webkit-user-drag: none; pointer-events: none; }
+[data-ts-live].is-dragging .ts-card { cursor: grabbing; }
+
+[data-ts-live] .ts-now {
+  display: block;
+  min-height: var(--ts-now-h, 0);
+  margin-top: clamp(1.75rem, 4.5vh, 2.75rem);
+}
+.ts-now > .ts-story { transition: opacity 0.25s var(--ease), transform 0.3s var(--ease); }
+.ts-now > .ts-story.is-leaving { opacity: 0; transform: translate3d(0, -0.5rem, 0); }
+.ts-now > .ts-story.is-entering { opacity: 0; transform: translate3d(0, 0.75rem, 0); }
+
+/* On the inner pages: a line under the heading, a button at the end. */
+.testimonials--page + .ip-sec:not(.ip-sec--dark) > .ip-sec-inner { border-top: 0; }
+/* The sections either side bring their own space. */
+.ip-sec:not(.ip-sec--dark) + .testimonials--page .ts-inner { padding-top: 0; }
+.testimonials--page:has(+ .ip-sec:not(.ip-sec--dark)) .ts-inner { padding-bottom: 0; }
+.testimonials--page .ts-quote { padding: 0; border: 0; }
+.ts-lead { max-width: 34rem; margin: 1.1rem auto 0; color: var(--ts-muted); font-size: clamp(1rem, 1.2vw, 1.15rem); line-height: 1.5; text-wrap: balance; }
+.ts-more { margin: clamp(1.75rem, 4vh, 2.5rem) 0 0; text-align: center; }
+
+/* A single client: the same card and words, without the ring. */
+.ts-single { display: grid; justify-items: center; margin: 0; text-align: center; }
+.ts-head + .ts-single { margin-top: clamp(2.5rem, 7vh, 4.5rem); }
+.ts-single .ts-card { cursor: default; }
+.ts-single .ts-card::after { content: none; }
+.ts-single .ts-quote { margin-top: clamp(1.75rem, 4.5vh, 2.75rem); }
+.ts-single .ts-role a { color: inherit; text-underline-offset: 0.2em; }
+
+@media (max-width: 47.99rem) {
+  .testimonials { --ts-card: clamp(9rem, 44vw, 12rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ts-now > .ts-story { transition: none; }
+}

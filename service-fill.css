@@ -1,0 +1,156 @@
+/* Service pages: sections laid out across the full width, with no empty
+   columns and no gaps in the last row of cards. Loaded after inner.css,
+   brand.css and card-images.css, on the service pages only. A section with
+   the class ip-sec--fill has its heading and words side by side and its
+   cards, steps or questions across the whole width beneath. */
+
+/* Headings */
+.ip-sec--fill .ip-head { align-items: start; }
+.ip-sec:not(.ip-sec--split) .ip-head:not(:has(> .ip-intro)) > .ip-h { grid-column: 1 / -1; max-width: none; }
+.ip-sec--fill .ip-intro > :first-child { margin-top: 0; }
+.ip-sec--fill .ip-intro p { max-width: none; }
+/* Longer words, in parts: the heading runs across, the words in two columns. */
+.ip-sec--words .ip-head > .ip-h { grid-column: 1 / -1; max-width: 32ch; }
+.ip-sec--words .ip-head > .ip-intro { grid-row: 3; grid-column: 1 / -1; margin-top: clamp(2rem, 5vh, 3rem); }
+.ip-sec--words .ip-intro > h3 { break-after: avoid; }
+@media (min-width: 56.01rem) {
+  .ip-sec--words .ip-intro { columns: 2; column-gap: clamp(2.5rem, 6vw, 6rem); }
+  .ip-sec--words .ip-intro > p { break-inside: avoid; }
+}
+
+/* Cards: every row is full. */
+@media (min-width: 64.01rem) {
+  .ip-sec .ip-grid[data-count="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ip-sec .ip-grid[data-count="8"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ip-sec .ip-grid:is([data-count="4"], [data-count="7"], [data-count="8"]) { column-gap: clamp(1.25rem, 2vw, 2rem); }
+  .ip-sec .ip-grid:is([data-count="3"], [data-count="6"]) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ip-sec .ip-grid[data-count="5"] { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .ip-sec .ip-grid[data-count="5"] > * { grid-column: span 2; }
+  .ip-sec .ip-grid[data-count="7"] { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .ip-sec .ip-grid[data-count="7"] > * { grid-column: span 3; }
+  .ip-sec .ip-grid[data-count="7"] > :nth-child(n + 5) { grid-column: span 4; }
+  /* Five cards: the last two share the row, picture beside the words. */
+  .ip-sec .ip-grid[data-count="5"] > :nth-child(n + 4) { grid-column: span 3; }
+  .ip-sec .ip-grid[data-count="5"] > .ip-card:nth-child(n + 4):has(> .ci-img) {
+    position: relative;
+    justify-content: center;
+    min-height: clamp(9rem, 13.2vw, 12.6rem);
+    padding-left: calc(50% + var(--in));
+  }
+  .ip-sec .ip-grid[data-count="5"] > .ip-card:nth-child(n + 4) > img.ci-img {
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 50%;
+    height: 100%;
+    margin: 0;
+    aspect-ratio: auto;
+    border: 0;
+    background: #edf3e6;
+    object-fit: contain;
+  }
+  .ip-sec .ip-grid[data-count="5"] > .ip-card:nth-child(n + 4) > a:not(.btn):last-child { margin-top: 0; }
+}
+@media (min-width: 40.01rem) and (max-width: 64rem) {
+  .ip-sec .ip-grid:is([data-count="3"], [data-count="5"], [data-count="7"]) > :last-child { grid-column: 1 / -1; }
+  .ip-sec .ip-grid:is([data-count="3"], [data-count="5"], [data-count="7"]) > :last-child > img.ci-img { aspect-ratio: 21 / 9; }
+}
+
+/* A line on its own above a list: one under the other, the list in columns. */
+.ip-sec .ip-grid:has(> .ip-card--soft:first-child > p:only-child) { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+.ip-sec .ip-grid > .ip-card--soft:first-child > p:only-child { max-width: none; color: var(--ip-forest); font-size: clamp(1.2rem, 1.7vw, 1.6rem); line-height: 1.4; }
+.ip-sec .ip-grid > .ip-card > h4:first-child ~ p { color: var(--ip-muted) !important; font-size: clamp(1rem, 1.05vw, 1.0938rem) !important; font-weight: 400 !important; line-height: 1.7 !important; }
+.ip-sec .ip-card > h4:first-child ~ p { padding-top: 0.8rem; border-top: 1px solid var(--ip-line); }
+@media (min-width: 40.01rem) {
+  .ip-sec .ip-grid > .ip-card--soft:first-child:has(> p:only-child) + .ip-card { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem clamp(1.5rem, 3vw, 3rem); }
+  .ip-sec .ip-grid > .ip-card--soft:first-child:has(> p:only-child) + .ip-card > :is(h4, p:last-child:nth-of-type(3n + 1)) { grid-column: 1 / -1; }
+}
+
+/* Plain lists in the body (the platforms we build with). */
+.ip-sec .ip-body > ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(1.5rem, 3vw, 3rem); }
+.ip-sec .ip-body > ul > li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1rem; margin: 0; padding: 1.1rem 0; border-top: 1px solid var(--ip-line); color: var(--ip-forest); }
+.ip-sec .ip-body > ul > li::before { display: none; }
+.ip-sec .ip-body > ul > li > small { color: var(--ip-muted); font-size: 0.875rem; }
+@media (max-width: 56rem) { .ip-sec .ip-body > ul { grid-template-columns: minmax(0, 1fr); } }
+
+/* Steps: across the page, picture above the words. */
+@media (min-width: 40.01rem) {
+  .ip-sec--fill .ip-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2.5rem, 6vh, 4rem) clamp(1.5rem, 3vw, 3rem); border-top: 0; }
+  .ip-sec--fill .ip-steps > .ip-step.ip-step { display: flex; flex-direction: column; gap: 0.65rem; margin: 0; padding: 0; border: 0; }
+  .ip-sec--fill .ip-steps > .ip-step.ip-step::before { position: static; padding: 0; }
+  .ip-sec--fill .ip-steps > .ip-step.ip-step::after { display: none; }
+  .ip-sec--fill .ip-steps > .ip-step.ip-step > p { margin: 0; }
+  .ip-sec--fill .ip-steps > .ip-step.ip-step > img.st-img { order: -1; float: none; width: 100%; margin: 0 0 0.6rem; aspect-ratio: 16 / 9; }
+}
+@media (min-width: 40.01rem) and (max-width: 64rem) {
+  .ip-sec--fill .ip-steps > .ip-step:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .ip-sec--fill .ip-steps > .ip-step.ip-step:last-child:nth-child(odd) > img.st-img { aspect-ratio: 21 / 9; }
+}
+@media (min-width: 64.01rem) {
+  .ip-sec--fill .ip-steps { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .ip-sec--fill .ip-steps > .ip-step { grid-column: span 2; }
+  .ip-sec--fill .ip-steps:has(> :nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ip-sec--fill .ip-steps:has(> :nth-child(4):last-child) > .ip-step { grid-column: auto; }
+  .ip-sec--fill .ip-steps:has(> :nth-child(5):last-child) > .ip-step:nth-child(n + 4) { grid-column: span 3; }
+  .ip-sec--fill .ip-steps:has(> :nth-child(5):last-child) > .ip-step.ip-step:nth-child(n + 4) {
+    display: grid; grid-template-columns: minmax(0, 42%) minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 0.65rem clamp(1.25rem, 2vw, 2rem);
+  }
+  .ip-sec--fill .ip-steps:has(> :nth-child(5):last-child) > .ip-step.ip-step:nth-child(n + 4)::before { grid-area: 1 / 2; }
+  .ip-sec--fill .ip-steps:has(> :nth-child(5):last-child) > .ip-step.ip-step:nth-child(n + 4) > * { grid-column: 2; }
+  .ip-sec--fill .ip-steps:has(> :nth-child(5):last-child) > .ip-step.ip-step:nth-child(n + 4) > img.st-img { grid-area: 1 / 1 / span 3; align-self: start; aspect-ratio: 16 / 11; margin: 0; }
+}
+
+/* Questions: two columns, each opening on its own. */
+.ip-sec--fill .ip-faqs { display: grid; gap: 0.75rem; }
+.ip-sec--fill .ip-faqs > .ip-faq { align-content: start; margin: 0; }
+.ip-sec--fill .ip-faqs > .ip-faq + .ip-faq { counter-reset: none; }
+.ip-sec--fill .ip-faqs { counter-reset: ip-faq; }
+.ip-sec--fill .ip-faqs > .ip-faq { counter-reset: none; }
+@media (min-width: 56.01rem) { .ip-sec--fill .ip-faqs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 2rem); } }
+
+/* A photograph beside words is as tall as they are. */
+@media (min-width: 56.01rem) {
+  .ip-sec--split .ip-sec-inner:has(.ip-body > :is(.ip-figure, img):only-child) { align-items: stretch; }
+  .ip-sec--split .ip-body:has(> :is(.ip-figure, img):only-child) { position: relative; min-height: 24rem; }
+  .ip-sec--split .ip-body > .ip-figure:only-child { position: absolute; inset: 0; }
+  .ip-sec--split .ip-body > .ip-figure:only-child > img, .ip-sec--split .ip-body > img:only-child { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; }
+}
+/* A quotation: under the heading, in the space beside the words. */
+.ip-head > .ip-quoted { grid-row: 4; margin-top: 1.5rem; }
+@media (min-width: 56.01rem) {
+  .ip-sec--fill .ip-head:has(> .ip-quoted) { grid-template-rows: auto auto 1fr; }
+  .ip-sec--fill .ip-head:has(> .ip-quoted) > .ip-intro:not(.ip-quoted) { grid-row: 2 / span 2; }
+  .ip-sec--fill .ip-head > .ip-quoted { grid-row: 3; grid-column: 1; max-width: 36rem; margin-top: clamp(1.5rem, 4vh, 2.25rem); }
+}
+/* A card alone in the body: its words run across it. */
+.ip-sec--fill .ip-body > .ip-card > p { max-width: none; }
+.ip-sec--fill .ip-body > .ip-card:first-child > p:only-child { color: var(--ip-forest); font-size: clamp(1.2rem, 1.7vw, 1.6rem); line-height: 1.4; }
+/* A card beside words: as tall as they are, a line to each point. */
+@media (min-width: 56.01rem) {
+  .ip-sec--split .ip-sec-inner:has(.ip-body > .ip-card:only-child) { align-items: stretch; }
+  .ip-sec--split .ip-body > .ip-card:only-child { height: 100%; }
+  .ip-sec--split .ip-body > .ip-card:only-child > ul { display: flex; flex: 1; flex-direction: column; justify-content: space-between; }
+  .ip-sec--split .ip-body > .ip-card:only-child > ul > li { flex: 1; display: flex; gap: 0.35em; align-items: center; margin: 0; padding-left: 0; border-top: 1px solid var(--ip-line); }
+  .ip-sec--split .ip-body > .ip-card:only-child > ul > li::before { display: none; }
+}/* An odd last question runs across both columns. */
+.ip-sec--fill .ip-faqs > .ip-faq:nth-child(3) { grid-column: 1 / -1; }
+@media (min-width: 56.01rem) { .ip-sec--fill .ip-faqs:has(> :nth-child(3)) { row-gap: 0.75rem; } }
+/* Closing lines under the cards. */
+.ip-sec .ip-grid ~ p { max-width: none; }
+
+/* Figures (the case study): a line above, then the numbers in a row of cards. */
+.ip-body > .ip-figs-h { margin-bottom: -0.5rem; color: var(--ip-muted); }
+.ip-figs.ip-figs { gap: clamp(1rem, 2vw, 2rem); margin-top: 1.25rem; }
+.ip-body > h3 + p + .ip-figs { margin-top: clamp(1.5rem, 4vh, 2.25rem); }
+.ip-figs > .ip-card--stat { gap: 0.6rem; color: var(--ip-forest); }
+.ip-figs > .ip-card--stat > .ip-stat { font-size: clamp(2.25rem, 3.4vw, 3.5rem) !important; }
+.ip-figs > .ip-card--stat > small { color: var(--ip-muted); font-size: 0.875rem; line-height: 1.5; }
+.ip-sec .ip-grid > .ip-card > h4:first-child ~ p.ip-stat--sm { color: var(--ip-forest) !important; font-size: clamp(2rem, 2.8vw, 2.75rem) !important; font-weight: 500 !important; line-height: 1 !important; }
+.ip-sec .ip-card:has(> .ip-stat--sm) > h4:first-child ~ p:not(.ip-stat--sm) { padding-top: 0; border-top: 0; }
+@media (min-width: 40.01rem) and (max-width: 64rem) { .ip-figs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 40rem) { .ip-sec .ip-grid.ip-figs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* A heading with words beside it and nothing beneath: no empty space left over. */
+.ip-sec--fill .ip-head:last-child { align-items: center; }
+
+/* Education SEO is a long page of short sections: closer together. */
+body[data-service="education-seo"] { --ip-space: clamp(3.25rem, 8vh, 5rem); }
+body[data-service="education-seo"] .ip-head { margin-bottom: clamp(2rem, 5vh, 3.25rem); }

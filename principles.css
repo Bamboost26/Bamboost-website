@@ -1,0 +1,111 @@
+/* Section 03, the bamboo principle: a two-column editorial layout. On the
+   left the statement and the call to action; on the right
+   the original growth film, scrubbed by scroll (js/principles-motion.js). */
+.principles {
+  --principles-paper: #f7f7f2;
+  --principles-ink: #123b22;
+  --principles-sage: #52664c;
+  --principles-muted: #52664c;
+  --principles-line: rgb(18 59 34 / 0.14);
+  --growth-top: 5rem;
+  position: relative;
+  background: var(--principles-paper);
+  color: var(--principles-ink);
+}
+.principles-stage {
+  position: relative;
+  padding: clamp(3rem, 9vh, 6rem) var(--pad);
+}
+.principles-growth-track { width: min(100%, 76rem); margin-inline: auto; }
+.principles-atlas {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
+}
+
+.principles-copy { position: relative; z-index: 1; max-width: 38rem; }
+.principles-eyebrow { color: var(--principles-muted); }
+.principles-statement {
+  margin: 0;
+  font-size: clamp(1.9rem, min(3.5vw, 6.4vh), 3.55rem);
+  font-weight: 500;
+  line-height: 1.07;
+  letter-spacing: 0;
+  text-wrap: pretty;
+}
+.principles-statement em { font-style: normal; color: var(--principles-sage); }
+[data-growth-motion] .principles-statement .w { opacity: var(--o, 0.14); }
+
+.principles-cta { margin-top: clamp(1.5rem, 4.5vh, 2.75rem); }
+.principles-cta .icon-diagonal { flex: none; }
+
+/* The film: portrait, contained, standing on the bottom of the stage. Its
+   white ground takes on the paper colour, and its edges fade into the page. */
+.principles-film {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 26rem);
+  aspect-ratio: 9 / 16;
+  -webkit-mask-image:
+    linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%),
+    linear-gradient(180deg, transparent 0%, #000 7%, #000 92%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%),
+    linear-gradient(180deg, transparent 0%, #000 7%, #000 92%, transparent 100%);
+  mask-composite: intersect;
+  pointer-events: none;
+}
+/* The video is the frame source; each frame is painted into the canvas
+   (js/principles-motion.js), which is what shows. */
+.principles-film video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  visibility: hidden;
+}
+.principles-film canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* In front of the green cover while it pulls away (js/seo-transition.js). */
+.principles[data-seo-handoff] { z-index: 3; }
+/* Its own layer through the zoom-out, so scaling it does not redraw it. */
+.principles[data-seo-zooming] { will-change: transform, opacity; }
+
+/* Pinned: the stage holds the screen while the bamboo grows. */
+[data-growth-wide] { height: calc(100dvh - var(--growth-top) + var(--growth-travel) + var(--seo-hold, 0px)); }
+[data-growth-wide] .principles-stage {
+  position: sticky;
+  top: var(--growth-top);
+  height: calc(100dvh - var(--growth-top));
+  display: grid;
+  padding-block: clamp(0.75rem, 2.5vh, 2rem);
+  background: var(--principles-paper);
+}
+[data-growth-wide] .principles-growth-track,
+[data-growth-wide] .principles-atlas { height: 100%; min-height: 0; }
+[data-growth-wide] .principles-atlas { grid-template-rows: minmax(0, 1fr); }
+[data-growth-wide] .principles-film { height: 100%; width: auto; max-width: 100%; align-self: end; }
+
+@media (max-width: 55.99rem) {
+  .principles-atlas { grid-template-columns: minmax(0, 1fr); }
+  .principles-copy { max-width: none; }
+  .principles-film { width: min(100%, 20rem); }
+  [data-growth-wide] .principles-atlas {
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 0.5rem;
+    align-items: stretch;
+  }
+  [data-growth-wide] .principles-film { width: auto; justify-self: center; }
+  [data-growth-wide] .principles-statement { font-size: clamp(1.35rem, min(6.4vw, 4.4vh), 2.5rem); }
+  [data-growth-wide] .principles-eyebrow { margin-bottom: 0.6rem; }
+  [data-growth-wide] .principles-cta { margin-top: 1.1rem; }
+}
+

@@ -1,0 +1,576 @@
+/* ==========================================================
+   Inner pages: About, Services and each service, Case Studies, Blog and
+   its posts, Contact and FAQ. The words come from bamboost.in; the look is
+   the homepage's: paper and forest green, large Google Sans headings with a
+   numbered label above, hairlines instead of boxes, wide photographs with
+   soft corners, forest bands for processes and the closing, and a lot of
+   room around everything.
+   ========================================================== */
+
+.inner-page {
+  --ip-forest: #123b22;
+  --ip-green: #24492d;
+  --ip-paper: #f7f7f2;
+  --ip-sage: #b6d6a5;
+  --ip-muted: #52664c;
+  --ip-line: rgb(18 59 34 / 14%);
+  --ip-tint: color-mix(in srgb, var(--ip-paper) 74%, var(--ip-sage));
+  --ip-w: 90rem;
+  --ip-top: clamp(8.5rem, 22vh, 12.5rem);
+  --ip-space: clamp(6rem, 15vh, 10.5rem);
+  --ip-gap: clamp(2.75rem, 8vw, 9rem);
+  --ip-radius: 1.25rem;
+  background: var(--ip-paper);
+  color: var(--ip-forest);
+}
+.inner-page main { display: block; }
+
+/* The header ------------------------------------------------------------- */
+/* Past the opening the logo stays at the top left (as on the homepage); a
+   band of the page's own colour fades in behind it so it never sits on top
+   of text. */
+.inner-page .site-header::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: -1;
+  height: clamp(6rem, 14vh, 8rem);
+  background: linear-gradient(var(--ip-paper) 66%, rgb(247 247 242 / 0%));
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s var(--ease);
+}
+.inner-page .site-header[data-night]::before { background: linear-gradient(var(--ip-forest) 66%, rgb(18 59 34 / 0%)); }
+html:is([data-nav-float], [data-ip-scrolled]) .inner-page .site-header::before { opacity: 1; }
+html[data-menu-open] .inner-page .site-header::before { opacity: 0; }
+
+/* Buttons ------------------------------------------------------------------ */
+.ip-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: clamp(1.75rem, 4.5vh, 2.75rem); }
+.ip-btn {
+  justify-content: center;
+  min-height: var(--control-height);
+  padding: 0.8rem 1.35rem;
+  /* Filled, a shade lighter on hover (dark sections turn the colours round). */
+  border: 1px solid var(--ip-green);
+  background: var(--ip-green);
+  color: var(--ip-paper);
+  font-weight: 500;
+}
+.ip-btn:hover { background: var(--ip-forest); border-color: var(--ip-forest); color: var(--ip-paper); }
+.ip-btn--ghost { background: var(--ip-sage); border-color: var(--ip-sage); color: var(--ip-forest); }
+.ip-btn--ghost:hover { background: var(--ip-forest); border-color: var(--ip-forest); color: var(--ip-paper); }
+:is(.ip-intro, .ip-body) p:has(> .ip-btn) { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: clamp(1.75rem, 4.5vh, 2.75rem); }
+
+/* Accents: a word set apart in a heading, as on the homepage. */
+:is(.ip-title, .ip-h, .ip-cta-title, .ip-prose h2) em { font-style: normal; color: var(--ip-muted); }
+
+/* Labels -------------------------------------------------------------------- */
+.ip-eyebrow,
+.ip-kicker {
+  color: var(--ip-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.ip-eyebrow { display: flex; align-items: center; gap: 0.9em; }
+.ip-eyebrow::before { content: ""; width: 1.75rem; height: 1px; background: currentColor; opacity: 0.5; }
+.ip-kicker { margin-bottom: clamp(1.25rem, 3vh, 1.75rem); }
+.ip-kicker:empty { display: none; }
+.ip-kicker[data-index]:empty { display: flex; }
+.ip-kicker[data-index]:empty::before { padding-right: 0; border: 0; }
+.ip-tag {
+  display: inline-block;
+  width: fit-content;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--ip-line);
+  border-radius: 999px;
+  color: var(--ip-forest);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+/* Opening ------------------------------------------------------------------- */
+/* The heading takes the full width over a hairline; below it the
+   introduction reads on the left and the actions wait on the right. A
+   photograph, if the page has one, runs wide beneath. */
+.ip-hero { padding: var(--ip-top) var(--pad) clamp(3rem, 8vh, 5rem); }
+.ip-hero + .ip-sec { padding-top: clamp(4.5rem, 12vh, 8rem); }
+.ip-hero + .ip-sec--dark { margin-top: clamp(1.5rem, 4vh, 3rem); padding-top: var(--ip-space); }
+.ip-hero-inner {
+  display: grid;
+  gap: clamp(3.5rem, 10vh, 6.5rem);
+  max-width: var(--ip-w);
+  margin-inline: auto;
+}
+.ip-hero-text {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  grid-auto-flow: row dense;
+  column-gap: var(--ip-gap);
+  align-items: start;
+}
+.ip-hero-text > * { grid-column: 1 / -1; }
+.ip-hero-text > .ip-eyebrow { margin-top: clamp(2.25rem, 6vh, 3.5rem); }
+.ip-title {
+  /* The line length is held by the padding, so the hairline beneath runs
+     the full width. */
+  margin-top: clamp(1.25rem, 3vh, 1.75rem);
+  padding-right: max(0px, 100% - 21ch);
+  padding-bottom: clamp(2.5rem, 7vh, 4.5rem);
+  border-bottom: 1px solid var(--ip-line);
+  font-size: clamp(2.6rem, 1.15rem + 4.1vw, 6rem);
+  font-weight: 500;
+  line-height: 0.99;
+  text-wrap: balance;
+}
+.ip-hero-text > :is(.ip-lead, .ip-meta, .ip-note) { grid-column: 1; }
+.ip-hero-text > :is(.ip-actions, .ip-benefits) { grid-column: 2; }
+.ip-hero-text > .ip-title + * { margin-top: clamp(2.5rem, 7vh, 4.5rem); }
+.ip-hero-text > .ip-actions { justify-content: flex-start; }
+.ip-hero-text > .ip-benefits { margin-top: clamp(1.25rem, 3vh, 1.75rem); }
+.ip-lead {
+  max-width: 40rem;
+  color: var(--ip-muted);
+  font-size: clamp(1.08rem, 1.3vw, 1.25rem);
+  line-height: 1.6;
+}
+.ip-hero-text > .ip-lead + .ip-lead { margin-top: 1rem; }
+.ip-meta { color: var(--ip-muted); font-size: 0.9375rem; line-height: 1.6; }
+.ip-note { margin-top: 1.25rem; color: var(--ip-muted); font-size: 0.875rem; }
+.ip-benefits { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.ip-benefits .ip-tag { padding: 0.5rem 0.9rem; font-weight: 500; text-transform: none; font-size: 0.875rem; }
+
+.ip-hero-media { margin: 0; }
+.ip-hero-media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 21 / 9;
+  border-radius: var(--ip-radius);
+  object-fit: cover;
+  object-position: 50% 45%;
+}
+.ip-hero-stats { max-width: var(--ip-w); margin: clamp(3.5rem, 9vh, 6rem) auto 0; }
+
+/* Sections ------------------------------------------------------------------ */
+.ip-sec { padding: var(--ip-space) var(--pad); }
+.ip-sec[data-nav-hero] { padding-top: var(--ip-top); }
+.ip-sec-inner { max-width: var(--ip-w); margin-inline: auto; }
+/* Light sections in a row are divided by a hairline the width of the text. */
+.ip-sec:not(.ip-sec--dark) + .ip-sec:not(.ip-sec--dark) { padding-top: 0; }
+.ip-sec:not(.ip-sec--dark) + .ip-sec:not(.ip-sec--dark) > .ip-sec-inner { padding-top: var(--ip-space); border-top: 1px solid var(--ip-line); }
+
+/* The section's heading: label and title on the left, the introduction
+   beside them on the right. */
+.ip-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  column-gap: var(--ip-gap);
+  align-items: end;
+  margin-bottom: clamp(3.5rem, 10vh, 6.5rem);
+}
+.ip-head > * { grid-column: 1 / -1; }
+.ip-head > .ip-kicker { grid-row: 1; grid-column: 1; }
+.ip-head > .ip-h { grid-row: 2; grid-column: 1; }
+.ip-head > .ip-intro { grid-row: 2; grid-column: 2; }
+.ip-head:last-child { margin-bottom: 0; }
+.ip-h {
+  max-width: 20ch;
+  font-size: clamp(2.1rem, 1.15rem + 2.7vw, 4rem);
+  font-weight: 500;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+h1.ip-h { max-width: 21ch; font-size: clamp(2.6rem, 1.15rem + 4.1vw, 6rem); line-height: 0.99; }
+.ip-head > .ip-intro > .ip-lead:only-child { margin: 0; }
+
+/* Split: the heading holds on the left while the content reads on the right. */
+.ip-sec--split .ip-sec-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--ip-gap);
+  align-items: start;
+}
+.ip-sec--split .ip-head { display: block; position: sticky; top: clamp(6.5rem, 15vh, 8.5rem); margin-bottom: 0; }
+.ip-sec--split .ip-head > .ip-intro { margin-top: clamp(1.5rem, 4vh, 2.25rem); }
+/* With a form, the form's side is the wider one and stays put. */
+.ip-sec--split:has(.ip-head .ip-form) .ip-sec-inner { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); }
+.ip-sec--split .ip-head:has(.ip-form) { position: static; }
+.ip-head:has(.ip-form) .ip-intro > .ip-form { margin-top: clamp(2.25rem, 6vh, 3.5rem); }
+/* Contact: the heading runs across the top in two lines, then the form on
+   the left and the contact card on the right, level with the form's intro. */
+@media (min-width: 56.0625rem) {
+  .ip-sec--split:has(.ip-head .ip-form) .ip-sec-inner { row-gap: 0; }
+  .ip-sec--split .ip-head:has(.ip-form) { display: contents; }
+  .ip-head:has(.ip-form) > .ip-kicker { grid-column: 1 / -1; grid-row: 1; }
+  .ip-head:has(.ip-form) > h1.ip-h { grid-column: 1 / -1; grid-row: 2; max-width: none; }
+  .ip-head:has(.ip-form) > h1.ip-h em { display: block; }
+  .ip-head:has(.ip-form) > .ip-intro { grid-column: 1; grid-row: 3; }
+  .ip-sec--split:has(.ip-head .ip-form) .ip-body {
+    grid-column: 2;
+    grid-row: 3;
+    justify-self: end;
+    width: 100%;
+    margin-top: clamp(1.5rem, 4vh, 2.25rem);
+  }
+}
+
+/* Running text -------------------------------------------------------------- */
+:is(.ip-intro, .ip-body) > * + * { margin-top: 1.25rem; }
+:is(.ip-intro, .ip-body, .ip-card, .ip-faq-a) p,
+:is(.ip-intro, .ip-body, .ip-card, .ip-faq-a) li {
+  color: var(--ip-muted);
+  font-size: clamp(1rem, 1.05vw, 1.0938rem);
+  line-height: 1.7;
+}
+:is(.ip-intro, .ip-body) p { max-width: 44rem; }
+:is(.ip-intro, .ip-body, .ip-card, .ip-prose, .ip-faq-a) strong { color: var(--ip-forest); font-weight: 600; }
+.ip-body > h3, .ip-intro > h3 {
+  margin-top: clamp(2.5rem, 6vh, 3.5rem);
+  font-size: clamp(1.3rem, 1.8vw, 1.75rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+.ip-intro > h3:first-child, .ip-body > h3:first-child { margin-top: 0; }
+.ip-body > h3 + p, .ip-intro > h3 + p { margin-top: 0.75rem; }
+.ip-body h4, .ip-card h4 { font-size: 1.05rem; font-weight: 600; line-height: 1.3; }
+.ip-body > * + :is(.ip-grid, .ip-card, .ip-table, .ip-figure, .ip-steps, .ip-faq) { margin-top: clamp(2.5rem, 6vh, 3.75rem); }
+:is(.ip-intro, .ip-body, .ip-card, .ip-faq-a, .ip-prose) a:not(.btn):not(.ip-card) {
+  color: var(--ip-forest);
+  text-decoration: underline;
+  text-decoration-color: rgb(18 59 34 / 35%);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  transition: text-decoration-color 0.3s var(--ease);
+}
+:is(.ip-intro, .ip-body, .ip-card, .ip-faq-a, .ip-prose) a:not(.btn):not(.ip-card):hover { text-decoration-color: currentColor; }
+:is(.ip-intro, .ip-body, .ip-card, .ip-faq-a, .ip-prose) ul > li { position: relative; padding-left: 1.5rem; }
+:is(.ip-intro, .ip-body, .ip-card, .ip-faq-a, .ip-prose) ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.82em;
+  width: 0.65rem;
+  height: 1px;
+  background: currentColor;
+}
+:is(.ip-intro, .ip-body, .ip-card, .ip-faq-a, .ip-prose) li + li { margin-top: 0.6rem; }
+:is(.ip-intro, .ip-body, .ip-card, .ip-faq-a, .ip-prose) ol:not(.ip-steps) { list-style: decimal; padding-left: 1.5rem; }
+:is(.ip-intro, .ip-body, .ip-card, .ip-faq-a, .ip-prose) ol:not(.ip-steps) > li::marker { color: var(--ip-forest); font-weight: 600; }
+.ip-figure { margin: 0; }
+.ip-figure img, .ip-body > img, .ip-card img, .ip-prose img { width: 100%; height: auto; border-radius: var(--ip-radius); }
+.ip-body .ip-figure img { aspect-ratio: 16 / 9; object-fit: cover; }
+.ip-figure figcaption { margin-top: 0.75rem; color: var(--ip-muted); font-size: 0.875rem; }
+
+/* Points: columns of entries on hairlines, no boxes. --------------- */
+.ip-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: clamp(3rem, 8vh, 5rem) clamp(2rem, 4vw, 4rem);
+}
+.ip-grid:is([data-count="2"], [data-count="4"]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ip-grid[data-count="1"] { grid-template-columns: minmax(0, 1fr); }
+.ip-sec--split .ip-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
+.ip-sec--split .ip-grid:is([data-count="2"], [data-count="4"]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ip-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  color: var(--ip-forest);
+}
+.ip-card > * { margin: 0; }
+.ip-grid > .ip-card:not(.ip-card--soft):not(.ip-card--dark) { padding-top: clamp(1.4rem, 3vh, 1.9rem); border-top: 1px solid var(--ip-line); }
+/* A card's title: a heading, or a short first line set as one. */
+.ip-card :is(h3, h4),
+.ip-card:not(.ip-card--plain) > p:first-child:not(:only-child):not(:has(img, .ip-btn)),
+.ip-grid > .ip-card:not(.ip-card--link) > p:first-of-type:not(:only-of-type):not(:has(img, .ip-btn)) {
+  color: var(--ip-forest);
+  font-size: clamp(1.2rem, 1.5vw, 1.45rem);
+  font-weight: 500;
+  line-height: 1.25;
+}
+.ip-card > a:not(.btn):last-child { margin-top: auto; padding-top: 0.5rem; }
+/* A card on its own is a quiet panel. */
+:is(.ip-body, .ip-intro, .ip-prose) > .ip-card:not(.ip-card--soft):not(.ip-card--dark) {
+  padding: clamp(1.75rem, 3vw, 2.75rem);
+  border: 1px solid var(--ip-line);
+  border-radius: var(--ip-radius);
+}
+.ip-card--soft { padding: clamp(1.75rem, 3vw, 2.75rem); border-radius: var(--ip-radius); background: var(--ip-tint); }
+.ip-card--soft p { color: var(--ip-green); }
+.ip-card--dark { padding: clamp(1.75rem, 3vw, 2.75rem); border-radius: var(--ip-radius); background: var(--ip-forest); color: var(--ip-paper); }
+.ip-card--dark :is(h3, h4), .ip-card--dark > p:first-child { color: var(--ip-paper) !important; }
+.ip-card--dark p, .ip-card--dark li { color: var(--ip-sage); }
+.ip-card--dark a:not(.btn) { color: var(--ip-paper) !important; }
+.ip-card--dark .ip-btn { background: var(--ip-paper); color: var(--ip-forest); border-color: var(--ip-paper); }
+.ip-card--dark .ip-btn:hover { background: var(--ip-sage); border-color: var(--ip-sage); color: var(--ip-forest); }
+/* A result: the number first, large. */
+.ip-stat {
+  color: var(--ip-forest) !important;
+  font-size: clamp(2.75rem, 4.6vw, 4.75rem) !important;
+  font-weight: 500;
+  line-height: 0.95 !important;
+  font-variant-numeric: tabular-nums;
+}
+/* A card that is a link (blog posts, case studies): set like an index entry. */
+.ip-card--link { transition: color 0.35s var(--ease); }
+.ip-card--link .ip-tag { padding: 0; border: 0; color: var(--ip-muted); font-size: 0.75rem; }
+.ip-card--link h3 { font-size: clamp(1.3rem, 1.75vw, 1.7rem) !important; line-height: 1.2 !important; transition: color 0.35s var(--ease); }
+.ip-card--link h3 + p { color: var(--ip-muted); font-size: 0.875rem; }
+.ip-card--link:hover h3 { color: var(--ip-muted); }
+.ip-card--link > img:first-child { aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 0.5rem; }
+
+/* Steps: a numbered list down the page, like the homepage's questions. ------- */
+.ip-steps { counter-reset: ip-step; border-top: 1px solid var(--ip-line); }
+.ip-step {
+  counter-increment: ip-step;
+  display: grid;
+  grid-template-columns: clamp(3rem, 5vw, 4.5rem) minmax(0, 1fr);
+  row-gap: 0.65rem;
+  padding: clamp(1.75rem, 4.5vh, 2.6rem) 0;
+  border-bottom: 1px solid var(--ip-line);
+}
+.ip-step::before {
+  content: counter(ip-step, decimal-leading-zero);
+  content: counter(ip-step, decimal-leading-zero) / "";
+  grid-row: 1 / span 20;
+  padding-top: 0.45em;
+  color: var(--ip-muted);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.ip-step > * { grid-column: 2; margin: 0; }
+.ip-step > p:empty { display: none; }
+.ip-step > :is(h3, h4),
+.ip-step > p:empty + p,
+.ip-step > p:first-child:not(:empty):not(:only-child) {
+  color: var(--ip-forest);
+  font-size: clamp(1.2rem, 1.6vw, 1.5rem);
+  font-weight: 500;
+  line-height: 1.25;
+}
+.ip-step p, .ip-step li { color: var(--ip-muted); line-height: 1.7; }
+
+/* Dark bands (the processes) ------------------------------------------------- */
+.ip-sec--dark {
+  --ip-line: rgb(182 214 165 / 22%);
+  background: var(--ip-forest);
+  color: var(--ip-paper);
+}
+.ip-sec--dark .ip-kicker { color: var(--ip-sage); }
+.ip-sec--dark .ip-step::before { color: var(--ip-sage); }
+.ip-sec--dark :is(.ip-step p, .ip-step li, .ip-intro p, .ip-body p, .ip-body li, .ip-card p, .ip-lead) { color: rgb(247 247 242 / 74%); }
+.ip-sec--dark :is(.ip-step > :is(h3, h4), .ip-step > p:empty + p, .ip-step > p:first-child:not(:empty):not(:only-child)) { color: var(--ip-paper); }
+.ip-sec--dark :is(.ip-intro, .ip-body, .ip-card) strong { color: var(--ip-paper); }
+.ip-sec--dark :is(.ip-h, .ip-title) em { color: var(--ip-sage); }
+.ip-sec--dark .ip-card :is(h3, h4), .ip-sec--dark .ip-grid > .ip-card > p:first-of-type:not(:only-of-type) { color: var(--ip-paper); }
+.ip-sec--dark .ip-card--soft { background: rgb(182 214 165 / 10%); }
+.ip-sec--dark .ip-btn { background: var(--ip-paper); color: var(--ip-forest); border-color: var(--ip-paper); }
+.ip-sec--dark .ip-btn:hover { background: var(--ip-sage); border-color: var(--ip-sage); color: var(--ip-forest); }
+.ip-sec--dark .ip-btn--ghost { background: var(--ip-sage); color: var(--ip-forest); border-color: var(--ip-sage); }
+.ip-sec--dark a:not(.btn) { color: var(--ip-paper) !important; }
+.ip-sec--dark + .ip-sec--dark { padding-top: 0; }
+.ip-sec--dark + .ip-sec--dark > .ip-sec-inner { padding-top: var(--ip-space); border-top: 1px solid var(--ip-line); }
+
+/* Questions: as on the homepage, numbered rows on hairlines. ------------------ */
+.ip-faq { counter-reset: ip-faq; border-top: 1px solid var(--ip-line); }
+.ip-faq + .ip-faq { margin-top: clamp(2.5rem, 6vh, 3.5rem); }
+.ip-faq-item { counter-increment: ip-faq; border-bottom: 1px solid var(--ip-line); }
+.ip-faq-item summary {
+  display: grid;
+  grid-template-columns: clamp(2.6rem, 4.4vw, 4rem) minmax(0, 1fr) 1.1rem;
+  align-items: baseline;
+  column-gap: 0;
+  padding: clamp(1.35rem, 2.8vh, 1.9rem) 0;
+  list-style: none;
+  cursor: pointer;
+}
+.ip-faq-item summary::-webkit-details-marker { display: none; }
+.ip-faq-item summary::before {
+  content: counter(ip-faq, decimal-leading-zero);
+  content: counter(ip-faq, decimal-leading-zero) / "";
+  color: var(--ip-muted);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.ip-faq-q {
+  padding-right: 1.5rem;
+  font-size: clamp(1.1rem, 1.5vw, 1.4rem);
+  font-weight: 400;
+  line-height: 1.3;
+  transition: color 0.35s var(--ease);
+}
+.ip-faq-item summary:hover .ip-faq-q, .ip-faq-item[open] .ip-faq-q { color: var(--ip-muted); }
+.ip-faq-icon { position: relative; align-self: center; width: 1.1rem; height: 1.1rem; transition: transform 0.55s var(--ease); }
+.ip-faq-icon::before, .ip-faq-icon::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  transition: transform 0.55s var(--ease);
+}
+.ip-faq-icon::after { transform: rotate(90deg); }
+.ip-faq-item[open] .ip-faq-icon { transform: rotate(180deg); }
+.ip-faq-item[open] .ip-faq-icon::after { transform: rotate(0deg); }
+.ip-faq-a { max-width: 48rem; padding: 0 2.6rem clamp(1.6rem, 3.4vh, 2.2rem) clamp(2.6rem, 4.4vw, 4rem); }
+.ip-faq-a > * + * { margin-top: 0.8rem; }
+.ip-sec--dark .ip-faq-item summary::before { color: var(--ip-sage); }
+.ip-sec--dark .ip-faq-item summary:hover .ip-faq-q, .ip-sec--dark .ip-faq-item[open] .ip-faq-q { color: var(--ip-sage); }
+
+/* Tables and quotes ------------------------------------------------------------ */
+.ip-table { overflow-x: auto; border-top: 1px solid var(--ip-forest); }
+.ip-table table { width: 100%; min-width: 34rem; border-collapse: collapse; font-size: 0.975rem; line-height: 1.55; }
+.ip-table :is(th, td) { padding: 1.05rem 1.25rem 1.05rem 0; border-bottom: 1px solid var(--ip-line); text-align: left; vertical-align: top; }
+.ip-table th { color: var(--ip-forest); font-size: 0.8125rem; font-weight: 600; text-transform: uppercase; }
+.ip-table td { color: var(--ip-muted); }
+.ip-table td:first-child { color: var(--ip-forest); font-weight: 500; }
+.ip-quote, .ip-body blockquote, .ip-prose blockquote {
+  padding-left: clamp(1.5rem, 3.5vw, 2.5rem);
+  border-left: 2px solid var(--ip-sage);
+  color: var(--ip-forest);
+  font-size: clamp(1.3rem, 2.1vw, 1.9rem);
+  line-height: 1.35;
+}
+.ip-quote :is(p, blockquote) { color: var(--ip-forest); font-size: inherit; line-height: inherit; border: 0; padding: 0; }
+.ip-quote figcaption { margin-top: 1.25rem; color: var(--ip-muted); font-size: 0.9375rem; }
+
+/* Blog posts ---------------------------------------------------------------------- */
+.ip-post { padding: 0 var(--pad) var(--ip-space); }
+.ip-post-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 21rem);
+  gap: var(--ip-gap);
+  align-items: start;
+  max-width: var(--ip-w);
+  margin-inline: auto;
+}
+.ip-prose { max-width: 46rem; }
+.ip-prose > * + * { margin-top: 1.3rem; }
+.ip-prose p, .ip-prose li { color: var(--ip-green); font-size: clamp(1.03rem, 1.12vw, 1.125rem); line-height: 1.8; }
+.ip-prose h2 { margin-top: clamp(3.5rem, 9vh, 5rem); font-size: clamp(1.75rem, 2.6vw, 2.6rem); font-weight: 500; line-height: 1.12; text-wrap: balance; }
+.ip-prose h3 { margin-top: clamp(2.25rem, 5vh, 2.75rem); font-size: clamp(1.25rem, 1.7vw, 1.55rem); font-weight: 500; line-height: 1.25; }
+.ip-prose h4 { margin-top: 1.75rem; font-size: 1.1rem; font-weight: 600; }
+.ip-prose :is(h2, h3, h4) + * { margin-top: 0.85rem; }
+.ip-prose > img:first-child { aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: clamp(1.5rem, 4vh, 2.5rem); }
+.ip-prose > :is(.ip-card, .ip-table, figure, img:not(:first-child)) { margin-block: clamp(2rem, 5vh, 3rem); }
+.ip-prose .ip-card { gap: 0.7rem; }
+.ip-prose .ip-card p { font-size: 1.03rem; }
+.ip-prose :is(h2, h3) { scroll-margin-top: 7rem; }
+.ip-aside { position: sticky; top: clamp(6.5rem, 13vh, 8rem); display: grid; gap: clamp(2rem, 5vh, 3rem); }
+.ip-aside > * + * { margin-top: 0; }
+.ip-aside > .ip-card:not(.ip-card--soft) { padding: 1.25rem 0 0; border: 0; border-top: 1px solid var(--ip-line); border-radius: 0; }
+.ip-aside .ip-card--soft { padding: 1.75rem; }
+.ip-aside .ip-card p, .ip-aside li { font-size: 0.9375rem; line-height: 1.6; }
+.ip-aside h3 { font-size: 1.15rem; font-weight: 500; }
+.ip-aside h4 { color: var(--ip-muted) !important; font-size: 0.75rem !important; font-weight: 600 !important; text-transform: uppercase; }
+.ip-aside .ip-card--soft h4 { color: var(--ip-forest) !important; font-size: 1.2rem !important; font-weight: 500 !important; text-transform: none; line-height: 1.25 !important; }
+.ip-aside ul > li { padding-left: 0; }
+.ip-aside ul > li::before { display: none; }
+.ip-aside li + li { margin-top: 0; }
+.ip-aside a:not(.btn) { text-decoration: none !important; }
+.ip-aside a:not(.btn):hover { color: var(--ip-muted) !important; }
+.ip-aside .ip-toc a { display: block; padding: 0.4rem 0; }
+.ip-aside .ip-card > p > a:not(.btn), .ip-aside .ip-card > a:not(.btn) { display: block; padding: 0.7rem 0; border-bottom: 1px solid var(--ip-line); line-height: 1.4; }
+
+/* Forms: underlined fields, like the homepage's audit form. ---------------------- */
+.ip-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.75rem, 4.5vh, 2.5rem) clamp(1.5rem, 3vw, 2.5rem); max-width: 50rem; }
+.ip-field { display: grid; gap: 0.5rem; }
+.ip-field--wide { grid-column: 1 / -1; }
+.ip-field label { color: var(--ip-forest); font-size: 0.875rem; font-weight: 500; }
+.ip-field :is(input, select, textarea) {
+  width: 100%;
+  min-height: var(--control-height);
+  padding: 0.6rem 0;
+  border: 0;
+  border-bottom: 1px solid rgb(18 59 34 / 28%);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ip-forest);
+  font-size: 1.05rem;
+  transition: border-color 0.3s var(--ease);
+}
+.ip-field select { cursor: pointer; }
+.ip-field textarea { resize: vertical; min-height: 7rem; }
+.ip-field :is(input, select, textarea)::placeholder { color: rgb(82 102 76 / 70%); }
+.ip-field :is(input, select, textarea):focus { outline: 0; border-bottom-color: var(--ip-forest); box-shadow: 0 1px 0 var(--ip-forest); }
+.ip-field .ip-btn { justify-self: start; margin-top: 0.5rem; }
+.ip-form-done { padding: 1.1rem 1.35rem; border-radius: var(--ip-radius); background: var(--ip-tint); color: var(--ip-forest) !important; }
+.ip-form[data-sending] .ip-btn { opacity: 0.6; pointer-events: none; }
+
+/* Closing call to action: the homepage's ending, in short. ------------------------ */
+.ip-cta {
+  padding: clamp(7rem, 20vh, 12rem) var(--pad);
+  background: var(--ip-forest);
+  color: var(--ip-paper);
+  text-align: center;
+}
+.ip-cta-inner { display: flex; flex-direction: column; align-items: center; max-width: var(--ip-w); margin-inline: auto; }
+.ip-cta-title {
+  max-width: 16ch;
+  font-size: clamp(2.6rem, 1.1rem + 4.6vw, 6.25rem);
+  font-weight: 500;
+  line-height: 0.98;
+  text-wrap: balance;
+}
+.ip-cta .ip-cta-title em { color: var(--ip-sage); }
+.ip-cta p { max-width: 38rem; margin-top: clamp(1.5rem, 4vh, 2.25rem); color: rgb(247 247 242 / 74%); font-size: clamp(1.05rem, 1.25vw, 1.2rem); line-height: 1.6; }
+.ip-cta a:not(.btn) { color: var(--ip-paper); text-decoration: underline; text-underline-offset: 0.2em; }
+.ip-cta .ip-actions { justify-content: center; margin-top: clamp(2.25rem, 6vh, 3.25rem); }
+.ip-cta .ip-btn { background: var(--ip-paper); border-color: var(--ip-paper); color: var(--ip-forest); }
+.ip-cta .ip-btn:hover { background: var(--ip-sage); border-color: var(--ip-sage); color: var(--ip-forest); }
+.ip-cta .ip-btn--ghost { background: var(--ip-sage); border-color: var(--ip-sage); color: var(--ip-forest); }
+.ip-cta .ip-btn--ghost:hover { background: var(--ip-paper); border-color: var(--ip-paper); color: var(--ip-forest); }
+.ip-sec--dark + .ip-cta { border-top: 1px solid rgb(182 214 165 / 22%); }
+
+/* Arrival: blocks rise in as they reach the screen (js/inner.js). ----------------- */
+.ip-js .ip-rise { opacity: 0; transform: translateY(1.75rem); transition: opacity 0.9s var(--ease), transform 1.1s var(--ease); }
+.ip-js .ip-rise[data-in] { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .ip-js .ip-rise { opacity: 1; transform: none; transition: none; }
+  .ip-faq-icon, .ip-faq-icon::before, .ip-faq-icon::after, .ip-card--link, .ip-card--link::after { transition: none; }
+}
+
+/* Narrower screens ------------------------------------------------------------------ */
+@media (max-width: 64rem) {
+  .ip-grid:not([data-count="1"]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 56rem) {
+  .ip-hero-text, .ip-head { grid-template-columns: minmax(0, 1fr); }
+  .ip-hero-text > *, .ip-head > * { grid-column: 1 !important; }
+  .ip-head > .ip-intro { grid-row: 3; margin-top: clamp(1.25rem, 3vh, 1.75rem); }
+  .ip-hero-text > :is(.ip-actions, .ip-benefits) { margin-top: clamp(1.75rem, 4vh, 2.25rem); }
+  .ip-hero-media img { aspect-ratio: 16 / 10; }
+  .ip-sec--split .ip-sec-inner { grid-template-columns: minmax(0, 1fr) !important; gap: 0; }
+  .ip-sec--split .ip-head { position: static; margin-bottom: clamp(3rem, 8vh, 4.5rem); }
+  .ip-post-inner { grid-template-columns: minmax(0, 1fr); }
+  .ip-aside { position: static; }
+}
+@media (max-width: 40rem) {
+  .inner-page { --ip-top: 7rem; --ip-space: clamp(4.5rem, 12vh, 6rem); }
+  .ip-grid:not([data-count="1"]), .ip-sec--split .ip-grid:not([data-count="1"]) { grid-template-columns: minmax(0, 1fr); }
+  .ip-hero-media img { aspect-ratio: 4 / 3; }
+  .ip-form { grid-template-columns: minmax(0, 1fr); }
+  .ip-faq-item summary { grid-template-columns: 2.4rem minmax(0, 1fr) 1rem; }
+  .ip-faq-a { padding: 0 0 1.4rem 2.4rem; }
+  .ip-actions .ip-btn { white-space: normal; text-align: left; }
+  .ip-cta { text-align: left; }
+  .ip-cta-inner { align-items: flex-start; }
+  .ip-cta .ip-actions { justify-content: flex-start; }
+}
+
+/* FAQ questions are h3 headings: keep the look they had. */
+.ip-faq-item summary > h3.ip-faq-q { margin: 0; color: inherit; font-size: clamp(1.1rem, 1.5vw, 1.4rem); font-weight: 400; line-height: 1.3; letter-spacing: normal; }
+.ip-faq-item summary:hover > h3.ip-faq-q, .ip-faq-item[open] summary > h3.ip-faq-q { color: var(--ip-muted); }
+.ip-sec--dark .ip-faq-item summary:hover > h3.ip-faq-q, .ip-sec--dark .ip-faq-item[open] summary > h3.ip-faq-q { color: var(--ip-sage); }
+.ip-faq-item summary > .ip-faq-q + .ip-faq-icon { margin-top: 0; }
+/* Long button labels wrap on phones instead of running off the page. */
+@media (max-width: 40rem) { .ip-sec .ip-btn { max-width: 100%; white-space: normal; text-align: left; } }
+/* Long code samples wrap instead of widening the page. */
+.ip-prose code { overflow-wrap: anywhere; }

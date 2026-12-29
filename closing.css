@@ -1,0 +1,74 @@
+/* The closing (js/closing.js): one continuous scroll after the FAQs. The
+   call to action stays on the off-white; "It's time to be" rises in, then
+   "Unmissable." (the hero's word, in green) grows until it almost fills
+   the width; the line and the link follow. Scrolling on, the footer rises
+   with the Bamboost wordmark across the bottom. Without JavaScript, or with
+   reduced motion, it is all simply laid out on the green. */
+.closing {
+  --cl-forest: #123b22;
+  --cl-paper: #f7f7f2;
+  --cl-sage: #b6d6a5;
+  --cl-soft: rgb(247 247 242 / 68%);
+  --cl-rule: rgb(247 247 242 / 16%);
+  position: relative;
+  z-index: 6;
+  background: var(--cl-paper);
+  color: var(--cl-paper);
+}
+
+/* The call to action -------------------------------------------------------- */
+.cl-stage {
+  color: var(--cl-forest);
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(6rem, 14vh, 9rem) var(--pad);
+  text-align: center;
+}
+.cl-stage > * { min-width: 0; max-width: 100%; }
+.cl-group { width: 100%; }
+.cl-title { margin: 0; font-weight: 500; }
+.cl-mask { display: block; }
+.cl-mask > span { display: block; }
+.cl-a {
+  font-size: clamp(1.9rem, 4.4vw, 4.25rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.cl-u {
+  margin-top: 0.12em;
+  color: #24492d;
+  font-size: var(--cl-u-size, 14vw);
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+.cl-u-text { display: inline-block; transform-origin: 50% 50%; }
+.cl-after { margin-top: clamp(1.75rem, 5vh, 3rem); }
+.cl-sub {
+  margin: 0;
+  color: #52664c;
+  font-size: clamp(1rem, 1.3vw, 1.25rem);
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+.cl-action { margin: clamp(1.25rem, 3vh, 1.9rem) 0 0; }
+.cl-btn.btn-hero { --btn-ink: var(--cl-forest); --btn-on: var(--cl-paper); }
+.cl-btn:focus-visible { outline: 2px solid var(--cl-forest); outline-offset: 3px; }
+
+/* Live (js/closing.js) ------------------------------------------------------- */
+/* The call to action holds on screen while it plays. */
+.closing[data-cl-live] .cl-pin { height: 240vh; height: 240svh; }
+.closing[data-cl-live] .cl-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+}
+.closing[data-cl-live] .cl-mask { overflow: hidden; }
+.closing[data-cl-live] .cl-a { padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.closing[data-cl-live] .cl-mask > span,
+.closing[data-cl-live] .cl-u-text,
+.closing[data-cl-live] .cl-after { will-change: transform, opacity; }

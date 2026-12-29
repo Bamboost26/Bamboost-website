@@ -1,0 +1,17 @@
+Photos in this folder: Unsplash (Unsplash License, https://unsplash.com/license).
+hotel.jpg - Sasha Kaunas - https://unsplash.com/photos/TAgGZWz6Qg8
+education.jpg - CIMT HOOGHLY - https://unsplash.com/photos/I4lLt9g8i3k
+real-estate.jpg - Kane Taylor - https://unsplash.com/photos/02fRawxKwbA
+ecommerce.jpg - rupixen - https://unsplash.com/photos/Q59HmzK38eQ
+web-development.jpg - James Harrison - https://unsplash.com/photos/vpOeXr5wmR4
+google-ads.jpg - Myriam Jessier - https://unsplash.com/photos/eveI7MOcSmw
+ai-search.jpg - Deng Xiang - https://unsplash.com/photos/ILyeoImR8Uk
+team.jpg - Annie Spratt - https://unsplash.com/photos/QckxruozjRg
+remote-clients.jpg - Compagnons - https://unsplash.com/photos/eTgMFFzroGc
+seo-budget.jpg - Jakub Żerdzicki - https://unsplash.com/photos/LNnmSumlwO4
+client-sample-1.jpg - Yogendra Singh - https://unsplash.com/photos/HrpYHchKb5Y
+client-sample-2.jpg - litoon dev - https://unsplash.com/photos/9A2u8LwCpVE
+client-sample-3.jpg - George Chiramal Davis - https://unsplash.com/photos/AdfrMsiCEpc
+(client-sample-*: SAMPLE portraits for the testimonials, not the clients named. Replace before launch.)
+client-portrait-1..3.jpg - tall crops of client-sample-1..3 (same photographers and links). SAMPLE portraits; replace before launch.
+client-daniel-t-gilbert.jpg, client-hemanth-chodisetti.jpg, client-naeem-nazar.jpg - supplied by Bamboost for the testimonials.

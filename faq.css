@@ -1,0 +1,186 @@
+/* FAQs (js/faq.js), after the free SEO audit. Set like the index of a
+   printed book: the whole width forest green, "Have questions?" held large on
+   the left, and on the right six numbered questions on hairlines, one open at
+   a time, with a link to the full FAQ page beneath. No boxes, no badges.
+   Without JavaScript every answer is shown. */
+.faq {
+  --fq-forest: #123b22;
+  --fq-paper: #f7f7f2;
+  --fq-sage: #b6d6a5;
+  --fq-rule: rgb(182 214 165 / 24%);
+  --fq-time: 0.55s;
+  --fq-gutter: clamp(2.6rem, 4.4vw, 4rem); /* room for the number */
+  position: relative;
+  z-index: 6;
+  background: var(--fq-forest);
+  color: var(--fq-paper);
+}
+
+.fq-box {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  column-gap: clamp(2rem, 6vw, 7rem);
+  width: min(100% - 2 * var(--pad), 90rem);
+  margin-inline: auto;
+  padding-block: clamp(6rem, 16vh, 10rem) clamp(5rem, 13vh, 8rem);
+}
+
+/* Left: held while the questions pass. ----------------------------------- */
+.fq-side { align-self: start; position: sticky; top: clamp(6rem, 14vh, 8rem); }
+.fq-label {
+  margin: 0 0 clamp(1.25rem, 3vh, 1.75rem);
+  color: var(--fq-sage);
+  font-size: clamp(0.6875rem, 1.2vw, 0.8125rem);
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+.fq-title {
+  margin: 0;
+  font-size: clamp(2.75rem, 6vw, 6.25rem);
+  font-weight: 500;
+  line-height: 0.92;
+  letter-spacing: 0;
+}
+.fq-title > span { display: block; }
+.fq-title > span + span { color: var(--fq-sage); padding-left: 0.55em; }
+
+/* Right: the numbered questions ------------------------------------------- */
+.fq-list { counter-reset: fq; border-bottom: 1px solid var(--fq-rule); }
+.fq-item {
+  counter-increment: fq;
+  border-top: 1px solid var(--fq-rule);
+}
+.fq-q { margin: 0; font-size: inherit; font-weight: inherit; }
+.fq-button {
+  display: grid;
+  grid-template-columns: var(--fq-gutter) minmax(0, 1fr) auto;
+  align-items: baseline;
+  width: 100%;
+  padding: clamp(1.35rem, 2.8vh, 1.9rem) 0;
+  border: 0;
+  background: none;
+  color: var(--fq-paper);
+  font: inherit;
+  font-size: clamp(1.1rem, 1.6vw, 1.5rem);
+  font-weight: 400;
+  line-height: 1.25;
+  text-align: left;
+  letter-spacing: 0;
+  cursor: pointer;
+  transition: color 0.35s var(--ease);
+}
+.fq-button::before {
+  content: counter(fq, decimal-leading-zero);
+  color: var(--fq-sage);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.fq-button:hover,
+.fq-button[aria-expanded="true"] { color: var(--fq-sage); }
+.fq-button:focus-visible { outline: 2px solid var(--fq-sage); outline-offset: 4px; }
+
+/* A thin plus that turns into a minus. */
+.fq-icon {
+  position: relative;
+  flex: none;
+  align-self: center;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-left: 1.5rem;
+  color: var(--fq-sage);
+  transition: transform var(--fq-time) var(--ease);
+}
+.fq-icon::before,
+.fq-icon::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  transition: transform var(--fq-time) var(--ease);
+}
+.fq-icon::after { transform: rotate(90deg); }
+.fq-button[aria-expanded="true"] .fq-icon { transform: rotate(180deg); }
+.fq-button[aria-expanded="true"] .fq-icon::after { transform: rotate(0deg); }
+
+.fq-a-in > p {
+  margin: 0;
+  padding: 0 2.6rem clamp(1.6rem, 3.4vh, 2.2rem) var(--fq-gutter);
+  max-width: 44rem;
+  color: rgb(247 247 242 / 74%);
+  font-size: clamp(0.95rem, 1.05vw, 1.05rem);
+  line-height: 1.62;
+  letter-spacing: 0;
+}
+.fq-a a { color: var(--fq-paper); text-underline-offset: 0.18em; }
+.fq-a a:hover { color: var(--fq-sage); }
+
+/* Beneath the questions. */
+.fq-more {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.75rem 1.5rem;
+  margin-top: clamp(1.75rem, 4vh, 2.5rem);
+  padding-left: var(--fq-gutter);
+}
+.fq-more p { margin: 0; color: rgb(247 247 242 / 72%); font-size: 1rem; }
+.fq-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--fq-sage);
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid rgb(182 214 165 / 40%);
+  padding-bottom: 0.15rem;
+  transition: border-color 0.3s var(--ease), color 0.3s var(--ease);
+}
+.fq-all:hover { color: var(--fq-paper); border-color: var(--fq-paper); }
+.fq-all:focus-visible { outline: 2px solid var(--fq-sage); outline-offset: 3px; }
+
+/* Live (js/faq.js): answers fold away, one open at a time. --------------- */
+.faq[data-fq-live] .fq-a {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows var(--fq-time) var(--ease), opacity 0.35s var(--ease);
+}
+.faq[data-fq-live] .fq-a-in { min-height: 0; overflow: hidden; }
+.faq[data-fq-live] .fq-item[data-open] .fq-a {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transition: grid-template-rows var(--fq-time) var(--ease), opacity 0.5s var(--ease) 0.12s;
+}
+/* Closed answers stay in the page for search engines, out of the tab order. */
+.faq[data-fq-live] .fq-item:not([data-open]) .fq-a { visibility: hidden; transition-property: grid-template-rows, opacity, visibility; transition-delay: 0s, 0s, var(--fq-time); }
+
+/* The entrance: each part rises in, a beat after the last. */
+.faq[data-fq-live] .fq-in {
+  opacity: 0;
+  transform: translateY(1rem);
+  transition: opacity 0.8s var(--ease), transform 0.9s var(--ease);
+  transition-delay: calc(var(--fq-i, 0) * 0.07s);
+}
+.faq[data-fq-in] .fq-in { opacity: 1; transform: none; }
+
+@media (max-width: 56rem) {
+  .fq-box { grid-template-columns: minmax(0, 1fr); row-gap: clamp(2.5rem, 6vh, 3.5rem); }
+  .fq-side { position: static; }
+  .fq-title { font-size: clamp(2.5rem, 11vw, 4rem); }
+}
+@media (max-width: 36rem) {
+  .faq { --fq-gutter: 2.4rem; }
+  .fq-a-in > p { padding-right: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq { --fq-time: 0s; }
+  .faq[data-fq-live] .fq-in { opacity: 1; transform: none; transition: none; }
+  .faq[data-fq-live] .fq-a,
+  .faq[data-fq-live] .fq-item[data-open] .fq-a { transition: none; }
+}

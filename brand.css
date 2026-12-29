@@ -1,0 +1,201 @@
+/* ==========================================================================
+   Bamboost visual language, shared by every page (loaded last).
+   Containers are plain white, with no gradient, like the homepage's Our
+   Approach cards (process.css .pc-card). The dark glass comes from the
+   existing glass on dark green (about.css, .ab-point; about-film.css), for
+   containers on forest-green sections.
+   No new colours: paper #f7f7f2, sage #b6d6a5, forest #123b22, lime #c8f65b.
+
+   1. Tokens
+   2. Components: glass (.bb-glass, .bb-glass-solid, .bb-glass-dark,
+      .bb-glass-dark-solid)
+   3. Where they apply: homepage, About, inner pages
+   ========================================================================== */
+
+/* 1. Tokens ---------------------------------------------------------------- */
+:root {
+  /* Light cards: plain white. */
+  --bb-glass-bg: #fff;
+  --bb-glass-solid: #fff;
+  --bb-glass-border: rgb(255 255 255 / 80%);
+  --bb-glass-shadow: inset 0 1px 0 rgb(255 255 255 / 90%), 0 18px 40px -28px rgb(36 73 45 / 32%);
+  --bb-glass-blur: blur(14px) saturate(1.2);
+  --bb-radius: 1.1rem;
+
+  /* Dark cards, for forest-green sections: one flat tone. */
+  --bb-dark-bg: rgb(255 255 255 / 7%);
+  --bb-dark-solid: #123b22;
+  --bb-dark-border: rgb(247 247 242 / 18%);
+  --bb-dark-shadow: inset 0 1px 0 rgb(255 255 255 / 24%), 0 18px 40px -28px rgb(0 0 0 / 50%);
+  --bb-dark-blur: blur(16px) saturate(1.35);
+}
+
+/* 2. Components ---------------------------------------------------------- */
+/* Glass. Light: translucent, frosted. */
+.bb-glass {
+  border: 1px solid var(--bb-glass-border);
+  border-radius: var(--bb-radius);
+  background: var(--bb-glass-bg);
+  -webkit-backdrop-filter: var(--bb-glass-blur);
+  backdrop-filter: var(--bb-glass-blur);
+  box-shadow: var(--bb-glass-shadow);
+}
+/* Light, opaque: for cards laid over one another. */
+.bb-glass-solid {
+  border: 1px solid var(--bb-glass-border);
+  border-radius: var(--bb-radius);
+  background: var(--bb-glass-solid);
+  box-shadow: var(--bb-glass-shadow);
+}
+/* Dark: on forest-green sections. */
+.bb-glass-dark {
+  border: 1px solid var(--bb-dark-border);
+  border-radius: var(--bb-radius);
+  background: var(--bb-dark-bg);
+  -webkit-backdrop-filter: var(--bb-dark-blur);
+  backdrop-filter: var(--bb-dark-blur);
+  box-shadow: var(--bb-dark-shadow);
+}
+/* Dark, opaque: a forest-green card on the off-white. */
+.bb-glass-dark-solid {
+  border: 1px solid var(--bb-dark-border);
+  border-radius: var(--bb-radius);
+  background: var(--bb-dark-solid);
+  box-shadow: var(--bb-dark-shadow);
+}
+
+/* 3. Where they apply -------------------------------------------------------- */
+
+/* Homepage --------------------------------------------------------------- */
+/* Services gallery tiles stay plain white (services-gallery.css). */
+
+/* Results (Section 06): each figure on its own glass panel, a little apart,
+   instead of hairlines between them. The panel fades in with the figures
+   (js/impact.js drives --im-divider). */
+.im-results { gap: clamp(0.75rem, 1.2vw, 1.25rem); }
+.im-result,
+.im-result:first-child,
+.im-result:last-child {
+  isolation: isolate;
+  padding: clamp(1rem, 2.2vh, 1.4rem) clamp(1rem, 1.6vw, 1.5rem);
+}
+.im-result + .im-result::before { display: none; }
+.im-result::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid var(--bb-glass-border);
+  border-radius: var(--bb-radius);
+  background: var(--bb-glass-bg);
+  -webkit-backdrop-filter: var(--bb-glass-blur);
+  backdrop-filter: var(--bb-glass-blur);
+  box-shadow: var(--bb-glass-shadow);
+  opacity: var(--im-divider, 1);
+  pointer-events: none;
+}
+
+/* Free audit: the form on a glass panel. */
+.au-form {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border: 1px solid var(--bb-glass-border);
+  border-radius: var(--bb-radius);
+  background: var(--bb-glass-bg);
+  -webkit-backdrop-filter: var(--bb-glass-blur);
+  backdrop-filter: var(--bb-glass-blur);
+  box-shadow: var(--bb-glass-shadow);
+}
+
+/* FAQs: each question on dark glass, a little apart, instead of hairlines. */
+.fq-list { display: grid; gap: 0.75rem; border-bottom: 0; }
+.fq-item {
+  border: 1px solid var(--bb-dark-border);
+  border-radius: var(--bb-radius);
+  background: var(--bb-dark-bg);
+  -webkit-backdrop-filter: var(--bb-dark-blur);
+  backdrop-filter: var(--bb-dark-blur);
+  box-shadow: var(--bb-dark-shadow);
+}
+.fq-button { padding-inline: clamp(1.1rem, 2vw, 1.6rem); }
+.fq-a-in > p { padding-left: calc(var(--fq-gutter) + clamp(1.1rem, 2vw, 1.6rem)); padding-right: clamp(1.1rem, 2vw, 2.6rem); }
+.fq-more { padding-left: clamp(1.1rem, 2vw, 1.6rem); }
+
+/* Inner pages --------------------------------------------------------------- */
+/* Cards: light glass on the off-white, dark glass in forest-green bands.
+   (As specific as inner.css's own card rules, which this replaces.) */
+.ip-grid > .ip-card:not(.ip-card--dark):not(.bb-plain),
+:is(.ip-body, .ip-intro, .ip-prose) > .ip-card:not(.ip-card--dark):not(.bb-plain),
+.ip-card.ip-card--soft:not(.bb-plain):not(.bb-plain) {
+  padding: clamp(1.4rem, 2.6vw, 2.25rem);
+  border: 1px solid var(--bb-glass-border);
+  border-radius: var(--bb-radius);
+  background: var(--bb-glass-bg);
+  -webkit-backdrop-filter: var(--bb-glass-blur);
+  backdrop-filter: var(--bb-glass-blur);
+  box-shadow: var(--bb-glass-shadow);
+}
+.ip-card--dark {
+  border: 1px solid var(--bb-dark-border);
+  border-radius: var(--bb-radius);
+  background: var(--bb-dark-solid);
+  box-shadow: var(--bb-dark-shadow);
+}
+.ip-sec--dark .ip-card:not(.ip-card--dark):not(.bb-plain):not(.bb-plain):not(.bb-plain) {
+  border-color: var(--bb-dark-border);
+  background: var(--bb-dark-bg);
+  -webkit-backdrop-filter: var(--bb-dark-blur);
+  backdrop-filter: var(--bb-dark-blur);
+  box-shadow: var(--bb-dark-shadow);
+}
+/* The sidebar's plain lists (contents, related links) stay as lines. */
+.ip-aside > .ip-card:not(.ip-card--soft) {
+  padding: 1.25rem 0 0;
+  border: 0;
+  border-top: 1px solid var(--ip-line);
+  border-radius: 0;
+  background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+
+/* FAQs: each question on glass, a little apart, instead of hairlines. */
+.ip-faq { display: grid; gap: 0.75rem; border-top: 0; }
+.ip-faq-item {
+  border: 1px solid var(--bb-glass-border);
+  border-radius: var(--bb-radius);
+  background: var(--bb-glass-bg);
+  -webkit-backdrop-filter: var(--bb-glass-blur);
+  backdrop-filter: var(--bb-glass-blur);
+  box-shadow: var(--bb-glass-shadow);
+}
+.ip-faq-item summary { padding-inline: clamp(1.1rem, 2vw, 1.6rem); }
+.ip-faq-a { padding-left: calc(clamp(2.6rem, 4.4vw, 4rem) + clamp(1.1rem, 2vw, 1.6rem)); padding-right: clamp(1.1rem, 2vw, 2.6rem); }
+.ip-sec--dark .ip-faq-item {
+  border-color: var(--bb-dark-border);
+  background: var(--bb-dark-bg);
+  -webkit-backdrop-filter: var(--bb-dark-blur);
+  backdrop-filter: var(--bb-dark-blur);
+  box-shadow: var(--bb-dark-shadow);
+}
+
+/* Forms (Contact and wherever one appears) on glass. */
+.ip-form {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border: 1px solid var(--bb-glass-border);
+  border-radius: var(--bb-radius);
+  background: var(--bb-glass-bg);
+  -webkit-backdrop-filter: var(--bb-glass-blur);
+  backdrop-filter: var(--bb-glass-blur);
+  box-shadow: var(--bb-glass-shadow);
+}
+.ip-form-done {
+  border: 1px solid var(--bb-glass-border);
+  border-radius: var(--bb-radius);
+  background: var(--bb-glass-bg);
+  box-shadow: var(--bb-glass-shadow);
+}
+
+@media (max-width: 40rem) {
+  .ip-faq-a { padding-left: calc(2.4rem + 1.1rem); padding-right: 1.1rem; }
+}

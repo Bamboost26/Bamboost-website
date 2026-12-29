@@ -1,0 +1,485 @@
+/* ==========================================================
+   The About page (about.html, js/about-film.js): a quiet brand film.
+   Full-bleed photography alternates with off-white editorial spreads; type
+   is regular weight and understated; motion is slow (a settling camera,
+   parallax, pictures opening from a slit, one crossfade).
+
+   js/about-film.js marks the page live (html[data-ab-live]) unless the
+   visitor prefers reduced motion. Without it every section is simply laid
+   out. Photos: assets/about/ (Unsplash; credits in assets/about/CREDITS.md).
+   (about.css and js/about.js are the homepage's About section, not these.)
+   ========================================================== */
+.ab {
+  --ab-forest: #123b22;
+  --ab-deep: #0b2215;
+  --ab-green: #24492d;
+  --ab-olive: #5a7f3a;
+  --ab-lime: #c8f65b;
+  --ab-paper: #f7f7f2;
+  --ab-sage: #b6d6a5;
+  --ab-muted: #52664c;
+  --ab-line: rgb(18 59 34 / 14%);
+  --ab-w: 88rem;
+  display: block;
+  overflow-x: clip;
+  color: var(--ab-forest);
+}
+.ab * { letter-spacing: 0; }
+
+/* No band behind the header on this page (inner.css adds one on scroll):
+   the logo sits straight on the photographs and spreads. */
+.inner-page .site-header::before { display: none; }
+.ab-wrap { width: min(100% - 2 * var(--pad), var(--ab-w)); margin-inline: auto; }
+
+/* One grade for every photograph: a touch less saturation, deeper shadows,
+   a green cast in the darks. */
+.ab img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* (Full-bleed media are placed absolutely in their sections; the inset
+   pictures are positioned for their overlay.) */
+.ab :is(.ab-hero-media, .ab-pic, .ab-seo-media, .ab-belief-media, .ab-office-media, .ab-close-media) {
+  overflow: hidden;
+  background: var(--ab-deep);
+}
+.ab-pic { position: relative; }
+.ab :is(.ab-hero-media, .ab-pic, .ab-seo-media, .ab-belief-media, .ab-office-media, .ab-close-media) img {
+  filter: saturate(0.86) contrast(1.06) brightness(0.94);
+}
+.ab :is(.ab-hero-media, .ab-pic, .ab-seo-media, .ab-belief-media, .ab-office-media, .ab-close-media)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(11 34 21 / 22%);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+/* Shared type ---------------------------------------------------------------- */
+.ab-eyebrow {
+  margin: 0;
+  color: var(--ab-olive);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+.ab-h2 {
+  margin: 0;
+  font-size: clamp(2.4rem, 5.2vw, 5.25rem);
+  font-weight: 400;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+.ab-h3 {
+  margin: 0;
+  font-size: clamp(2.4rem, 5.6vw, 5.5rem);
+  font-weight: 400;
+  line-height: 1;
+}
+.ab-num { margin: 0; color: var(--ab-olive); font-size: 0.8125rem; font-weight: 500; }
+.ab-link {
+  display: inline-block;
+  color: inherit;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35em;
+}
+.ab-link:hover { text-decoration-thickness: 2px; }
+.ab-line { display: block; overflow: clip; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.ab-line > span { display: block; }
+
+/* Buttons: understated pills. */
+.ab-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.ab-btn {
+  justify-content: center;
+  min-height: var(--control-height);
+  padding: 0.8rem 1.35rem;
+  border: 1px solid var(--ab-paper);
+  border-radius: 999px;
+  background: var(--ab-paper);
+  color: var(--ab-forest);
+  font-weight: 500;
+  transition: background 200ms, color 200ms, border-color 200ms;
+}
+.ab-btn:hover { background: var(--ab-sage); border-color: var(--ab-sage); color: var(--ab-forest); }
+.ab-btn--line { background: transparent; border-color: rgb(247 247 242 / 50%); color: var(--ab-paper); }
+.ab-btn--line:hover { background: var(--ab-paper); border-color: var(--ab-paper); color: var(--ab-forest); }
+
+/* Glass, used only where type sits over a photograph. */
+.ab-glass {
+  padding: clamp(1.25rem, 2.4vw, 2rem);
+  border: 1px solid rgb(247 247 242 / 18%);
+  border-radius: 1.25rem;
+  background: rgb(11 34 21 / 34%);
+  color: var(--ab-paper);
+  font-style: normal;
+  -webkit-backdrop-filter: blur(18px) saturate(1.2);
+  backdrop-filter: blur(18px) saturate(1.2);
+}
+.ab-glass p { margin: 0 0 1rem; line-height: 1.6; }
+.ab-glass a { color: inherit; }
+.ab-glass-label { color: var(--ab-sage); font-size: 0.8125rem; font-weight: 500; text-transform: uppercase; }
+
+/* Hero ---------------------------------------------------------------------- */
+.ab-hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  /* Solid, so js/nav.js reads the header onto a dark backdrop. */
+  background-color: var(--ab-deep);
+  color: var(--ab-paper);
+}
+.ab-hero-media { position: absolute; inset: 0; }
+.ab-hero-media img { transform: translate3d(0, var(--hy, 0px), 0) scale(1.04); }
+/* Darker to the left and below, where the type sits. */
+.ab-hero-media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgb(8 26 15 / 78%) 0%, rgb(8 26 15 / 40%) 45%, rgb(8 26 15 / 10%) 100%),
+    linear-gradient(0deg, rgb(8 26 15 / 80%) 0%, rgb(8 26 15 / 0%) 45%),
+    linear-gradient(180deg, rgb(8 26 15 / 55%) 0%, rgb(8 26 15 / 0%) 22%);
+}
+.ab-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  width: min(100% - 2 * var(--pad), var(--ab-w));
+  min-height: 100vh;
+  min-height: 100svh;
+  margin-inline: auto;
+  padding: clamp(6.5rem, 15vh, 9rem) 0 clamp(2rem, 5vh, 3rem);
+}
+.ab-crumbs ol { display: flex; gap: 0.5em; margin: 0; padding: 0; list-style: none; color: rgb(247 247 242 / 70%); font-size: 0.8125rem; }
+.ab-crumbs li + li::before { content: "/"; content: "/" / ""; margin-right: 0.5em; opacity: 0.6; }
+.ab-crumbs a { color: inherit; }
+.ab-crumbs a:hover { color: var(--ab-paper); text-decoration: underline; }
+.ab-hero-title {
+  max-width: 13ch;
+  margin: auto 0 0;
+  padding-top: clamp(2rem, 6vh, 4rem);
+  font-size: clamp(2.7rem, min(6vw, 10.5vh), 6.25rem);
+  font-weight: 400;
+  line-height: 1.02;
+}
+.ab-hero-title .ab-line + .ab-line { color: var(--ab-sage); }
+.ab-hero-foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: clamp(2rem, 6vh, 3.5rem);
+}
+.ab-hero-intro { max-width: 34rem; }
+.ab-hero-intro p { margin: 0 0 1.5rem; color: rgb(247 247 242 / 82%); font-size: clamp(0.95rem, 1.1vw, 1.05rem); line-height: 1.6; }
+.ab-scroll {
+  /* Clear of the WhatsApp button below it. */
+  margin-bottom: clamp(4rem, 9vh, 5rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  color: rgb(247 247 242 / 75%);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+.ab-scroll span { writing-mode: vertical-rl; }
+.ab-scroll i { position: relative; width: 1px; height: 3.5rem; overflow: hidden; background: rgb(247 247 242 / 25%); }
+.ab-scroll i::after { content: ""; position: absolute; left: 0; top: 0; width: 1px; height: 40%; background: var(--ab-paper); }
+
+/* Why we started ------------------------------------------------------------- */
+.ab-story { padding: clamp(6rem, 16vh, 11rem) 0 clamp(5rem, 12vh, 8rem); background: var(--ab-paper); }
+.ab-story-head .ab-h2 { max-width: 15ch; margin-top: 1.25rem; font-size: clamp(2.6rem, 6vw, 6rem); }
+.ab-story-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(2rem, 4vw, 4rem) clamp(1rem, 2vw, 2rem);
+  margin-top: clamp(4rem, 10vh, 7rem);
+}
+.ab-pic { margin: 0; border-radius: 0.5rem; }
+.ab-pic--tall { grid-column: 1 / span 5; grid-row: 1 / span 2; aspect-ratio: 4 / 5.4; }
+.ab-story-text { grid-column: 7 / span 5; grid-row: 1; align-self: end; }
+.ab-story-text p { margin: 0 0 1.1rem; color: var(--ab-muted); font-size: clamp(1rem, 1.15vw, 1.1rem); line-height: 1.65; }
+.ab-story-text .ab-big { margin-bottom: 1.75rem; color: var(--ab-forest); font-size: clamp(1.45rem, 2.2vw, 2.1rem); line-height: 1.3; }
+.ab-pic--side { grid-column: 8 / span 5; grid-row: 2; aspect-ratio: 16 / 10; align-self: start; }
+.ab-name { grid-column: 2 / span 5; grid-row: 3; margin-top: clamp(1rem, 4vh, 3rem); }
+.ab-name h3 { margin: 0 0 1rem; font-size: clamp(1.35rem, 1.8vw, 1.75rem); font-weight: 500; }
+.ab-name p { margin: 0 0 1rem; color: var(--ab-muted); line-height: 1.65; }
+.ab-name .ab-sign { margin-top: 1.75rem; color: var(--ab-olive); font-size: clamp(1.2rem, 1.6vw, 1.5rem); font-style: italic; }
+
+/* What we do ----------------------------------------------------------------- */
+.ab-do { background: var(--ab-paper); }
+.ab-do-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 1.5rem 3rem;
+  align-items: start;
+  padding: clamp(2rem, 6vh, 4rem) 0 clamp(3rem, 8vh, 5rem);
+  border-top: 1px solid var(--ab-line);
+}
+.ab-do-lead { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2.5rem); font-weight: 400; line-height: 1.25; }
+
+.ab-seo {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  background-color: var(--ab-deep);
+  color: var(--ab-paper);
+}
+.ab-seo-media { position: absolute; inset: 0; }
+.ab-seo-media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(0deg, rgb(8 26 15 / 75%) 0%, rgb(8 26 15 / 10%) 55%), linear-gradient(90deg, rgb(8 26 15 / 45%), transparent 60%);
+}
+.ab-par img { height: 118%; margin-top: -9%; transform: translate3d(0, var(--py, 0px), 0); }
+.ab-seo-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  width: min(100% - 2 * var(--pad), var(--ab-w));
+  min-height: 100vh;
+  min-height: 100svh;
+  margin-inline: auto;
+  padding: 8rem 0 clamp(2.5rem, 7vh, 4.5rem);
+}
+.ab-giant {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin: 0 0 -0.12em;
+  font-size: clamp(6rem, 22vw, 21rem);
+  font-weight: 400;
+  line-height: 0.8;
+}
+.ab-giant .ab-num { margin-top: 0.4rem; color: var(--ab-sage); font-size: 0.8125rem; line-height: 1; }
+.ab-seo .ab-glass { max-width: 25rem; flex: 0 1 25rem; margin-bottom: clamp(3.5rem, 9vh, 5rem); }
+.ab-glass .ab-glass-foot { margin: 1.25rem 0 0; padding-top: 1rem; border-top: 1px solid rgb(247 247 242 / 16%); color: rgb(247 247 242 / 78%); font-size: 0.9rem; }
+
+.ab-services { padding: clamp(5rem, 14vh, 9rem) 0 clamp(4rem, 10vh, 7rem); }
+.ab-service {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 2rem clamp(1rem, 2vw, 2rem);
+  align-items: end;
+}
+.ab-service + .ab-service { margin-top: clamp(5rem, 14vh, 9rem); }
+.ab-pic--portrait { grid-column: 1 / span 6; aspect-ratio: 4 / 5; }
+.ab-service-text { grid-column: 8 / span 5; padding-bottom: clamp(0rem, 4vh, 3rem); }
+.ab-service--flip .ab-pic--portrait { grid-column: 7 / span 6; grid-row: 1; }
+.ab-service--flip .ab-service-text { grid-column: 1 / span 5; grid-row: 1; }
+.ab-service-text .ab-h3 { margin: 1rem 0 1.5rem; }
+.ab-service-text p:not(.ab-num) { max-width: 26rem; margin: 0 0 1.5rem; color: var(--ab-muted); font-size: clamp(1rem, 1.15vw, 1.1rem); line-height: 1.65; }
+
+/* What we believe ------------------------------------------------------------- */
+.ab-believe { background-color: var(--ab-deep); color: var(--ab-paper); }
+.ab-believe-stage { position: relative; }
+.ab-believe-top {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  flex-wrap: wrap;
+  width: min(100% - 2 * var(--pad), var(--ab-w));
+  margin-inline: auto;
+  padding: clamp(6rem, 13vh, 8rem) 0 0;
+}
+.ab-believe-top .ab-eyebrow { color: var(--ab-sage); }
+.ab-believe-top p { margin: 0; color: rgb(247 247 242 / 75%); }
+.ab-beliefs { margin: 0; padding: 0; list-style: none; }
+.ab-belief { position: relative; min-height: 85vh; min-height: 85svh; display: flex; align-items: flex-end; }
+.ab-belief-media { position: absolute; inset: 0; }
+.ab-belief-media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg, rgb(5 18 10 / 70%) 0%, rgb(5 18 10 / 20%) 60%, transparent), linear-gradient(0deg, rgb(5 18 10 / 55%), transparent 50%);
+}
+/* The bamboo photographs are wide: in the tall frames, hold the part that
+   matters (the lit stalks, the leaves, the shaft of light). */
+.ab-belief:nth-child(1) .ab-belief-media img { object-position: 70% 50%; }
+.ab-belief:nth-child(2) .ab-belief-media img { object-position: 60% 50%; }
+.ab-pic--tall img { object-position: 62% 50%; }
+.ab-pic--portrait img[src*="bamboo-light"] { object-position: 76% 50%; }
+.ab-pic--portrait img[src*="bamboo-leaves"] { object-position: 82% 50%; }
+.ab-belief-text {
+  position: relative;
+  z-index: 2;
+  width: min(100% - 2 * var(--pad), var(--ab-w));
+  margin-inline: auto;
+  padding: 0 0 clamp(3rem, 10vh, 6rem);
+}
+.ab-belief-text .ab-num { color: var(--ab-sage); }
+.ab-belief h3 {
+  max-width: 14ch;
+  margin: 1rem 0 1.25rem;
+  font-size: clamp(2.6rem, 6.2vw, 6.25rem);
+  font-weight: 400;
+  line-height: 1.02;
+}
+.ab-mask { display: block; overflow: clip; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.ab-mask > span { display: block; }
+.ab-belief-text p:last-child { max-width: 30rem; margin: 0; color: rgb(247 247 242 / 80%); font-size: clamp(1rem, 1.2vw, 1.15rem); line-height: 1.6; }
+.ab-progress { display: none; }
+
+/* Tools ----------------------------------------------------------------------- */
+.ab-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 1rem 3rem;
+  padding: clamp(3rem, 8vh, 5rem) 0;
+  color: var(--ab-muted);
+  line-height: 1.65;
+}
+.ab-tools p { margin: 0; }
+.ab-tools strong { color: var(--ab-forest); font-weight: 500; }
+.ab-tools a { color: var(--ab-forest); text-decoration: underline; text-underline-offset: 0.25em; }
+
+/* Our office ------------------------------------------------------------------ */
+.ab-office { background: var(--ab-paper); }
+.ab-office-head {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 2rem clamp(1rem, 2vw, 2rem);
+  align-items: end;
+  padding: clamp(3rem, 8vh, 5rem) 0 clamp(4rem, 10vh, 6rem);
+  border-top: 1px solid var(--ab-line);
+}
+.ab-office-head > div { grid-column: 1 / span 6; }
+.ab-office-head .ab-h2 { margin-top: 1.25rem; font-size: clamp(2.8rem, 6.6vw, 6.75rem); }
+.ab-office-intro { max-width: 26rem; margin: 1.5rem 0 0; color: var(--ab-muted); line-height: 1.65; }
+.ab-pic--beach { grid-column: 8 / span 5; aspect-ratio: 4 / 3; }
+.ab-office-band {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 92vh;
+  min-height: 92svh;
+  padding: clamp(2rem, 6vh, 4rem) var(--pad);
+  background-color: var(--ab-deep);
+  color: var(--ab-paper);
+}
+.ab-office-media { position: absolute; inset: 0; }
+.ab-office-media::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(0deg, rgb(8 26 15 / 60%), transparent 55%); }
+.ab-office-card { position: relative; z-index: 2; max-width: 27rem; }
+.ab-office-card p a { text-decoration: underline; text-decoration-color: rgb(247 247 242 / 40%); text-underline-offset: 0.25em; }
+.ab-addr { font-size: clamp(1.05rem, 1.3vw, 1.2rem); }
+.ab-place {
+  position: absolute;
+  /* Top right, clear of the WhatsApp button. */
+  top: clamp(2rem, 6vh, 4rem);
+  right: var(--pad);
+  z-index: 2;
+  margin: 0;
+  color: rgb(247 247 242 / 80%);
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+}
+
+/* Closing --------------------------------------------------------------------- */
+.ab-close {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  background-color: var(--ab-forest);
+  color: var(--ab-paper);
+}
+.ab-close-media { position: absolute; inset: 0; }
+.ab-close-media img { transform: scale(var(--cz, 1.04)); }
+/* Darkened at the centre for the line, and run into the footer below. */
+.ab-close-media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(60% 55% at 50% 50%, rgb(8 26 15 / 55%), rgb(8 26 15 / 20%) 100%),
+    linear-gradient(0deg, var(--ab-forest) 0%, rgb(18 59 34 / 0%) 28%);
+}
+.ab-close-inner {
+  position: relative;
+  z-index: 2;
+  width: min(100% - 2 * var(--pad), var(--ab-w));
+  margin-inline: auto;
+  text-align: center;
+}
+.ab-close-title { margin: 0; font-size: clamp(3rem, 8vw, 8.5rem); font-weight: 400; line-height: 1; }
+.ab-close-title .ab-line + .ab-line { color: var(--ab-lime); }
+.ab-close-cta { margin-top: clamp(2rem, 6vh, 3.5rem); }
+.ab ~ .ip-footer { border-top: 0; }
+
+/* Live motion ------------------------------------------------------------------ */
+@keyframes ab-settle { from { transform: translate3d(0, var(--hy, 0px), 0) scale(1.16); } }
+@keyframes ab-rise { from { transform: translate3d(0, 105%, 0); } }
+@keyframes ab-fade { from { opacity: 0; transform: translate3d(0, 1rem, 0); } }
+@keyframes ab-drip { 0% { transform: translate3d(0, -100%, 0); } 100% { transform: translate3d(0, 250%, 0); } }
+
+html[data-ab-live] .ab-hero-media img { animation: ab-settle 9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+html[data-ab-live] .ab-hero-title .ab-line > span { animation: ab-rise 1.3s var(--ease) both; }
+html[data-ab-live] .ab-hero-title .ab-line + .ab-line > span { animation-delay: 0.18s; }
+html[data-ab-live] :is(.ab-crumbs, .ab-hero-intro, .ab-scroll) { animation: ab-fade 1.2s var(--ease) 0.6s both; }
+html[data-ab-live] .ab-scroll i::after { animation: ab-drip 2.4s cubic-bezier(0.6, 0, 0.4, 1) infinite; }
+
+/* Blocks that settle in as they reach the screen. */
+html[data-ab-live] .ab-in { opacity: var(--in, 0); transform: translate3d(0, calc((1 - var(--in, 0)) * 2rem), 0); }
+/* Pictures open from a slit at the bottom, the photo easing inside. */
+html[data-ab-live] .ab-pic { clip-path: inset(calc((1 - var(--r, 0)) * 100%) 0 0 0 round 0.5rem); }
+html[data-ab-live] .ab-pic img { transform: translate3d(0, var(--py, 0px), 0) scale(calc(1.18 - var(--r, 0) * 0.08)); }
+
+/* The beliefs hold the screen and crossfade. */
+html[data-ab-live] .ab-believe { height: 420vh; height: 420svh; }
+html[data-ab-live] .ab-believe-stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+html[data-ab-live] .ab-believe-top { position: absolute; inset: 0 0 auto; }
+html[data-ab-live] .ab-beliefs { position: absolute; inset: 0; }
+html[data-ab-live] .ab-belief { position: absolute; inset: 0; min-height: 0; }
+html[data-ab-live] .ab-belief-media { opacity: var(--o, 0); }
+html[data-ab-live] .ab-belief-media img { transform: scale(calc(1.12 - var(--z, 0) * 0.1)); }
+html[data-ab-live] .ab-belief-text { visibility: var(--v, hidden); }
+html[data-ab-live] .ab-belief .ab-mask > span { transform: translate3d(0, var(--ty, 105%), 0); }
+html[data-ab-live] .ab-belief-text :is(.ab-num, p:last-child) { opacity: var(--to, 0); }
+html[data-ab-live] .ab-progress {
+  position: absolute;
+  right: var(--pad);
+  bottom: clamp(3rem, 10vh, 6rem);
+  z-index: 3;
+  display: flex;
+  gap: 0.4rem;
+}
+html[data-ab-live] .ab-progress span { position: relative; width: 2.25rem; height: 2px; overflow: hidden; background: rgb(247 247 242 / 22%); }
+html[data-ab-live] .ab-progress span::after { content: ""; position: absolute; inset: 0; background: var(--ab-paper); transform: scaleX(var(--f, 0)); transform-origin: left; }
+
+/* Closing: the line rises as the camera settles. */
+html[data-ab-live] .ab-close-title .ab-line > span { transform: translate3d(0, var(--ty, 105%), 0); }
+html[data-ab-live] .ab-close-cta { opacity: var(--ca, 0); transform: translate3d(0, calc((1 - var(--ca, 0)) * 1rem), 0); }
+
+/* Phones and small tablets ------------------------------------------------------- */
+@media (max-width: 56rem) {
+  .ab-hero-foot { flex-direction: column; align-items: flex-start; }
+  .ab-scroll { display: none; }
+  .ab-story-grid, .ab-service, .ab-office-head { grid-template-columns: minmax(0, 1fr); }
+  .ab-pic--tall, .ab-story-text, .ab-pic--side, .ab-name,
+  .ab-pic--portrait, .ab-service-text,
+  .ab-service--flip .ab-pic--portrait, .ab-service--flip .ab-service-text,
+  .ab-office-head > div, .ab-pic--beach { grid-column: 1; grid-row: auto; }
+  .ab-pic--tall { aspect-ratio: 4 / 5; }
+  .ab-name { margin-top: 0; }
+  .ab-do-head, .ab-tools { grid-template-columns: minmax(0, 1fr); }
+  .ab-seo-inner { flex-direction: column; align-items: flex-start; justify-content: flex-end; }
+  .ab-seo .ab-glass { flex: none; max-width: none; }
+  .ab-place { display: none; }
+  .ab-office-card { max-width: none; }
+  .ab-close-inner { text-align: left; }
+  html[data-ab-live] .ab-progress { top: calc(clamp(6rem, 13vh, 8rem) + 4.5rem); right: auto; bottom: auto; left: var(--pad); }
+}

@@ -1,0 +1,126 @@
+/* The footer of every page (js/footer.js): the columns, the Bamboost wordmark
+   across the bottom and the legal line. As it comes up, the wordmark rises
+   and the columns follow. The markup is the same on every page. */
+/* The footer ----------------------------------------------------------------- */
+.cl-footer {
+  --cl-forest: #123b22;
+  --cl-paper: #f7f7f2;
+  --cl-sage: #b6d6a5;
+  --cl-soft: rgb(247 247 242 / 68%);
+  background: var(--cl-forest);
+  color: var(--cl-paper);
+  font-size: 0.92rem;
+  padding: clamp(4rem, 12vh, 8rem) var(--pad) clamp(1.25rem, 3vh, 2rem);
+  overflow: hidden;
+}
+.cl-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 0.8fr)) minmax(0, 1.3fr);
+  gap: clamp(1.75rem, 3vw, 3.5rem);
+  max-width: 90rem;
+  margin-inline: auto;
+}
+.cl-blurb {
+  max-width: 22rem;
+  margin: 0;
+  color: var(--cl-soft);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+.cl-head {
+  margin: 0 0 1rem;
+  color: var(--cl-sage);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+.cl-col ul { margin: 0; padding: 0; list-style: none; }
+.cl-col li + li { margin-top: 0.55rem; }
+.cl-footer a {
+  color: var(--cl-paper);
+  text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 0.4s var(--ease), color 0.3s var(--ease);
+}
+.cl-footer a:hover { color: var(--cl-sage); background-size: 100% 1px; }
+.cl-footer a:focus-visible { outline: 2px solid var(--cl-sage); outline-offset: 3px; border-radius: 2px; }
+.cl-social { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 1.5rem !important; }
+.cl-social li + li { margin-top: 0; }
+.cl-contact { font-style: normal; }
+.cl-contact p { margin: 0; color: var(--cl-soft); line-height: 1.55; }
+.cl-contact p + p { margin-top: 0.55rem; }
+
+/* The wordmark, almost the full width of the screen. */
+.cl-mark {
+  max-width: 96rem;
+  margin: clamp(3.5rem, 10vh, 6.5rem) auto 0;
+  overflow: hidden;
+}
+/* The name in capitals, sized to the width of its row (container units), as
+   large shaded letters: a soft lighter green fading down into the footer. */
+.cl-mark { container-type: inline-size; }
+.cl-mark-text {
+  position: relative;
+  isolation: isolate;
+  margin: 0;
+  color: transparent;
+  font-size: calc(100cqi / var(--cl-mark-ratio, 5.76));
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: 0;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  -webkit-mask-image: linear-gradient(#000 25%, transparent 92%);
+  mask-image: linear-gradient(#000 25%, transparent 92%);
+}
+.cl-mark-text::after {
+  content: "Bamboost";
+  content: "Bamboost" / "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#3f6a48 10%, #123b22 92%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+/* The footer: plain forest green. */
+.cl-footer {
+  position: relative;
+  isolation: isolate;
+  background: #123b22;
+}
+
+.cl-legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  max-width: 90rem;
+  margin: calc(clamp(0.5rem, 2.2vw, 2.25rem) * -1) auto 0;
+  position: relative;
+  color: var(--cl-soft);
+  font-size: 0.875rem;
+}
+.cl-legal p { margin: 0; }
+
+@media (max-width: 64rem) {
+  .cl-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cl-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 36rem) {
+  .cl-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.25rem; }
+  .cl-cols > .cl-col:last-child { grid-column: 1 / -1; }
+}
+
+/* Below desktop widths the Menu bar floats at the bottom of the screen: the
+   legal line stops above it. */
+@media (max-width: 62.49rem) {
+  .cl-footer { padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px)); }
+}
+
+/* Where a page ends on a forest green section, a hairline before the footer. */
+main:has(> .ip-cta:last-child) { border-bottom: 1px solid #2e5439; }
+
+/* Live (js/footer.js) */
+.cl-footer[data-live] :is(.cl-rise, .cl-mark-img) { will-change: transform, opacity; }

@@ -1,0 +1,305 @@
+/* Section 06, Results & Impact.
+   Off-white sheet over the end of Section 05, a forest green panel with a
+   growth curve, and four results in columns beneath it. Without motion (or
+   without GSAP) this is the final composition in normal page flow; with it,
+   js/impact.js pins the stage (data-im-live) and scrubs one timeline. */
+
+.impact {
+  --im-forest: #123b22;
+  --im-paper: var(--seo-paper, #f7f7f2);
+  --im-sage: #b6d6a5;
+  --im-muted: #52664c;
+  --im-rule: var(--im-sage);
+  position: relative;
+  z-index: 6;
+  margin-top: -2rem;
+  border-radius: 1.25rem 1.25rem 0 0;
+  background: var(--im-paper);
+  color: var(--im-forest);
+}
+/* After the Local SEO card has grown into full-screen green
+   (js/services-gallery.js), the section continues that green edge to edge:
+   no rounded top to leave a seam. */
+.services-gallery[data-gallery-pinned] + .impact { border-radius: 0; }
+
+.im-inner {
+  width: min(100% - 2 * var(--pad), 90rem);
+  margin-inline: auto;
+  /* Room below the navigation before the heading. */
+  padding-block: clamp(7rem, 17vh, 10rem) clamp(3rem, 8vh, 5rem);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Heading: inside the panel, in off-white. -------------------------------- */
+.im-head { max-width: 48%; }
+.im-title {
+  margin: 0;
+  font-size: var(--heading-size);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: 0;
+}
+.im-sub {
+  margin: clamp(0.7rem, 1.8vh, 1.1rem) 0 0;
+  max-width: 26rem;
+  font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+  line-height: 1.4;
+  /* One line in its own mask (js/impact.js centres it under the heading,
+     then lines it up on its left edge). The lightest weight loaded
+     (Google Sans 400 to 700) at its thinnest grade, like all paragraphs. */
+  max-width: none;
+  font-weight: 400;
+  font-variation-settings: "GRAD" -50;
+  color: var(--im-sage);
+}
+
+/* Masks: the inner span rises into view (js/impact.js moves it). */
+.im-mask { display: block; overflow: clip; padding-block: 0.06em; margin-block: -0.06em; }
+.im-mask > span { display: block; }
+
+/* Panel ------------------------------------------------------------------ */
+/* Without motion the heading sits at the top of the panel and the closing
+   statement at the bottom, the graph beside them. */
+.im-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  min-height: clamp(18rem, 45svh, 27rem);
+  padding: clamp(1.75rem, 4vh, 2.75rem) clamp(1.5rem, 3.5vw, 3.5rem);
+  border-radius: 1.25rem;
+  background: var(--im-forest);
+  color: var(--im-paper);
+}
+.im-count {
+  position: absolute;
+  top: clamp(1.1rem, 2.4vh, 1.75rem);
+  right: clamp(1.25rem, 2.6vw, 2.5rem);
+  margin: 0;
+  font-size: clamp(0.72rem, 0.9vw, 0.82rem);
+  font-weight: 600;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+.im-statement { max-width: 44%; }
+.im-statement-text {
+  margin: 0 0 clamp(1.1rem, 2.6vh, 1.75rem);
+  font-size: clamp(1.75rem, min(3.6vw, 5.4vh), 3.4rem);
+  font-weight: 500;
+  line-height: 1.06;
+  letter-spacing: 0;
+}
+/* The link's mask leaves room around the button, so its rounded ends and
+   focus ring are never cut. */
+.im-mask.im-action { padding: 0.5rem; margin: -0.5rem; }
+.im-cta.btn-hero { --btn-ink: var(--im-paper); --btn-on: var(--im-forest); }
+.im-cta:focus-visible { outline-color: var(--im-paper); }
+
+/* The curve runs the whole width of the panel, beneath the text: low under
+   the heading on the left, rising to the top right (js/impact.js lays it out). */
+.im-graph {
+  --im-graph-foot: 16px; /* the curve's flat run, this far above the panel's bottom edge */
+  position: absolute;
+  z-index: 0;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  /* The panel's rounded corners trim the curve where it leaves at the top right. */
+  clip-path: inset(0 round 1.25rem);
+  pointer-events: none;
+}
+.im-head, .im-statement { position: relative; z-index: 1; }
+.im-count { z-index: 1; }
+/* The growth curve: a thin sage line, a faint fill beneath it and a point at
+   each milestone. Drawn in full here; js/impact.js draws it as the results
+   arrive. The line and points keep their size however the graph scales. */
+.im-line {
+  fill: none;
+  stroke: var(--im-sage);
+  stroke-width: 2;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 1;
+  stroke-dashoffset: var(--im-draw, 0);
+}
+.im-points circle {
+  fill: var(--im-forest);
+  stroke: var(--im-sage);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.im-points circle:last-child { fill: var(--im-sage); }
+
+/* Results ---------------------------------------------------------------- */
+.im-results {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  /* 60 to 80px of air between the panel and the settled results. */
+  margin: clamp(3.75rem, 8vh, 5rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.im-result {
+  position: relative;
+  padding: 0.25rem clamp(1.25rem, 2.6vw, 2.5rem);
+}
+.im-result:first-child { padding-inline-start: 0; }
+.im-result:last-child { padding-inline-end: 0; }
+.im-result + .im-result::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.2rem;
+  bottom: 0.2rem;
+  width: 1px;
+  background: var(--im-rule);
+  opacity: var(--im-divider, 1);
+}
+.im-num {
+  width: fit-content;
+  margin: 0 0 clamp(0.9rem, 2vh, 1.35rem);
+  overflow: clip;
+  padding-block: 0.04em;
+  font-size: clamp(2.4rem, 4.2vw, 4rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  transform-origin: 0 0;
+}
+.im-num > span { display: block; }
+.im-body { transform-origin: 0 0; }
+.im-metric,
+.im-desc { margin: 0; overflow: clip; }
+.im-metric > span,
+.im-desc > span { display: block; }
+.im-metric {
+  font-size: clamp(1rem, 1.3vw, 1.22rem);
+  font-weight: 500;
+  line-height: 1.28;
+  letter-spacing: 0;
+}
+.im-desc {
+  max-width: 30ch;
+  margin-top: 0.55rem;
+  font-size: clamp(0.84rem, 1vw, 0.95rem);
+  line-height: 1.55;
+  font-weight: 400;
+  color: var(--im-muted);
+}
+
+/* Live: the stage pins for the whole sequence. --------------------------- */
+/* The stage is as tall as its content, even past the bottom of the screen:
+   it scrolls in naturally, then pins with its lower edge at the bottom of the
+   screen (js/impact.js sets its top), so the panel and the results stay in view. */
+.impact[data-im-live] .im-stage {
+  position: sticky;
+  top: 0;
+  min-height: 100svh;
+}
+/* The full-screen green, clipped down to the panel (js/impact.js); the
+   panel itself is see-through, so the green behind is its surface. */
+.im-cover {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--im-forest);
+  pointer-events: none;
+  will-change: clip-path;
+}
+.impact[data-im-live] .im-inner { position: relative; z-index: 1; }
+
+/* Green glass: over the panel's green, soft sage light seen through frosted
+   glass, a sheen across the top, a bright rim and a soft shadow beneath. It
+   fades in as the green settles into the panel (--im-glass, js/impact.js). */
+.im-panel { isolation: isolate; }
+.im-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: var(--im-glass, 1);
+  background: none;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 22%),
+    inset 0 0 0 1px rgb(182 214 165 / 22%),
+    inset 0 -18px 40px -24px rgb(0 0 0 / 35%),
+    0 24px 60px -28px rgb(18 59 34 / 55%);
+}
+
+/* The panel is a fixed stage: the heading, then each result, then the
+   closing statement take the same place on its left. */
+.impact[data-im-live] .im-panel {
+  display: block;
+  background: transparent;
+  height: clamp(18rem, 45svh, 27rem);
+  min-height: 0;
+  padding: 0;
+}
+.impact[data-im-live] .im-head,
+.impact[data-im-live] .im-statement {
+  position: absolute;
+  left: clamp(1.5rem, 3.5vw, 3.5rem);
+  top: 50%;
+  transform: translateY(-50%);
+}
+/* No will-change: the heading is drawn larger than it rests and scaled; a
+   promoted layer would stretch one fixed bitmap of it, blurring and
+   thickening the letters. Unpromoted, it is redrawn sharp at each size. */
+.impact[data-im-live] .im-head { max-width: min(86%, 60rem); transform-origin: 0 50%; }
+.impact[data-im-live] .im-title { font-size: var(--heading-size); }
+
+/* Narrow screens: the heading stacks, the results run in two columns. ---- */
+@media (max-width: 56rem) {
+  .im-panel { min-height: 16rem; padding: 1.25rem; }
+  .im-head { max-width: 52%; }
+  .im-statement { max-width: 62%; }
+  .im-title { font-size: var(--heading-size); }
+  .im-sub { font-size: 0.92rem; margin-top: 0.6rem; line-height: 1.4; }
+  .im-statement-text { font-size: clamp(1.5rem, 7vw, 2rem); }
+  .impact[data-im-live] .im-panel { height: 16rem; }
+  .impact[data-im-live] .im-head { left: 1.25rem; max-width: calc(100% - 2.5rem); }
+  .impact[data-im-live] .im-title { font-size: var(--heading-size); }
+  .impact[data-im-live] .im-statement { left: 1.25rem; top: 1.25rem; max-width: 62%; transform: none; }
+  .im-graph { --im-graph-foot: 14px; }
+  .im-results { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.75rem; margin-top: 2.75rem; }
+  .im-result { padding-inline: 1rem 0; }
+  .im-result:nth-child(odd) { padding-inline: 0 1rem; }
+  .im-result:nth-child(odd)::before { display: none; }
+  .im-num { font-size: clamp(2rem, 9vw, 2.5rem); margin-bottom: 0.6rem; }
+  .im-metric { font-size: 0.95rem; }
+  .im-desc { font-size: 0.8rem; }
+  .im-inner { padding-block: 6.5rem 2.5rem; }
+}
+
+/* Off-white section, green glass panel ------------------------------------ */
+/* The section is off-white. The full-screen green settles into the panel,
+   which stays solid forest green; the glass (soft olive and sage light, a
+   sheen and a thin lit rim) lives only inside it. The results beneath sit
+   on the off-white in forest green. */
+.impact {
+  --im-lime: #c8f65b;
+  --im-rule: rgb(18 59 34 / 16%);
+  background: var(--im-paper);
+  color: var(--im-forest);
+}
+.im-stage { background: var(--im-paper); }
+.im-num, .im-metric { color: var(--im-forest); }
+
+.im-panel::before {
+  background: none;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 24%),
+    inset 0 0 0 1px rgb(200 246 91 / 26%),
+    0 26px 50px -32px rgb(0 0 0 / 60%);
+}
