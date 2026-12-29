@@ -1,0 +1,256 @@
+/* Our Approach (js/process.js), between Pricing and Testimonials.
+   Wide screens (data-pc-mode="map"): the stage pins; on the right an
+   S-shaped line winds down through four milestones, 01 and 03 to the right,
+   02 and 04 to the left, each card just right of its milestone. The line,
+   milestones and cards are all placed by js/process.js from one set of
+   coordinates. On the left: "OUR", "Approach.", the phase being read and
+   the audit link.
+   Narrow screens (data-pc-mode="flow"): the cards stack beside a line down
+   the left that fills as they pass.
+   Without JavaScript, or with reduced motion: that vertical roadmap, drawn
+   in full, every card shown. */
+.process {
+  --pc-forest: #123b22;
+  --pc-green: #24492d;
+  --pc-olive: #5a7f3a;
+  --pc-sage: #b6d6a5;
+  --pc-paper: #f7f7f2;
+  --pc-muted: #52664c;
+  --pc-dot: 2.6rem;
+  position: relative;
+  z-index: 6;
+  overflow-x: clip; /* the background curves run off the sides */
+  background: var(--pc-paper);
+  color: var(--pc-forest);
+}
+.process * { letter-spacing: 0; }
+
+/* The stage ------------------------------------------------------------------ */
+.pc-stage {
+  position: relative;
+  isolation: isolate;
+  width: min(100% - 2 * var(--pad), 90rem);
+  margin-inline: auto;
+  padding-block: clamp(5rem, 12vh, 7rem);
+}
+
+/* Left: "OUR" spaced out above an oversized "Approach." -------------------- */
+.pc-title { margin: 0; line-height: 1; }
+.pc-title-small,
+.pc-title-big { display: block; }
+.process .pc-title-small {
+  margin-bottom: clamp(0.6rem, 1.6vh, 1rem);
+  color: var(--pc-muted);
+  font-size: clamp(1.15rem, 1.9vw, 1.9rem);
+  font-weight: 400;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+}
+.pc-title-big {
+  font-size: clamp(3.4rem, 6.2vw, 6.25rem);
+  font-weight: 700;
+  line-height: 0.95;
+}
+.pc-now { display: none; }
+.pc-action { margin: clamp(1.75rem, 4vh, 2.5rem) 0 0; }
+.process .pc-cta.btn-hero { --btn-ink: var(--pc-forest); --btn-on: var(--pc-paper); }
+
+/* Cards: pale-green frosted glass -------------------------------------------- */
+.pc-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-sizing: border-box;
+  padding: 1rem 1.35rem 1rem 1.1rem;
+  border: 1px solid rgb(255 255 255 / 80%);
+  border-radius: 1.1rem;
+  background: #fff;
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  backdrop-filter: blur(14px) saturate(1.2);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 90%),
+    0 18px 40px -28px rgb(36 73 45 / 32%);
+  transition: opacity 0.55s var(--ease), transform 0.7s var(--ease), box-shadow 0.4s;
+}
+.pc-icon-box {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 0.8rem;
+  background: rgb(182 214 165 / 30%);
+}
+.pc-icon { display: block; width: 1.45rem; height: 1.45rem; fill: none; stroke: var(--pc-forest); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+/* The thin divider between the icon and the words. */
+.pc-card-body {
+  min-width: 0;
+  padding-left: 1rem;
+  border-left: 1px solid rgb(18 59 34 / 14%);
+}
+.pc-step-title { margin: 0; font-size: clamp(1.05rem, 1.3vw, 1.25rem); font-weight: 500; line-height: 1.2; }
+.pc-step-text,
+.pc-step-short { margin: 0.3rem 0 0; color: var(--pc-muted); font-size: 0.86rem; line-height: 1.45; }
+/* The short line shows on the roadmap; the full description elsewhere. */
+.pc-step-short { display: none; }
+
+/* Milestones: numbered circles, forest once reached. */
+.pc-dot {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: var(--pc-dot);
+  height: var(--pc-dot);
+  padding: 0;
+  border: 1.5px solid rgb(18 59 34 / 55%);
+  border-radius: 50%;
+  background: var(--pc-paper);
+  color: var(--pc-forest);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: background 0.35s, color 0.35s, border-color 0.35s, box-shadow 0.45s var(--ease), transform 0.45s var(--ease);
+}
+.pc-dot:focus-visible { outline: 2px solid var(--pc-olive); outline-offset: 4px; }
+.pc-step.is-on .pc-dot {
+  border-color: var(--pc-forest);
+  background: var(--pc-forest);
+  color: var(--pc-paper);
+  box-shadow: 0 0 0 4px rgb(255 255 255 / 92%), 0 0 0 5px rgb(182 214 165 / 75%), 0 8px 18px -8px rgb(18 59 34 / 45%);
+}
+.pc-step.is-now .pc-dot { transform: scale(1.08); }
+.pc-dot:hover { box-shadow: 0 0 0 4px rgb(182 214 165 / 45%); }
+.pc-step.is-on .pc-dot:hover { box-shadow: 0 0 0 4px rgb(255 255 255 / 92%), 0 0 0 6px rgb(182 214 165 / 90%), 0 8px 18px -8px rgb(18 59 34 / 45%); }
+
+.pc-steps { margin: 0; padding: 0; list-style: none; }
+
+/* The line and its light. */
+.pc-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.pc-track { fill: none; stroke: rgb(18 59 34 / 9%); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.pc-line { fill: none; stroke: var(--pc-olive); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.pc-marker { fill: #fbfdf6; stroke: var(--pc-olive); stroke-width: 2; }
+.pc-marker-halo { fill: rgb(200 246 91 / 30%); }
+
+/* Narrow screens, and without motion: the line down the left -------------- */
+.pc-left { margin-bottom: clamp(2.5rem, 6vh, 3.5rem); }
+.process:not([data-pc-mode="map"]) .pc-map { position: relative; max-width: 46rem; }
+.process:not([data-pc-mode="map"]) .pc-svg { display: none; }
+.process:not([data-pc-mode="map"]) .pc-steps {
+  position: relative;
+  display: grid;
+  gap: 1.25rem;
+  padding-left: calc(var(--pc-dot) + 1.25rem);
+}
+.process:not([data-pc-mode="map"]) .pc-steps::before,
+.process:not([data-pc-mode="map"]) .pc-steps::after {
+  content: "";
+  position: absolute;
+  left: calc(var(--pc-dot) / 2 - 1.25px);
+  top: var(--pc-line-top, 1.3rem);
+  width: 2.5px;
+  border-radius: 3px;
+}
+.process:not([data-pc-mode="map"]) .pc-steps::before { height: var(--pc-line-h, calc(100% - 2.6rem)); background: rgb(18 59 34 / 9%); }
+.process:not([data-pc-mode="map"]) .pc-steps::after { height: var(--pc-fill, var(--pc-line-h, calc(100% - 2.6rem))); background: var(--pc-olive); }
+.process:not([data-pc-mode="map"]) .pc-step { position: relative; }
+.process:not([data-pc-mode="map"]) .pc-dot { left: calc(-1 * (var(--pc-dot) + 1.25rem)); top: 50%; translate: 0 -50%; }
+.process:not([data-pc-mode]) .pc-step .pc-dot { border-color: var(--pc-forest); background: var(--pc-forest); color: var(--pc-paper); cursor: default; }
+.process:not([data-pc-mode="map"]) .pc-card { align-items: flex-start; }
+/* The light at the tip of the drawn line (flow mode), under the milestones. */
+.pc-flow-marker { display: none; }
+.process[data-pc-mode="flow"] .pc-flow-marker {
+  display: block;
+  position: absolute;
+  z-index: 1;
+  left: calc(var(--pc-dot) / 2 - 6px);
+  top: calc(var(--pc-line-top, 1.3rem) + var(--pc-fill, 0px) - 6px);
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--pc-olive);
+  border-radius: 50%;
+  background: #fbfdf6;
+  box-shadow: 0 0 0 6px rgb(200 246 91 / 30%);
+  pointer-events: none;
+}
+@media (max-width: 30rem) {
+  .pc-icon-box { width: 2.6rem; height: 2.6rem; }
+  .pc-card { gap: 0.8rem; padding: 0.95rem 1rem; }
+  .pc-card-body { padding-left: 0.8rem; }
+}
+
+/* Cards not yet reached (motion only): faded, a little to the left. */
+.process[data-pc-mode] .pc-step:not(.is-on) .pc-card { opacity: 0; transform: translate3d(-14px, 0, 0); }
+
+/* Wide screens: pinned roadmap ---------------------------------------------- */
+/* The section is as tall as the journey (js/process.js); the stage holds on
+   screen for all of it, then the page carries on into Testimonials. */
+.process[data-pc-mode="map"] .pc-stage {
+  position: sticky;
+  top: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 35fr) minmax(0, 65fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  height: 100vh;
+  height: 100svh;
+  padding-block: clamp(5.5rem, 12vh, 7rem) clamp(2.5rem, 6vh, 4rem);
+  box-sizing: border-box;
+}
+.process[data-pc-mode="map"] .pc-left {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+/* Only the phase being read shows, so the link follows straight after its
+   last line; each phase fades up as it arrives. */
+.process[data-pc-mode="map"] .pc-now {
+  display: block;
+  max-width: 25rem;
+  margin-top: clamp(1.75rem, 4.5vh, 2.75rem);
+}
+.pc-now-item { display: none; }
+.pc-now-item.is-active { display: block; animation: pc-now-in 0.45s var(--ease) both; }
+@keyframes pc-now-in {
+  from { opacity: 0; transform: translate3d(0, 8px, 0); }
+  to { opacity: 1; transform: none; }
+}
+.pc-now-title { margin: 0; font-size: clamp(1.5rem, 2.1vw, 2.1rem); font-weight: 500; line-height: 1.15; }
+.pc-now-text { margin: 0.7rem 0 0; color: var(--pc-muted); font-size: clamp(0.95rem, 1.15vw, 1.1rem); line-height: 1.55; }
+
+.process[data-pc-mode="map"] .pc-map { position: relative; }
+.process[data-pc-mode="map"] .pc-step {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--pc-card-w, 22rem);
+}
+.process[data-pc-mode="map"] .pc-card { height: var(--pc-card-h, auto); }
+.process[data-pc-mode="map"] .pc-step-short { display: block; }
+/* On the roadmap the full description is told on the left; it stays in the
+   card for screen readers. */
+.process[data-pc-mode="map"] .pc-step-text,
+.process[data-pc-compact] .pc-step-short {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+/* The milestone, centred on its point of the line, level with its card. */
+.process[data-pc-mode="map"] .pc-dot {
+  left: var(--pc-dot-x, 0px);
+  top: 50%;
+  translate: -50% -50%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pc-card, .pc-dot { transition: none; }
+  .pc-now-item.is-active { animation: none; }
+}

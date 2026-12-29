@@ -1,0 +1,75 @@
+/* The opening of the About page: "Rooted in growth." and the introduction on
+   the left, a large sculpture of green glass on the right, drawn by
+   js/about-glass.js on a canvas fixed to the screen. As the page scrolls the
+   glass dissolves and the shoot (about-growth.css) comes up. Without scripts
+   or WebGL (no html.ag-on) the words stand alone, in a shorter opening. */
+.ag {
+  position: relative;
+  display: grid;
+  align-content: center;
+  padding: 8.5rem var(--pad) 3rem;
+  /* White, warming to the next section's off-white at its foot. */
+  background: linear-gradient(#fff 62%, #f7f7f2);
+  color: #123b22;
+}
+.ag-on .ag {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 6.5rem var(--pad) 4rem;
+}
+/* Its foot runs softly into the shoot's scene, so no line shows between them. */
+.ag-on .ag::after {
+  content: "";
+  position: absolute;
+  inset: 100% 0 auto;
+  z-index: 1;
+  height: 15vh;
+  height: 15svh;
+  background: linear-gradient(#f7f7f2, rgb(247 247 242 / 62%) 35%, rgb(247 247 242 / 20%) 72%, rgb(247 247 242 / 0%));
+  pointer-events: none;
+}
+.ag-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100vh;
+  height: 100lvh;
+  pointer-events: none;
+}
+.ag-canvas[hidden] { display: none; }
+
+/* The words */
+.ag-words { position: relative; z-index: 2; width: min(48vw, 56rem); -webkit-mask-clip: no-clip; mask-clip: no-clip; }
+.ag-title { margin: 0; font-size: clamp(4rem, min(12vw, 28vh), 14rem); letter-spacing: 0; }
+.ag-light,
+.ag-bold { white-space: nowrap; }
+.ag-light { font-size: 0.4em; font-style: italic; font-weight: 400; line-height: 1; }
+.ag-bold { font-weight: 700; line-height: 0.92; }
+.ag-text {
+  max-width: 31rem;
+  margin: clamp(1.25rem, 3.5vh, 2.25rem) 0 0;
+  font-size: clamp(1.05rem, 1.35vw, 1.3rem);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+/* Each line rises out of its own mask. */
+.ag-rise { display: block; overflow: hidden; padding: 0.1em 0.12em 0.22em 0.05em; margin: -0.1em -0.12em -0.22em -0.05em; }
+.ag-rise > span { display: block; }
+.ag-rise.ag-light { margin-left: 0.04em; }
+.ag-rise.ag-bold { margin: -0.33em -0.12em -0.22em -0.085em; }
+@media (prefers-reduced-motion: no-preference) {
+  .ag-rise > span { animation: ag-enter 1.3s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both; }
+  .ag-bold > span { animation-delay: 0.27s; }
+  .ag-text { animation: ag-arrive 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.62s both; }
+}
+@keyframes ag-enter { from { transform: translateY(112%); } }
+@keyframes ag-arrive { from { opacity: 0; transform: translateY(1.25rem); } }
+
+/* Phones and narrow windows: the glass above, the words below. */
+@media (max-width: 56rem) {
+  .ag-on .ag { align-content: end; padding-bottom: clamp(5.5rem, 13vh, 7rem); } /* clear of the WhatsApp button */
+  .ag-words { width: auto; }
+  .ag-title { font-size: clamp(4rem, min(24vw, 22vh), 13rem); }
+  .ag-text { max-width: 31rem; }
+}

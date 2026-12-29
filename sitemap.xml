@@ -354,14 +354,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
   <url>
     <loc>https://bamboost.in/blogs/hotel-ai-search-recommendations.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
   <url>
     <loc>https://bamboost.in/blogs/ai-search-for-schools-and-colleges.html</loc>
     <lastmod>2026-12-11</lastmod>
@@ -454,6 +452,12 @@
     <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://bamboost.in/services/ai-seo-services.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
 
 </urlset>

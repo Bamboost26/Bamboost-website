@@ -1,0 +1,392 @@
+/* Section 04, Recognition (js/recognition.js). Searches arrive one per scroll
+   step as messages in a group chat beside the heading, forest green on
+   off-white, all on the left; then Bamboost is typing on the right, and
+   replies "We've got you." */
+.recognition {
+  --rq-paper: var(--seo-paper, #f7f7f2);
+  --rq-ink: #f7f7f2;
+  --rq-sage: #b6d6a5;
+  --rq-green: var(--seo-green, #24492d);
+  --rq-brand-sage: #52664c;
+  position: relative;
+  z-index: 1;
+  background: var(--rq-paper);
+  color: var(--rq-green);
+}
+.rq-stage { position: relative; overflow: hidden; }
+
+/* A barely visible fine grain over the off-white, for material depth. */
+.recognition {
+  --rq-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.08 0 0 0 0 0.2 0 0 0 0 0.11 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.rq-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--rq-grain);
+  opacity: calc(0.09 * var(--rq-bg, 1));
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+/* A faint doodle wallpaper behind the chat, like a messaging app's; it comes
+   in with the off-white (--rq-bg). */
+.rq-field { position: relative; }
+.rq-field::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("assets/chat-doodle.svg") 0 0 / 200px 200px repeat;
+  opacity: calc(0.075 * var(--rq-bg, 1));
+  pointer-events: none;
+}
+
+/* The heading: the home page's headline style, with the supporting line and
+   a minimal audit link beneath. */
+.rq-heading { text-align: center; }
+/* Font, size and spacing come from the home page's .hero-title (styles.css). */
+/* Larger than the shared section-heading size (styles.css), at the
+   client's request, though smaller than the hero's. */
+.rq-title.hero-title {
+  /* As wide as its column allows: js/recognition.js gives the heading 45% of
+     the width less the side padding, and "familiar?" runs about 3.95 times
+     the font size. Capped by the height so it never runs off the bottom. */
+  font-size: min((45vw - clamp(20px, 4.2vw, 64px)) / 4, 24vh, 11rem);
+  line-height: 1;
+}
+.rq-title {
+  margin: 0;
+  color: var(--rq-green);
+}
+.rq-title > span { display: block; }
+.rq-title-b { color: var(--rq-green); }
+.rq-sub {
+  margin-top: clamp(1.1rem, 3.2vh, 2rem);
+  font-size: clamp(1rem, 1.35vw, 1.25rem);
+  line-height: 1.45;
+  color: var(--rq-brand-sage);
+}
+.rq-head-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  margin-top: clamp(1.25rem, 3.4vh, 2rem);
+  padding: 0.7em 1.15em;
+  border: 1px solid rgb(36 73 45 / 30%);
+  border-radius: 999px;
+  color: var(--rq-green);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.25s, border-color 0.25s, color 0.25s;
+}
+.rq-head-cta:hover { background: var(--rq-green); border-color: var(--rq-green); color: var(--rq-paper); }
+
+/* What people search, as a group chat in the style of a messaging app: each
+   search is a bubble on the left with a tail, the sender's avatar beside it,
+   their name at the top and the time tucked into the bottom corner. Bamboost
+   answers on the right, its reply marked read. The bubbles take turns:
+   white, sage, forest green. */
+.rq-queries { list-style: none; margin: 0; padding: 0; }
+.rq-msg {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.55rem;
+  width: max-content;
+  max-width: 34rem;
+}
+.rq-bubble {
+  --rq-tail: 0.7rem;
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  margin-inline-start: var(--rq-tail);
+  padding: 0.5em 0.8em 0.55em 0.85em;
+  border-radius: 1.35rem 1.35rem 1.35rem 0;
+  background: #f7f7f2;
+  color: #123b22;
+  font-size: clamp(1rem, 1.3vw, 1.25rem);
+  font-weight: 400;
+  line-height: 1.36;
+  letter-spacing: 0;
+  box-shadow: 0 1px 1.5px rgb(18 59 34 / 13%);
+}
+/* The tail: a curved corner in the bubble's own colour. */
+.rq-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: calc(-1 * var(--rq-tail));
+  width: var(--rq-tail);
+  height: var(--rq-tail);
+  background: inherit;
+  -webkit-mask: radial-gradient(circle at 0 0, transparent calc(var(--rq-tail) - 0.5px), #000 var(--rq-tail));
+  mask: radial-gradient(circle at 0 0, transparent calc(var(--rq-tail) - 0.5px), #000 var(--rq-tail));
+}
+.rq-msg:nth-child(3n + 2) .rq-bubble { background: var(--rq-sage); color: #123b22; }
+.rq-msg:nth-child(3n) .rq-bubble { background: var(--rq-green); color: var(--rq-ink); }
+
+.rq-who {
+  display: block;
+  margin-bottom: 0.1rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--rq-brand-sage);
+}
+.rq-msg:nth-child(3n) .rq-who { color: var(--rq-sage); }
+/* Room at the end of the last line for the time, as in a messaging app. */
+.rq-bubble .rq-q::after {
+  content: "";
+  display: inline-block;
+  width: var(--rq-stamp, 4.1rem);
+}
+.rq-when {
+  position: absolute;
+  right: 0.8rem;
+  bottom: 0.42rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.6875rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0;
+  opacity: 0.62;
+}
+.rq-avatar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  margin-inline-end: calc(-1 * var(--rq-tail, 0.7rem) + 0.2rem);
+  border-radius: 50%;
+  background: var(--rq-paper);
+  box-shadow: 0 0 0 1px rgb(36 73 45 / 14%);
+  color: var(--rq-green);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Bamboost, on the right: typing, then its reply, with the tail on the right. */
+.rq-msg.rq-typing,
+.rq-msg.rq-reply { justify-content: flex-end; }
+.rq-msg.rq-typing .rq-bubble,
+.rq-msg.rq-reply .rq-bubble {
+  margin-inline: 0 var(--rq-tail);
+  border-radius: 1.35rem 1.35rem 0 1.35rem;
+  background: var(--rq-green);
+  color: var(--rq-paper);
+}
+.rq-msg.rq-typing .rq-bubble::after,
+.rq-msg.rq-reply .rq-bubble::after {
+  left: auto;
+  right: calc(-1 * var(--rq-tail));
+  -webkit-mask: radial-gradient(circle at 100% 0, transparent calc(var(--rq-tail) - 0.5px), #000 var(--rq-tail));
+  mask: radial-gradient(circle at 100% 0, transparent calc(var(--rq-tail) - 0.5px), #000 var(--rq-tail));
+}
+.rq-msg.rq-reply .rq-who { color: var(--rq-sage); }
+.rq-msg.rq-reply { --rq-stamp: 5.3rem; }
+.rq-ticks { width: 1.05rem; height: auto; color: var(--rq-sage); }
+.rq-msg.rq-reply .rq-when { opacity: 0.85; }
+.rq-msg.rq-typing .rq-bubble {
+  display: flex;
+  align-items: center;
+  gap: 0.3em;
+  padding: 1.05em 1.2em;
+}
+.rq-dot {
+  width: 0.42em;
+  height: 0.42em;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.35;
+}
+.rq-typing[data-on] .rq-dot { animation: rq-dot 1.2s ease-in-out infinite; }
+.rq-typing[data-on] .rq-dot:nth-child(2) { animation-delay: 0.15s; }
+.rq-typing[data-on] .rq-dot:nth-child(3) { animation-delay: 0.3s; }
+@keyframes rq-dot {
+  0%, 60%, 100% { opacity: 0.35; transform: translateY(0); }
+  30% { opacity: 1; transform: translateY(-0.18em); }
+}
+.rq-msg.rq-reply .rq-bubble {
+  font-size: clamp(1.35rem, 2.1vw, 2rem);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.15;
+}
+/* The search bar Section 03's frame turns into: the familiar white search
+   box, "+" on the left; voice search, Lens and AI Mode on the right. */
+.rq-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.95em;
+  padding: 0.82em 1.25em 0.82em 1.05em;
+  border-radius: 999px;
+  background: #f7f7f2;
+  color: #123b22;
+  font: 400 clamp(0.9rem, 1.1vw, 1.05rem)/1.3 var(--font);
+  white-space: nowrap;
+  box-shadow: 0 1px 3px rgb(18 59 34 / 22%), 0 6px 18px -4px rgb(18 59 34 / 26%);
+}
+.rq-bar svg { flex: none; width: 1.3em; height: 1.3em; color: #123b22; }
+.rq-tools { display: inline-flex; align-items: center; gap: 1.05em; margin-inline-start: 1.6em; }
+.rq-tools svg { width: 1.25em; height: 1.25em; }
+/* "AI Mode", at the end of the bar; it never makes the bar taller. */
+.rq-ai {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  margin-block: -0.6em;
+  margin-inline-end: -0.75em;
+  padding: 0.62em 0.95em 0.62em 0.8em;
+  border-radius: 999px;
+  background: rgb(18 59 34 / 8%);
+  font-size: 0.86em;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.rq-card[data-phone] .rq-ai { margin-inline-end: -0.5em; padding: 0.6em; }
+.rq-card[data-phone] .rq-ai span { display: none; }
+.rq-q { display: block; }
+
+/* Section 03's shrinking frame turned into the search bar (js/recognition.js):
+   it starts in the frame's off-white, empties, becomes a large white bar, has
+   the question typed into it, and settles as the first message. */
+.rq-card {
+  --rq-green: var(--seo-green, #24492d);
+  --rq-ink: #f7f7f2;
+  --rq-sage: #b6d6a5;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 6;
+  box-sizing: border-box;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
+  background: color-mix(in srgb, var(--rq-card-from, #f7f7f2), #f7f7f2 calc(var(--rq-card-mix, 1) * 100%));
+  box-shadow:
+    0 1px 3px rgb(18 59 34 / calc(22% * var(--rq-card-mix, 1))),
+    0 6px 18px -4px rgb(18 59 34 / calc(26% * var(--rq-card-mix, 1)));
+}
+.rq-card > * { opacity: var(--rq-card-content, 1); }
+.rq-card > svg,
+.rq-card > .rq-tools { opacity: calc(var(--rq-card-content, 1) * var(--rq-card-icons, 1)); }
+.rq-card .rq-q { flex: 1; min-width: 0; }
+.rq-card[data-compact] { white-space: normal; gap: 0.7em; padding: 0.75em 1em 0.75em 0.9em; }
+.rq-card[data-compact] .rq-tools { gap: 0.8em; margin-inline-start: 0.6em; }
+.rq-card[data-typing] .rq-q::after {
+  content: "";
+  display: inline-block;
+  width: 1.5px;
+  height: 1.1em;
+  margin-inline-start: 2px;
+  vertical-align: -0.2em;
+  background: currentColor;
+  animation: rq-caret 1.05s steps(1) infinite;
+}
+@keyframes rq-caret { 50% { opacity: 0; } }
+
+/* Scroll-driven: one pinned screen, every layer stacked on it. The section is
+   pulled up under the end of the Bamboo Principle zoom-out
+   (js/seo-transition.js), over its plain green cover: the off-white
+   fades in (--rq-bg, js/recognition.js) while the first question is typed,
+   and is solid before the cover goes. */
+.recognition[data-rq-live] { background: transparent; pointer-events: none; }
+.recognition[data-seo-transition] { margin-block-start: calc(-1 * var(--seo-overlap, 0px)); }
+.recognition[data-seo-foreground] { z-index: 4; }
+[data-rq-live] .rq-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  background: color-mix(in srgb, var(--rq-paper) calc(var(--rq-bg, 1) * 100%), transparent);
+}
+[data-rq-live] .rq-heading > * { opacity: 0; }
+[data-rq-live] .rq-field {
+  position: absolute;
+  inset: 0;
+}
+[data-rq-live] .rq-heading {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: max-content;
+  max-width: 90vw;
+  translate: -50% -50%;
+  opacity: 0;
+}
+/* The questions rise through a column beside the heading
+   (js/recognition.js sets its width); a long one wraps inside it. */
+[data-rq-live] .rq-msg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  transform-origin: 50% 50%;
+}
+/* Phones: the questions wrap, and appear one at a time. */
+[data-rq-compact] .rq-bubble { font-size: 0.9375rem; }
+[data-rq-compact] .rq-msg.rq-reply .rq-bubble { font-size: 1.4rem; }
+[data-rq-compact] .rq-sub { margin-top: 0.85rem; font-size: 0.95rem; }
+/* Phones and narrow screens: the heading fills the width, "familiar?" (its
+   longer line, about 3.95 times its size) running edge to edge inside the
+   page margins; held down on short or wide screens so the conversation below
+   keeps its room (js/recognition.js starts the questions under it). */
+[data-rq-compact] .rq-title.hero-title {
+  font-size: min((100vw - 44px) / 3.95, 11svh, 8.5rem);
+  line-height: 0.95;
+}
+/* Phones keep the room for the conversation; the header has the audit link. */
+[data-rq-compact] .rq-head-cta { display: none; }
+[data-rq-live] .rq-field > .rq-heading .rq-head-cta { pointer-events: auto; }
+
+/* Bamboost's reply grows from its bubble to fill the screen in forest green
+   (js/recognition.js sets its box). The About section (about.css,
+   js/about.js) takes over from its last frame. */
+.rq-takeover { display: none; }
+[data-rq-live] .rq-takeover {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 2;
+  display: block;
+  overflow: hidden;
+  visibility: hidden;
+  background: var(--rq-green);
+  will-change: transform;
+}
+.rq-take-reply {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  color: var(--rq-paper);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.15;
+  white-space: nowrap;
+  transform-origin: 0 0;
+}
+
+/* Reduced motion, or no GSAP: the heading, the questions and Bamboost's reply
+   on off-white, in normal page flow. */
+.recognition:not([data-rq-live]) .rq-field {
+  padding: clamp(6rem, 14vh, 9rem) var(--pad) clamp(4rem, 10vh, 6rem);
+}
+.recognition:not([data-rq-live]) .rq-queries {
+  display: grid;
+  gap: 1.1rem;
+  max-width: 42rem;
+  margin: clamp(2rem, 6vh, 3.5rem) auto 0;
+}
+.recognition:not([data-rq-live]) .rq-msg { max-width: min(88%, 30rem); }
+.recognition:not([data-rq-live]) .rq-reply { justify-self: end; margin-top: 1rem; }
+.recognition:not([data-rq-live]) .rq-typing { display: none; }
+
+@media (max-width: 40rem) {
+  .recognition:not([data-rq-live]) .rq-bubble { font-size: 0.9375rem; }
+}

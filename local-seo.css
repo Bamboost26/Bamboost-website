@@ -1,0 +1,27 @@
+/* Local SEO page: sections laid out across the full width
+   (services/local-seo-services.html only). */
+
+/* "What we optimize": its points in columns instead of down one side. */
+.ls-list > ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(1.5rem, 3vw, 3rem); margin-top: 0.5rem; }
+.ls-list > ul > li { padding: 1rem 0; border-top: 1px solid var(--ip-line); color: var(--ip-forest); }
+.ls-list > ul > li + li { margin-top: 0; }
+.ls-list > ul > li::before { display: none; }
+
+/* The local results: one to a line. */
+.ls-pack > p:not(:first-child):not(:last-child) { max-width: none; padding-bottom: 0.8rem; border-bottom: 1px solid var(--ip-line); }
+
+.ls-wide .ip-card > ol > li { padding: 0.15rem 0 0.8rem; border-bottom: 1px solid var(--ip-line); }
+.ls-wide .ip-card > ol > li:last-child { border-bottom: 0; }
+
+.ls-wide .ip-head { align-items: start; }
+.ls-wide .ls-sub { max-width: none; margin-top: clamp(3rem, 8vh, 4.5rem); color: var(--ip-forest); font-size: clamp(1.3rem, 1.8vw, 1.75rem); font-weight: 500; line-height: 1.2; }
+.ls-wide .ls-sub + .ip-grid { margin-top: 1.75rem; }
+.ls-wide .ip-body > .ip-btn { margin-top: 2.25rem; }
+@media (min-width: 64.01rem) {
+  .ls-wide .ls-four { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1.25rem, 2vw, 2rem); }
+}
+@media (max-width: 40rem) { .ls-list > ul { grid-template-columns: minmax(0, 1fr); } }
+/* Tablets: three cards stay three across. */
+@media (min-width: 40.01rem) and (max-width: 64rem) {
+  [data-service="local-seo"] .ip-grid[data-count="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+}

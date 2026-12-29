@@ -1,0 +1,304 @@
+/* Section 07, Pricing (js/pricing.js).
+   On forest green, the heading, text and link on the left and an oversized
+   thermal receipt on the right. With motion the section holds while the
+   receipt unrolls as you scroll: it feeds down from the top with the rolled
+   paper at its edge, tilting up out of the page as it comes. The keyword
+   items print one by one and are struck through, "Performance." prints as
+   the pricing basis, then the statement and link come in on the left.
+   Without motion (or JavaScript) the receipt is shown whole.
+
+   Values set by js/pricing.js on the section:
+     --u     how far the receipt has unrolled, 0 to 1
+     --roll  how much of the paper roll is showing, 1 to 0 at the end
+     --pb    "Performance." printing in, 0 to 1
+     --pe    the statement and link coming in, 0 to 1
+   and on each item, --s: its strike-through, 0 to 1. */
+.pricing {
+  --pr-forest: #123b22;
+  --pr-green: #24492d;
+  --pr-paper: #f7f7f2;
+  --pr-sage: #b6d6a5;
+  --pr-muted: #52664c;
+  --pr-lime: #c8f65b;
+  --pr-ink: #1d3a26; /* thermal print */
+  --pr-mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --u: 1;
+  --roll: 0;
+  --pb: 1;
+  --pe: 1;
+  position: relative;
+  z-index: 6;
+  background: var(--pr-forest); /* plain dark green, no gradient */
+  color: var(--pr-paper);
+}
+
+.pr-inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  column-gap: clamp(2rem, 5vw, 6rem);
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(6.5rem, 15vh, 8.5rem) var(--pad) clamp(2rem, 5vh, 3.5rem);
+  box-sizing: border-box;
+  isolation: isolate;
+  overflow: clip;
+}
+
+/* Left ------------------------------------------------------------------- */
+.pr-side { display: grid; justify-items: start; align-content: center; max-width: 34rem; }
+.pr-title-line { display: block; white-space: nowrap; }
+.pr-title {
+  margin: 0;
+  font-size: clamp(2.4rem, min(5.2vw, 8.5vh), 5rem);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: 0;
+  color: var(--pr-paper);
+}
+.pr-text {
+  max-width: 30rem;
+  margin: clamp(1.25rem, 3.5vh, 2rem) 0 0;
+  font-size: clamp(1rem, 1.3vw, 1.2rem);
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: rgb(205 210 196);
+}
+.pr-end {
+  display: grid;
+  justify-items: start;
+  margin-top: clamp(1.75rem, 4.5vh, 2.75rem);
+  opacity: var(--pe);
+  transform: translate3d(0, calc((1 - var(--pe)) * 1.25rem), 0);
+}
+.pr-statement {
+  margin: 0;
+  max-width: 18ch;
+  font-size: clamp(1.5rem, min(2.6vw, 4.4vh), 2.4rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: 0;
+  color: var(--pr-sage);
+}
+.pr-action { margin: clamp(1.25rem, 3.5vh, 2rem) -0.5rem -0.5rem; padding: 0.5rem; }
+.pr-cta.btn-hero { --btn-ink: var(--pr-paper); --btn-on: var(--pr-forest); }
+.pr-cta:focus-visible { outline: 2px solid var(--pr-paper); outline-offset: 3px; }
+/* Reaching the link by keyboard shows it, whatever the scroll. */
+.pr-end:focus-within { opacity: 1; transform: none; }
+
+/* The receipt ------------------------------------------------------------- */
+/* The cell is a size container, so the paper can take the width that lets
+   its whole length fit the screen. */
+.pr-receipt {
+  position: relative;
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  container-type: size;
+  perspective: 1600px;
+  perspective-origin: 50% 0%;
+  padding-bottom: 2%;
+}
+.pr-sheet {
+  --pw: min(88cqw, 31rem, 58cqh); /* the paper's width */
+  position: relative;
+  width: var(--pw);
+  transform-origin: 50% 0%;
+  /* Tipped back as it feeds out, settling nearly flat once unrolled. */
+  transform:
+    rotateZ(calc(-5deg + var(--u) * 1.5deg))
+    rotateY(-7deg)
+    rotateX(calc((1 - var(--u)) * 16deg + 3deg));
+  transform-style: flat;
+  will-change: transform;
+}
+
+/* A soft shadow on the green, as long as the paper that is out. */
+.pr-shadow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 6px;
+  background: rgb(2 16 8 / 55%);
+  filter: blur(18px);
+  transform-origin: 50% 0;
+  transform: translate3d(4%, 2.5%, 0) scaleY(var(--u));
+  pointer-events: none;
+}
+
+/* The paper: warm off-white, a touch darker towards the edges where it
+   curls, a faint grain, a dashed print and a serrated foot. */
+.pr-paper {
+  --zig: calc(var(--pw) * 0.026);
+  position: relative;
+  container-type: inline-size;
+  color: var(--pr-ink);
+  background:
+    linear-gradient(90deg, rgb(0 0 0 / 10%), transparent 7%, transparent 82%, rgb(0 0 0 / 9%) 96%, rgb(0 0 0 / 15%)),
+    linear-gradient(180deg, rgb(0 0 0 / 6%), transparent 4%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.3 0 0 0 0 0.25 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+    #f6f5ec;
+  -webkit-mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - var(--zig) + 1px) no-repeat,
+    conic-gradient(from -45deg at 50% 100%, #000 90deg, #0000 0) bottom / calc(var(--zig) * 2) var(--zig) repeat-x;
+  mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - var(--zig) + 1px) no-repeat,
+    conic-gradient(from -45deg at 50% 100%, #000 90deg, #0000 0) bottom / calc(var(--zig) * 2) var(--zig) repeat-x;
+  clip-path: inset(0 -1px calc((1 - var(--u)) * 100%) -1px);
+}
+/* Where the paper bends round into the roll, it darkens. */
+.pr-paper::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(var(--u) * 100% - var(--pw) * 0.12);
+  height: calc(var(--pw) * 0.12);
+  background: linear-gradient(180deg, transparent, rgb(30 40 20 / 18%));
+  opacity: var(--roll);
+  pointer-events: none;
+}
+.pr-paper-in {
+  display: grid;
+  justify-items: center;
+  padding: 9cqi 8cqi calc(9cqi + var(--zig));
+  text-align: center;
+}
+
+/* The rolled paper at the edge as it unrolls. */
+.pr-roll {
+  position: absolute;
+  left: -1.5%;
+  right: -1.5%;
+  top: calc(var(--u) * 100%);
+  height: calc(var(--pw) * 0.085);
+  border-radius: 999px / 50%;
+  background:
+    linear-gradient(90deg, rgb(0 0 0 / 14%), transparent 10%, transparent 86%, rgb(0 0 0 / 18%)),
+    linear-gradient(180deg, #d9d8cc 0%, #fbfaf2 32%, #efeee4 55%, #c9c8bb 85%, #b4b3a6 100%);
+  box-shadow: 0 calc(var(--pw) * 0.03) calc(var(--pw) * 0.04) calc(var(--pw) * -0.015) rgb(2 16 8 / 55%);
+  transform: translateY(-50%);
+  opacity: var(--roll);
+  pointer-events: none;
+}
+
+/* Print. */
+.pr-logo { display: block; width: 50cqi; height: auto; }
+.pr-kicker,
+.pr-basis-label,
+.pr-tag {
+  margin: 0;
+  font-family: var(--pr-mono);
+  font-size: 3.3cqi;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+.pr-kicker { margin-top: 2.2cqi; color: var(--pr-muted); }
+.pr-rule {
+  width: 100%;
+  height: 0;
+  margin: 5cqi 0;
+  border: 0;
+  border-top: 1.5px dashed rgb(29 58 38 / 45%);
+}
+.pr-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.pr-items {
+  display: grid;
+  gap: 3.6cqi;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.pr-item {
+  --s: 1;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 3cqi;
+  font-family: var(--pr-mono);
+  font-size: 4.4cqi;
+  line-height: 1.25;
+  text-align: left;
+}
+.pr-item del {
+  position: relative;
+  color: rgb(29 58 38 / calc(100% - var(--s) * 40%));
+  text-decoration: none;
+}
+.pr-item del::after {
+  content: "";
+  position: absolute;
+  left: -1.5%;
+  right: -1.5%;
+  top: 54%;
+  height: max(1.5px, 0.4cqi);
+  border-radius: 2px;
+  background: var(--pr-ink);
+  transform: scaleX(var(--s));
+  transform-origin: 0 50%;
+}
+.pr-x { color: var(--pr-muted); opacity: var(--s); }
+.pr-basis-label { color: var(--pr-muted); }
+.pr-basis {
+  margin: 1.6cqi 0 0;
+  font-size: 13.5cqi;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--pr-forest);
+  opacity: var(--pb);
+  transform: translate3d(0, calc((1 - var(--pb)) * 3cqi), 0) scale(calc(0.94 + var(--pb) * 0.06));
+}
+.pr-built { margin: 0; font-size: 4.2cqi; color: var(--pr-ink); }
+.pr-barcode {
+  display: block;
+  width: 72cqi;
+  height: 13cqi;
+  margin-top: 5.5cqi;
+  fill: var(--pr-ink);
+}
+.pr-tag { margin-top: 2.6cqi; color: var(--pr-muted); }
+
+/* Live (js/pricing.js): the stage holds while the receipt unrolls. --------- */
+.pricing[data-pr-live] { height: 280vh; height: 280svh; }
+.pricing[data-pr-live] .pr-inner {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+}
+
+/* Narrow screens: the heading and text above, the receipt beneath. While
+   live the statement and link take the text's place at the end. */
+@media (max-width: 56rem) {
+  .pr-inner {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    row-gap: clamp(1rem, 3vh, 1.75rem);
+    padding-top: clamp(5.25rem, 12vh, 6.5rem);
+  }
+  .pr-side { max-width: none; }
+  .pr-title { font-size: clamp(2.1rem, 9vw, 3rem); }
+  .pr-text { margin-top: 0.9rem; font-size: 0.98rem; }
+  .pr-statement { font-size: clamp(1.25rem, 5.4vw, 1.6rem); max-width: 22ch; }
+  .pr-action { margin-top: 0.75rem; }
+  .pricing:not([data-pr-live]) .pr-receipt { min-height: 36rem; }
+  .pricing[data-pr-live] .pr-side { grid-template-areas: "title" "copy"; }
+  .pricing[data-pr-live] .pr-title { grid-area: title; }
+  .pricing[data-pr-live] .pr-text,
+  .pricing[data-pr-live] .pr-end { grid-area: copy; align-self: start; }
+  .pricing[data-pr-live] .pr-text { opacity: calc(1 - var(--pe)); }
+  .pricing[data-pr-live] .pr-end { margin-top: 0.9rem; }
+  .pr-sheet { --pw: min(80cqw, 22rem, 62cqh); }
+}

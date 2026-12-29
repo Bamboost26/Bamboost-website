@@ -1,0 +1,94 @@
+/* Services page: "Our Services" and the SEO panel (services.html only).
+   The panel's arrival is started by js/services-seo.js; without it, or with
+   reduced motion, everything is simply in place. */
+
+/* Heading left, introduction right, on the same baseline. */
+.ss-head { align-items: end; align-items: last baseline; margin-bottom: clamp(2.5rem, 7vh, 4rem); }
+.ss-head > .ip-intro { justify-self: end; width: 100%; max-width: 26.25rem; }
+
+/* The panel ------------------------------------------------------------------ */
+.ss-panel {
+  --ss-sage: #b6d6a5;
+  --ss-line: rgb(182 214 165 / 30%);
+  --ss-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  display: grid;
+  grid-template-columns: minmax(0, 45fr) minmax(0, 55fr);
+  column-gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: center;
+  margin-bottom: clamp(2.5rem, 6vh, 3.75rem);
+  padding: clamp(2.5rem, 4.45vw, 4rem);
+  border-radius: var(--bb-radius);
+  position: relative;
+  isolation: isolate;
+  color: #f7f7f2;
+}
+/* The green is painted here, not on the panel itself, so that the header
+   (js/nav.js reads the colours beneath it) keeps the page's light band as the
+   panel passes, instead of a green one wider than the panel. */
+.ss-panel::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: #123b22; }
+.ss-title {
+  overflow: hidden;
+  margin: 1rem 0 0 -0.035em;
+  padding: 0.06em 0 0.08em;
+  font-size: clamp(4.5rem, 10vw, 10rem);
+  font-weight: 500;
+  line-height: 0.86;
+  letter-spacing: -0.04em;
+}
+.ss-title > span { display: block; }
+.ss-text { max-width: 33rem; margin-top: 1.25rem; color: rgb(247 247 242 / 75%); font-size: 1.125rem; line-height: 1.5; }
+.ss-btn {
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 2rem;
+  padding: 0.7rem 1.25rem;
+  border: 1px solid rgb(247 247 242 / 50%);
+  background: transparent;
+  color: #f7f7f2;
+  font-weight: 400;
+  transition: background 0.4s var(--ss-ease), border-color 0.4s var(--ss-ease), color 0.4s var(--ss-ease);
+}
+.ss-btn:hover { border-color: #f7f7f2; background: #f7f7f2; color: #123b22; }
+.ss-btn:focus-visible { outline: 2px solid #c8f65b; outline-offset: 4px; }
+
+/* The three points: rows of one height between hairlines. */
+.ss-list { display: grid; grid-auto-rows: 1fr; margin: 0; padding: 0; list-style: none; }
+.ss-list li { position: relative; display: grid; align-items: center; }
+.ss-row { padding: 1.6rem 0; color: rgb(247 247 242 / 75%); font-size: 1.125rem; font-weight: 400; font-variation-settings: "GRAD" -50; line-height: 1.5; text-wrap: pretty; }
+.ss-list li::after, .ss-list li:first-child::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 1px;
+  background: var(--ss-line);
+  transform-origin: 0 50%;
+  transition: background 0.4s var(--ss-ease), transform 1s var(--ss-ease) var(--wait, 0s);
+}
+.ss-list li:first-child::before { inset: 0 0 auto; }
+.ss-list li:hover::after, .ss-list li:first-child:hover::before { background: var(--ss-sage); }
+
+/* Arrival -------------------------------------------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+  .ss-panel { transition: opacity 1s var(--ss-ease), transform 1s var(--ss-ease); }
+  .ss-title > span { transition: transform 1.1s var(--ss-ease) 0.15s; }
+  .ss-row { transition: opacity 0.9s var(--ss-ease) var(--wait, 0s); }
+  .ss-list li:nth-child(1) { --wait: 0.1s; }
+  .ss-list li:nth-child(2) { --wait: 0.2s; }
+  .ss-list li:nth-child(3) { --wait: 0.3s; }
+  .ss-panel[data-wait] { opacity: 0; transform: translateY(24px); }
+  .ss-panel[data-wait] .ss-title > span { transform: translateY(115%); }
+  .ss-list[data-wait] .ss-row { opacity: 0; }
+  .ss-list[data-wait] li::after, .ss-list[data-wait] li:first-child::before { transform: scaleX(0); }
+}
+
+/* Phones and small tablets: one column. ---------------------------------------- */
+@media (max-width: 56rem) {
+  /* Here the menu bar floats over the panel, so it does need to see the green. */
+  .ss-panel { background: #123b22; }
+  .ss-head > .ip-intro { justify-self: start; }
+}
+@media (max-width: 48rem) {
+  .ss-panel { grid-template-columns: minmax(0, 1fr); row-gap: 2.5rem; padding: 1.75rem; }
+  .ss-title { font-size: 4.5rem; }
+  .ss-row { padding: 1.2rem 0; }
+}

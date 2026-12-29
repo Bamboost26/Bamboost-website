@@ -1,0 +1,174 @@
+/* Free SEO audit (js/audit.js), after Testimonials. An editorial close to
+   the page: an oversized question, a short line, and a two-field form set on
+   hairlines rather than boxes. It rises in once as it scrolls into view. */
+.audit {
+  --au-forest: #123b22;
+  --au-green: #24492d;
+  --au-paper: #f7f7f2;
+  --au-sage: #b6d6a5;
+  --au-muted: #52664c;
+  --au-line: rgb(18 59 34 / 22%);
+  --au-error: #9a3b26;
+  position: relative;
+  z-index: 6;
+  background: var(--au-paper);
+  color: var(--au-forest);
+}
+
+/* The question on the left, its second line set in, over the rule that the
+   form hangs from. */
+.au-inner {
+  width: min(100% - 2 * var(--pad), 90rem);
+  margin-inline: auto;
+  padding-block: clamp(6rem, 16vh, 11rem) clamp(6rem, 15vh, 10rem);
+}
+
+.au-eyebrow {
+  margin: 0 0 clamp(1rem, 2.6vh, 1.5rem);
+  color: var(--au-muted);
+  font-size: clamp(0.6875rem, 1.2vw, 0.8125rem);
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+.au-title {
+  margin: 0;
+  font-size: clamp(2.75rem, 7.2vw, 7.75rem);
+  font-weight: 500;
+  line-height: 0.94;
+  letter-spacing: 0;
+}
+.au-line { display: block; }
+.au-line > span { display: block; }
+.au-line + .au-line > span { padding-left: 1.4em; }
+
+/* Below the question: the line on the left, the form on the right. */
+.au-body {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  column-gap: clamp(2.5rem, 8vw, 9rem);
+  align-items: start;
+  margin-top: clamp(2.75rem, 8vh, 5rem);
+  padding-top: clamp(1.75rem, 4vh, 2.5rem);
+  border-top: 1px solid var(--au-line);
+}
+.au-sub {
+  max-width: 26rem;
+  margin: 0;
+  color: var(--au-muted);
+  font-size: clamp(1rem, 1.3vw, 1.25rem);
+  line-height: 1.45;
+  letter-spacing: 0;
+}
+
+.au-form { margin: 0; }
+.au-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+/* The business website takes the whole first row. */
+.au-field--wide { grid-column: 1 / -1; }
+.au-label {
+  display: block;
+  color: var(--au-muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.au-input {
+  display: block;
+  width: 100%;
+  margin-top: 0.4rem;
+  padding: 0.55rem 0 0.7rem;
+  border: 0;
+  border-bottom: 1px solid var(--au-line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--au-forest);
+  font: inherit;
+  font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+  letter-spacing: 0;
+  outline: none;
+  transition: border-color 0.35s var(--ease), box-shadow 0.35s var(--ease);
+}
+.au-input::placeholder { color: rgb(82 102 76 / 45%); }
+.au-input:hover { border-bottom-color: rgb(18 59 34 / 45%); }
+.au-input:focus-visible {
+  border-bottom-color: var(--au-forest);
+  box-shadow: 0 1px 0 0 var(--au-forest);
+}
+.au-input[aria-invalid="true"] {
+  border-bottom-color: var(--au-error);
+  box-shadow: 0 1px 0 0 var(--au-error);
+}
+.au-error {
+  min-height: 1.35em;
+  margin: 0.45rem 0 0;
+  color: var(--au-error);
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+.au-submit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin-top: clamp(1.25rem, 3vh, 2rem);
+}
+.au-cta { font: inherit; cursor: pointer; }
+.au-cta:focus-visible { outline: 2px solid var(--au-forest); outline-offset: 3px; }
+.au-cta[aria-busy="true"] { opacity: 0.7; cursor: progress; }
+.au-micro {
+  margin: 0;
+  color: var(--au-muted);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+}
+.au-status {
+  min-height: 1.4em;
+  margin: 1.1rem 0 0;
+  color: var(--au-green);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.au-status[data-tone="error"] { color: var(--au-error); }
+
+@media (max-width: 56rem) {
+  .au-body { grid-template-columns: minmax(0, 1fr); row-gap: 2.25rem; }
+}
+@media (max-width: 36rem) {
+  .au-fields { grid-template-columns: minmax(0, 1fr); gap: 0.75rem; }
+  .au-title { font-size: clamp(2.4rem, 11vw, 3.25rem); }
+  .au-line + .au-line > span { padding-left: 0.9em; }
+}
+
+/* The reveal (js/audit.js sets data-au-live, then data-au-in once). Each
+   line of the question rises out of its mask; the rest follows, a beat
+   apart. */
+.audit[data-au-live] .au-line { overflow: hidden; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.audit[data-au-live] .au-line > span {
+  transform: translateY(105%);
+  transition: transform 1.1s var(--ease);
+}
+.audit[data-au-live] .au-line:nth-child(2) > span { transition-delay: 0.1s; }
+.audit[data-au-live] .au-reveal {
+  opacity: 0;
+  transform: translateY(1.25rem);
+  transition: opacity 0.9s var(--ease), transform 1s var(--ease);
+  transition-delay: calc(0.25s + var(--au-i, 0) * 0.09s);
+}
+.audit[data-au-live] .au-body {
+  border-top-color: transparent;
+  transition: border-color 1.2s var(--ease) 0.2s;
+}
+.audit[data-au-in] .au-line > span,
+.audit[data-au-in] .au-reveal { opacity: 1; transform: none; }
+.audit[data-au-in] .au-body { border-top-color: var(--au-line); }
+
+@media (prefers-reduced-motion: reduce) {
+  .audit[data-au-live] .au-line > span,
+  .audit[data-au-live] .au-reveal { transform: none; opacity: 1; transition: none; }
+  .audit[data-au-live] .au-body { border-top-color: var(--au-line); transition: none; }
+}

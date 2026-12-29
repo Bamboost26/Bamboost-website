@@ -1,0 +1,184 @@
+/* What's growing on socials (js/socials.js), after the FAQ.
+   Seven of Bamboost's latest Instagram reels, as portrait cover cards in a
+   curved fan: the newest upright in the middle and in front, the rest
+   turning and dropping away to either side. With motion the section holds
+   while the cards, stacked behind the middle one, spread out into the fan
+   as you scroll. Each card opens its reel on Instagram. Without motion the
+   fan is simply shown open. */
+@property --so-h {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
+
+.socials {
+  --so-forest: #123b22;
+  --so-green: #24492d;
+  --so-muted: #52664c;
+  --so-paper: var(--seo-paper, #f7f7f2);
+  --so-e: 1; /* how far the fan is open, 0 to 1 (js/socials.js) */
+  --so-w: clamp(8.5rem, min(16vw, 20vh), 15rem); /* a card's width */
+  --so-step: 5.5deg; /* the turn from one card to the next */
+  position: relative;
+  z-index: 6;
+  overflow-x: clip;
+  background: var(--so-paper);
+  color: var(--so-forest);
+}
+
+.so-stage {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: clamp(1.5rem, 4vh, 2.75rem);
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(5.5rem, 12vh, 7.5rem) var(--pad) clamp(2.5rem, 6vh, 4rem);
+  box-sizing: border-box;
+}
+
+/* Heading: the first line bold forest green, the second lighter. */
+.so-title {
+  margin: 0;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  line-height: 0.95;
+}
+.so-title-a,
+.so-title-b { display: block; letter-spacing: 0; }
+.so-title-a {
+  font-size: clamp(2.4rem, min(6.2vw, 9vh), 5.75rem);
+  font-weight: 700;
+  color: var(--so-forest);
+}
+.so-title-b {
+  margin-top: 0.08em;
+  font-size: clamp(2.4rem, min(6.2vw, 9vh), 5.75rem);
+  font-weight: 400;
+  font-variation-settings: "GRAD" -50;
+  color: var(--so-green);
+}
+
+/* The fan. Every card turns about the same point far below the middle one,
+   so turning it also carries it out to the side and down: a natural arc.
+   The middle card stays upright, a little larger, in front. */
+.so-fan {
+  position: relative;
+  /* Room above for the middle card, which stands a little larger. */
+  margin-top: calc(var(--so-w) * 0.07);
+  width: 100%;
+  height: calc(var(--so-w) * 16 / 9 + var(--so-w) * 0.5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.so-card {
+  --p: 0; /* place in the fan: -3 (far left) to 3 (far right) */
+  --a: calc(var(--p) * var(--so-step) * var(--so-e));
+  --abs: max(var(--p), -1 * var(--p));
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: var(--so-w);
+  aspect-ratio: 9 / 16;
+  margin-left: calc(var(--so-w) / -2);
+  z-index: calc(10 - var(--abs));
+  --pivot: calc(var(--so-w) * 7); /* the turning point, this far below its centre */
+  /* and a little extra drop the further out a card sits */
+  --drop: calc(var(--abs) * var(--abs) * var(--so-w) * 0.02 * var(--so-e));
+  transform-origin: 50% 50%;
+  transform:
+    translate3d(0, calc(var(--pivot) + var(--drop)), 0)
+    rotate(calc(var(--a) * (1 - 0.4 * var(--so-h))))
+    translate3d(0, calc(-1 * var(--pivot) + var(--so-h) * -1.4rem), 0)
+    scale(calc((1 - 0.035 * var(--abs) * var(--so-e)) * (1 + 0.04 * var(--so-h))));
+  transition: --so-h 0.45s var(--ease);
+  will-change: transform;
+}
+.so-card[data-mid] {
+  transform:
+    translate3d(0, calc(var(--so-h) * -1.4rem), 0)
+    scale(calc((1 + 0.08 * var(--so-e)) * (1 + 0.03 * var(--so-h))));
+}
+/* No hover effect; a card lifts only for keyboard focus. */
+.so-card:has(a:focus-visible) { --so-h: 1; z-index: 20; }
+
+.so-card a {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: clamp(1rem, 1.6vw, 1.6rem);
+  background: var(--so-green);
+  box-shadow: 0 18px 40px -28px rgb(18 59 34 / 45%);
+}
+.so-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.so-card a:focus-visible { outline: 2px solid var(--so-forest); outline-offset: 4px; }
+
+/* The play mark, shown for keyboard focus. */
+.so-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: clamp(2.75rem, 4vw, 3.5rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgb(247 247 242 / 88%);
+  color: var(--so-forest);
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.85);
+  transition: opacity 0.3s var(--ease), transform 0.45s var(--ease);
+  pointer-events: none;
+}
+.so-play svg { width: 38%; margin-left: 8%; fill: currentColor; }
+.so-card:has(a:focus-visible) .so-play { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+
+/* Beneath the fan. */
+.so-foot { display: grid; justify-items: center; gap: 0.9rem; text-align: center; }
+.so-note {
+  margin: 0;
+  font-size: clamp(1.25rem, 2vw, 1.85rem);
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--so-forest);
+}
+.so-follow { margin: 0; }
+.so-follow a {
+  color: var(--so-green);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat;
+  padding-bottom: 0.15rem;
+  transition: background-size 0.4s var(--ease);
+}
+.so-follow a:hover { background-size: 0 1px; background-position: 100% 100%; }
+.so-follow a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+
+/* Narrow screens: bigger cards, a gentler turn, so the fan still reads. */
+@media (max-width: 47.99rem) {
+  .socials { --so-w: clamp(6.25rem, 28vw, 10rem); --so-step: 3.2deg; }
+}
+
+/* Live (js/socials.js): the section holds while the fan opens. ------------- */
+.socials[data-so-live] { height: 185vh; height: 185svh; }
+.socials[data-so-live] .so-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+}
+.socials[data-so-live] .so-title,
+.socials[data-so-live] .so-foot {
+  opacity: var(--so-in, 1);
+  transform: translate3d(0, calc((1 - var(--so-in, 1)) * 1.5rem), 0);
+}
